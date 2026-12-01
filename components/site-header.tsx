@@ -2,28 +2,31 @@
 
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { ArrowLeft, HelpCircle } from 'lucide-react';
+import { ArrowLeft, MessageCircle } from 'lucide-react';
 import { c, MAX_W } from '@/lib/design';
 import type { Locale } from '@/lib/tutorials';
+import { buildSupportUrl } from '@/lib/playbooks';
 
 /**
- * The Help Centre header.
+ * Persistent Risev Help Centre header.
  *
- * Two states, matching the reference design:
- *   - home:    logo | "Help Centre"            + BM/EN toggle
- *   - tutorial: back | logo | "Help Centre"    + BM/EN toggle + Help
- *
- * The locale toggle is a segmented control, not a dropdown: there are only two
- * languages, and a merchant should see both options at once.
+ * Includes:
+ *   - Optional Back button -> Help Centre home
+ *   - `risev | Help Centre` (or `Pusat Bantuan`) wordmark
+ *   - BM / EN segmented language switcher (preserving current route)
+ *   - Persistent WhatsApp Help pill (`wa.me/60104648598`), optionally prefilled
+ *     with the current guide title so support knows what the merchant is reading.
  */
 export function SiteHeader({
   locale,
   showBack = false,
-  showHelp = false,
+  showHelp = true,
+  helpContextTitle,
 }: {
   locale: Locale;
   showBack?: boolean;
   showHelp?: boolean;
+  helpContextTitle?: string;
 }) {
   const pathname = usePathname();
   const router = useRouter();
@@ -32,12 +35,12 @@ export function SiteHeader({
   const switchTo = (next: Locale) => {
     const segs = pathname.split('/').filter(Boolean);
     if (segs[0] === 'ms' || segs[0] === 'en') segs.shift();
-    // English is the default locale and has no prefix.
     if (next !== 'en') segs.unshift(next);
     router.push(`/${segs.join('/')}`);
   };
 
   const homeHref = locale === 'ms' ? '/ms/docs' : '/docs';
+  const supportHref = buildSupportUrl(locale, helpContextTitle);
 
   return (
     <header
@@ -54,10 +57,10 @@ export function SiteHeader({
           maxWidth: MAX_W,
           margin: '0 auto',
           padding: '0 16px',
-          height: 56,
+          height: 58,
           display: 'flex',
           alignItems: 'center',
-          gap: 12,
+          gap: 10,
         }}
       >
         {showBack ? (
@@ -73,15 +76,23 @@ export function SiteHeader({
               borderRadius: 999,
               background: c.tile,
               flexShrink: 0,
+              textDecoration: 'none',
             }}
           >
             <ArrowLeft size={16} color={c.ink} />
           </Link>
         ) : null}
 
-        {/* Wordmark + divider + label. The label must not shrink: on a 390px
-            phone the toggle and Help link squeezed it to "Help Ce…". */}
-        <Link href={homeHref} style={{ display: 'flex', alignItems: 'center', gap: 10, flexShrink: 0 }}>
+        <Link
+          href={homeHref}
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 9,
+            flexShrink: 0,
+            textDecoration: 'none',
+          }}
+        >
           <span
             style={{
               fontSize: 19,
@@ -96,7 +107,7 @@ export function SiteHeader({
           <span style={{ width: 1, height: 18, background: c.border, flexShrink: 0 }} />
           <span
             style={{
-              fontSize: 14,
+              fontSize: 13.5,
               fontWeight: 700,
               color: c.ink,
               whiteSpace: 'nowrap',
@@ -117,6 +128,7 @@ export function SiteHeader({
             borderRadius: 999,
             padding: 3,
             gap: 2,
+            flexShrink: 0,
           }}
         >
           {(['ms', 'en'] as const).map((code) => {
@@ -131,8 +143,8 @@ export function SiteHeader({
                   border: 'none',
                   cursor: active ? 'default' : 'pointer',
                   borderRadius: 999,
-                  padding: '5px 12px',
-                  fontSize: 11.5,
+                  padding: '5px 10px',
+                  fontSize: 11,
                   fontWeight: 800,
                   letterSpacing: '0.02em',
                   background: active ? c.surface : 'transparent',
@@ -148,28 +160,20 @@ export function SiteHeader({
         </div>
 
         {showHelp ? (
-          <Link
-            href={SUPPORT_HREF}
+          <a
+            href={supportHref}
             target="_blank"
             rel="noopener noreferrer"
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 6,
-              fontSize: 13,
-              fontWeight: 700,
-              color: c.ink,
-              flexShrink: 0,
-            }}
+            aria-label={locale === 'ms' ? 'Bantuan WhatsApp' : 'WhatsApp Help'}
+            className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] text-white no-underline shrink-0 h-8 px-2.5 sm:px-3.5 text-xs font-extrabold shadow-xs"
           >
-            <HelpCircle size={17} color={c.ink} />
-            {locale === 'ms' ? 'Bantuan' : 'Help'}
-          </Link>
+            <MessageCircle size={15} color="#FFFFFF" strokeWidth={2.4} />
+            <span className={showBack ? 'hidden sm:inline' : 'inline'}>
+              {locale === 'ms' ? 'WhatsApp' : 'WhatsApp'}
+            </span>
+          </a>
         ) : null}
       </div>
     </header>
   );
 }
-
-const SUPPORT_HREF =
-  'https://wa.me/60104648598?text=Hi%20Risev%20Support%2C%20I%20need%20help%20with%20my%20merchant%20account.';

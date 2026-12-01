@@ -9,15 +9,18 @@ import {
   Ticket,
   Star,
   Tag,
+  Scissors,
+  ShieldCheck,
+  Calendar,
+  BookOpen,
+  Store,
+  Megaphone,
+  Building2,
+  Package,
+  Users,
   type LucideIcon,
 } from 'lucide-react';
 
-/**
- * Maps a tutorial's `icon` string to a Lucide component.
- *
- * Kept as an explicit map rather than a dynamic lookup so a typo in
- * `lib/tutorials.ts` fails at build time instead of rendering nothing.
- */
 const ICONS: Record<string, LucideIcon> = {
   radio: Radio,
   smartphone: Smartphone,
@@ -27,6 +30,15 @@ const ICONS: Record<string, LucideIcon> = {
   ticket: Ticket,
   star: Star,
   tag: Tag,
+  scissors: Scissors,
+  shield: ShieldCheck,
+  calendar: Calendar,
+  'book-open': BookOpen,
+  store: Store,
+  megaphone: Megaphone,
+  building: Building2,
+  package: Package,
+  users: Users,
 };
 
 export function TutorialIcon({

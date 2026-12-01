@@ -2,199 +2,382 @@
 
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
-import { Search, ChevronRight, PlayCircle, Headphones, ArrowRight } from 'lucide-react';
+import {
+  Search,
+  ChevronRight,
+  ChevronDown,
+  PlayCircle,
+  MessageCircle,
+  ArrowRight,
+  FileDown,
+  BookOpen,
+  Sparkles,
+} from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
 import { TutorialIcon } from '@/components/tutorial-icon';
 import { c, MAX_W } from '@/lib/design';
-import { TUTORIALS, SUPPORT_URL, type Locale } from '@/lib/tutorials';
+import { TUTORIALS, type Locale } from '@/lib/tutorials';
+import {
+  JOURNEY_PLAYBOOKS,
+  BONUS_PLAYBOOKS,
+  PLAYBOOK_TOPICS,
+  type Playbook,
+  type PlaybookTopic,
+  buildSupportUrl,
+  matchesPlaybookQuery,
+} from '@/lib/playbooks';
 
-/**
- * The Help Centre home page.
- *
- * Layout follows the reference design: a hero, a search field, a highlighted
- * "New to Risev?" card, the eight tutorial rows, and a support card.
- *
- * Search filters the rows in place rather than navigating — with only eight
- * items a results page would be more clicks for less.
- */
+const QUICK_SEARCH_CHIPS: Record<Locale, string[]> = {
+  en: ['NFC Stand', 'Loyalty Card', 'POS', 'Slip Gaji', 'Booking', 'Google Review'],
+  ms: ['Stand NFC', 'Kad Setem', 'POS', 'Slip Gaji', 'Tempahan', 'Ulasan Google'],
+};
+
 export function HomeView({ locale }: { locale: Locale }) {
   const [query, setQuery] = useState('');
-  const t = (en: string, ms: string) => (locale === 'ms' ? ms : en);
+  const [topic, setTopic] = useState<PlaybookTopic | 'all'>('all');
+  const [videosOpenOverride, setVideosOpenOverride] = useState<boolean | null>(null);
 
-  const filtered = useMemo(() => {
+  const handleQueryChange = (nextQuery: string) => {
+    setQuery(nextQuery);
+    setVideosOpenOverride(null);
+  };
+
+  const t = (en: string, ms: string) => (locale === 'ms' ? ms : en);
+  const prefix = locale === 'ms' ? '/ms' : '';
+  const supportUrl = buildSupportUrl(locale);
+
+  const filteredJourney = useMemo(() => {
+    return JOURNEY_PLAYBOOKS.filter((pb) => {
+      if (topic !== 'all' && pb.topic !== topic) return false;
+      return matchesPlaybookQuery(pb, query);
+    });
+  }, [query, topic]);
+
+  const filteredBonus = useMemo(() => {
+    return BONUS_PLAYBOOKS.filter((pb) => {
+      if (topic !== 'all' && pb.topic !== topic) return false;
+      return matchesPlaybookQuery(pb, query);
+    });
+  }, [query, topic]);
+
+  const filteredVideos = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return TUTORIALS;
     return TUTORIALS.filter(
       (item) =>
-        item.title[locale].toLowerCase().includes(q) ||
-        item.subtitle[locale].toLowerCase().includes(q) ||
+        item.title.en.toLowerCase().includes(q) ||
+        item.title.ms.toLowerCase().includes(q) ||
+        item.subtitle.en.toLowerCase().includes(q) ||
+        item.subtitle.ms.toLowerCase().includes(q) ||
         String(item.step) === q
     );
-  }, [query, locale]);
+  }, [query]);
 
-  const first = TUTORIALS[0];
+  const totalMatchingGuides = filteredJourney.length + filteredBonus.length;
+  const autoExpandVideos = query.trim().length > 0 && filteredVideos.length > 0;
+  const showVideosExpanded = videosOpenOverride ?? autoExpandVideos;
 
   return (
     <div style={{ background: c.page, minHeight: '100vh' }}>
-      <SiteHeader locale={locale} />
+      <SiteHeader locale={locale} showHelp />
 
-      <main style={{ maxWidth: MAX_W, margin: '0 auto', padding: '20px 16px 40px' }}>
-        {/* Hero */}
-        <h1
-          style={{
-            margin: 0,
-            fontSize: 30,
-            lineHeight: 1.15,
-            fontWeight: 800,
-            letterSpacing: '-0.035em',
-            color: c.ink,
-          }}
-        >
-          {t("Let's get you started", 'Mari kita mula')}
-        </h1>
-        <p style={{ margin: '6px 0 0', fontSize: 14.5, color: c.muted, fontWeight: 500 }}>
-          {t('Short guides for your Risev business.', 'Panduan ringkas untuk bisnes Risev anda.')}
-        </p>
-
-        {/* Search */}
-        <label
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 10,
-            marginTop: 18,
-            background: c.surface,
-            border: `1px solid ${c.border}`,
-            borderRadius: 14,
-            padding: '0 14px',
-            height: 48,
-          }}
-        >
-          <Search size={18} color={c.faint} />
-          <input
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={t('Search tutorials', 'Cari panduan')}
-            aria-label={t('Search tutorials', 'Cari panduan')}
-            style={{
-              flex: 1,
-              border: 'none',
-              outline: 'none',
-              background: 'transparent',
-              fontSize: 14.5,
-              color: c.ink,
-              fontFamily: 'inherit',
-              minWidth: 0,
-            }}
-          />
-        </label>
-
-        {/* New to Risev? Constrained on wide screens: stretched to 1120px the
-            copy sat in a sea of amber. */}
+      <main style={{ maxWidth: MAX_W, margin: '0 auto', padding: '24px 16px 56px' }}>
+        {/* Hero & Search */}
         <div
           style={{
-            marginTop: 16,
-            background: c.amberSoft,
-            border: `1.5px solid ${c.amberBorder}`,
-            borderRadius: 16,
-            padding: 16,
-            display: 'flex',
-            alignItems: 'center',
-            gap: 14,
-            maxWidth: 560,
+            background: c.surface,
+            border: `1px solid ${c.border}`,
+            borderRadius: 18,
+            padding: '24px 22px',
           }}
         >
-          <div
+          <span
             style={{
-              width: 52,
-              height: 52,
-              borderRadius: 14,
+              display: 'inline-block',
               background: c.amber,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              flexShrink: 0,
+              color: c.ink,
+              fontSize: 10.5,
+              fontWeight: 800,
+              letterSpacing: '0.07em',
+              padding: '4px 10px',
+              borderRadius: 4,
             }}
           >
-            <PlayCircle size={26} color={c.ink} strokeWidth={2} />
-          </div>
-          <div style={{ minWidth: 0, flex: 1 }}>
-            <div style={{ fontSize: 17, fontWeight: 800, color: c.ink, letterSpacing: '-0.02em' }}>
-              {t('New to Risev?', 'Baru dengan Risev?')}
-            </div>
-            <div style={{ fontSize: 13, color: c.body, marginTop: 2 }}>
-              {t('Set up your first stand in a few steps.', 'Setup stand pertama anda dalam beberapa langkah.')}
-            </div>
-            <Link
-              href={`${locale === 'ms' ? '/ms' : ''}/docs/${first.slug}`}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: 6,
-                marginTop: 10,
-                background: c.amber,
-                color: c.ink,
-                borderRadius: 999,
-                padding: '8px 16px',
-                fontSize: 12.5,
-                fontWeight: 800,
-              }}
-            >
-              {t('Start setup', 'Mula setup')}
-              <ArrowRight size={14} color={c.ink} />
-            </Link>
-          </div>
-        </div>
-
-        {/* Video tutorials */}
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'baseline',
-            justifyContent: 'space-between',
-            marginTop: 26,
-            marginBottom: 12,
-          }}
-        >
-          <h2 style={{ margin: 0, fontSize: 21, fontWeight: 800, letterSpacing: '-0.03em', color: c.ink }}>
-            {t('Video tutorials', 'Panduan video')}
-          </h2>
-          <span style={{ fontSize: 13, color: c.muted, fontWeight: 600 }}>
-            {t(`${filtered.length} guides`, `${filtered.length} panduan`)}
+            {t('MERCHANT HANDBOOK · 01–08 VISUAL GUIDES · PDF READY', 'BUKU PANDUAN PENIAGA · PANDUAN 01–08 · PDF SEDIA')}
           </span>
-        </div>
 
-        <div
-          style={{
-            background: c.surface,
-            border: `1px solid ${c.border}`,
-            borderRadius: 16,
-            overflow: 'hidden',
-          }}
-        >
-          {filtered.length === 0 ? (
-            <div style={{ padding: 24, textAlign: 'center', fontSize: 13.5, color: c.muted }}>
-              {t('No tutorials match that search.', 'Tiada panduan sepadan dengan carian itu.')}
-            </div>
-          ) : (
-            filtered.map((item, i) => (
-              <Link
-                key={item.slug}
-                href={`${locale === 'ms' ? '/ms' : ''}/docs/${item.slug}`}
+          <h1
+            style={{
+              margin: '12px 0 0',
+              fontSize: 'clamp(26px, 4vw, 34px)',
+              lineHeight: 1.14,
+              fontWeight: 800,
+              letterSpacing: '-0.035em',
+              color: c.ink,
+            }}
+          >
+            {t('Everything you need to run your shop on Risev', 'Semua yang anda perlukan untuk urus kedai di Risev')}
+          </h1>
+          <p style={{ margin: '7px 0 0', fontSize: 14.5, color: c.muted, fontWeight: 500, maxWidth: 660, lineHeight: 1.55 }}>
+            {t(
+              'New to Risev? Start at Guide 01 and follow step-by-step screenshots — or download any A4 PDF to print for your counter and share with staff.',
+              'Baru menggunakan Risev? Mula dari Panduan 01 dengan tangkapan skrin langkah demi langkah — atau muat turun PDF A4 untuk dicetak di kaunter dan dikongsi kepada staf.'
+            )}
+          </p>
+
+          {/* Search input */}
+          <label
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: 10,
+              marginTop: 18,
+              background: c.page,
+              border: `1.5px solid ${c.border}`,
+              borderRadius: 14,
+              padding: '0 14px',
+              height: 50,
+              maxWidth: 680,
+            }}
+          >
+            <Search size={18} color={c.faint} />
+            <input
+              value={query}
+              onChange={(e) => handleQueryChange(e.target.value)}
+              placeholder={t(
+                'Search any topic (e.g. stand setup, stamps, POS, slip gaji, booking, quota)...',
+                'Cari topik (cth. sambung stand, setem, POS, slip gaji, tempahan, kuota)...'
+              )}
+              aria-label={t('Search guides', 'Cari panduan')}
+              style={{
+                flex: 1,
+                border: 'none',
+                outline: 'none',
+                background: 'transparent',
+                fontSize: 14.5,
+                color: c.ink,
+                fontFamily: 'inherit',
+                minWidth: 0,
+              }}
+            />
+            {query ? (
+              <button
+                type="button"
+                onClick={() => handleQueryChange('')}
                 style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: 14,
-                  padding: '14px 16px',
-                  borderTop: i === 0 ? 'none' : `1px solid ${c.borderSoft}`,
-                  textDecoration: 'none',
+                  border: 'none',
+                  background: c.tile,
+                  color: c.ink,
+                  borderRadius: 999,
+                  padding: '4px 10px',
+                  fontSize: 11.5,
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                  fontFamily: 'inherit',
                 }}
               >
+                {t('Clear', 'Padam')}
+              </button>
+            ) : null}
+          </label>
+
+          {/* Popular quick search chips */}
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 7, marginTop: 12 }}>
+            <span style={{ fontSize: 11.5, fontWeight: 700, color: c.muted }}>
+              {t('Popular:', 'Popular:')}
+            </span>
+            {QUICK_SEARCH_CHIPS[locale].map((chip) => (
+              <button
+                key={chip}
+                type="button"
+                onClick={() => handleQueryChange(chip)}
+                style={{
+                  border: `1px solid ${c.border}`,
+                  background: c.surface,
+                  color: c.ink,
+                  borderRadius: 999,
+                  padding: '4px 11px',
+                  fontSize: 12,
+                  fontWeight: 600,
+                  cursor: 'pointer',
+                  fontFamily: 'inherit',
+                }}
+              >
+                {chip}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Complete Merchant Handbook (Guides 01–08) */}
+        <section style={{ marginTop: 28 }}>
+          <div
+            style={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              alignItems: 'baseline',
+              justifyContent: 'space-between',
+              gap: 10,
+              marginBottom: 12,
+            }}
+          >
+            <div>
+              <h2
+                style={{
+                  margin: 0,
+                  fontSize: 22,
+                  fontWeight: 800,
+                  letterSpacing: '-0.03em',
+                  color: c.ink,
+                }}
+              >
+                {t('Merchant Handbook (Day 1 to Pro)', 'Buku Panduan Peniaga (Hari 1 hingga Mahir)')}
+              </h2>
+              <p style={{ margin: '3px 0 0', fontSize: 13.5, color: c.muted }}>
+                {t(
+                  'Follow in order from 01 to 08, or jump straight to the topic you need today.',
+                  'Ikuti mengikut urutan 01 hingga 08, atau terus ke topik yang anda perlukan hari ini.'
+                )}
+              </p>
+            </div>
+            <span style={{ fontSize: 13, color: c.muted, fontWeight: 700 }}>
+              {t(`${totalMatchingGuides} guides`, `${totalMatchingGuides} panduan`)}
+            </span>
+          </div>
+
+          {/* Topic Filter Pills */}
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 16 }}>
+            {PLAYBOOK_TOPICS.map((item) => {
+              const active = topic === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setTopic(item.id)}
+                  aria-pressed={active}
+                  style={{
+                    border: `1px solid ${active ? c.ink : c.border}`,
+                    background: active ? c.ink : c.surface,
+                    color: active ? '#FFFFFF' : c.ink,
+                    borderRadius: 999,
+                    padding: '7px 14px',
+                    fontSize: 12.5,
+                    fontWeight: 700,
+                    cursor: 'pointer',
+                    fontFamily: 'inherit',
+                  }}
+                >
+                  {item.label[locale]}
+                </button>
+              );
+            })}
+          </div>
+
+          {totalMatchingGuides === 0 ? (
+            <div
+              style={{
+                background: c.surface,
+                border: `1px solid ${c.border}`,
+                borderRadius: 16,
+                padding: 28,
+                textAlign: 'center',
+                fontSize: 14,
+                color: c.muted,
+              }}
+            >
+              {t('No guides match that search.', 'Tiada panduan sepadan dengan carian itu.')}
+            </div>
+          ) : (
+            <>
+              {filteredJourney.length > 0 ? (
                 <div
                   style={{
-                    width: 44,
-                    height: 44,
-                    borderRadius: 12,
+                    display: 'grid',
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+                    gap: 14,
+                  }}
+                >
+                  {filteredJourney.map((pb) => (
+                    <PlaybookCard key={pb.slug} pb={pb} locale={locale} prefix={prefix} />
+                  ))}
+                </div>
+              ) : null}
+
+              {/* Specialty Editions Strip (e.g. Barbershop Edition) */}
+              {filteredBonus.length > 0 ? (
+                <div style={{ marginTop: filteredJourney.length > 0 ? 22 : 0 }}>
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: 7,
+                      marginBottom: 10,
+                    }}
+                  >
+                    <Sparkles size={15} color={c.amberInk} />
+                    <h3
+                      style={{
+                        margin: 0,
+                        fontSize: 15,
+                        fontWeight: 800,
+                        letterSpacing: '-0.015em',
+                        color: c.ink,
+                      }}
+                    >
+                      {t('Specialty Editions', 'Edisi Khas Industri')}
+                    </h3>
+                  </div>
+                  <div
+                    style={{
+                      display: 'grid',
+                      gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+                      gap: 14,
+                    }}
+                  >
+                    {filteredBonus.map((pb) => (
+                      <PlaybookCard key={pb.slug} pb={pb} locale={locale} prefix={prefix} isSpecialty />
+                    ))}
+                  </div>
+                </div>
+              ) : null}
+            </>
+          )}
+        </section>
+
+        {/* Collapsed-by-default Quick Video Demos (archived legacy TikTok demos) */}
+        <section style={{ marginTop: 28 }}>
+          <div
+            style={{
+              background: c.surface,
+              border: `1px solid ${c.border}`,
+              borderRadius: 16,
+              overflow: 'hidden',
+            }}
+          >
+            <button
+              type="button"
+              onClick={() => setVideosOpenOverride(!showVideosExpanded)}
+              aria-expanded={showVideosExpanded}
+              style={{
+                width: '100%',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: 12,
+                padding: '15px 18px',
+                background: c.surface,
+                border: 'none',
+                cursor: 'pointer',
+                textAlign: 'left',
+                fontFamily: 'inherit',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                <div
+                  style={{
+                    width: 38,
+                    height: 38,
+                    borderRadius: 10,
                     background: c.tile,
                     display: 'flex',
                     alignItems: 'center',
@@ -202,79 +385,317 @@ export function HomeView({ locale }: { locale: Locale }) {
                     flexShrink: 0,
                   }}
                 >
-                  <TutorialIcon name={item.icon} size={20} color={c.ink} />
+                  <PlayCircle size={19} color={c.ink} />
                 </div>
-                <div style={{ minWidth: 0, flex: 1 }}>
-                  <div style={{ fontSize: 15, fontWeight: 800, color: c.ink, letterSpacing: '-0.01em' }}>
-                    {item.title[locale]}
+                <div>
+                  <div style={{ fontSize: 15, fontWeight: 800, color: c.ink }}>
+                    {t('Quick Video Demos', 'Demo Video Ringkas')}
                   </div>
                   <div style={{ fontSize: 12.5, color: c.muted, marginTop: 1 }}>
-                    {item.subtitle[locale]}
+                    {t(
+                      `${filteredVideos.length} short clips · For latest screens, follow the illustrated guides above`,
+                      `${filteredVideos.length} klip pendek · Untuk paparan terkini, ikuti panduan bergambar di atas`
+                    )}
                   </div>
                 </div>
-                <ChevronRight size={18} color={c.faint} style={{ flexShrink: 0 }} />
-              </Link>
-            ))
-          )}
-        </div>
+              </div>
+              <div
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 6,
+                  fontSize: 12,
+                  fontWeight: 700,
+                  color: c.muted,
+                  flexShrink: 0,
+                }}
+              >
+                <span>{showVideosExpanded ? t('Hide', 'Tutup') : t('Show', 'Lihat')}</span>
+                <ChevronDown
+                  size={17}
+                  color={c.ink}
+                  style={{
+                    transform: showVideosExpanded ? 'rotate(180deg)' : 'rotate(0deg)',
+                    transition: 'transform 160ms ease',
+                  }}
+                />
+              </div>
+            </button>
 
-        {/* Need a hand? */}
-        <div
+            {showVideosExpanded ? (
+              <div style={{ borderTop: `1px solid ${c.borderSoft}` }}>
+                {filteredVideos.length === 0 ? (
+                  <div style={{ padding: 20, textAlign: 'center', fontSize: 13.5, color: c.muted }}>
+                    {t('No video demos match that search.', 'Tiada video sepadan dengan carian itu.')}
+                  </div>
+                ) : (
+                  filteredVideos.map((item, i) => (
+                    <Link
+                      key={item.slug}
+                      href={`${prefix}/docs/${item.slug}`}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 14,
+                        padding: '13px 18px',
+                        borderTop: i === 0 ? 'none' : `1px solid ${c.borderSoft}`,
+                        textDecoration: 'none',
+                      }}
+                    >
+                      <div
+                        style={{
+                          width: 36,
+                          height: 36,
+                          borderRadius: 10,
+                          background: c.page,
+                          border: `1px solid ${c.borderSoft}`,
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          flexShrink: 0,
+                        }}
+                      >
+                        <TutorialIcon name={item.icon} size={16} color={c.ink} />
+                      </div>
+                      <div style={{ flex: 1, minWidth: 0 }}>
+                        <div style={{ fontSize: 14, fontWeight: 700, color: c.ink }}>
+                          {String(item.step).padStart(2, '0')}. {item.title[locale]}
+                        </div>
+                        <div style={{ fontSize: 12, color: c.muted, marginTop: 2 }}>
+                          {item.subtitle[locale]} · {item.duration}
+                        </div>
+                      </div>
+                      <ChevronRight size={16} color={c.faint} />
+                    </Link>
+                  ))
+                )}
+              </div>
+            ) : null}
+          </div>
+        </section>
+
+        {/* Bottom WhatsApp Support Card */}
+        <section
           style={{
-            marginTop: 16,
-            background: c.surface,
-            border: `1px solid ${c.border}`,
-            borderRadius: 16,
-            padding: 16,
+            marginTop: 24,
+            background: c.ink,
+            color: '#FFFFFF',
+            borderRadius: 18,
+            padding: '20px 22px',
             display: 'flex',
+            flexWrap: 'wrap',
             alignItems: 'center',
+            justifyContent: 'space-between',
             gap: 14,
           }}
         >
+          <div style={{ maxWidth: 620 }}>
+            <div style={{ fontSize: 17.5, fontWeight: 800, letterSpacing: '-0.02em' }}>
+              {t("Can't find what you need? Ask us on WhatsApp", 'Tidak jumpa apa yang dicari? Tanya kami di WhatsApp')}
+            </div>
+            <div style={{ fontSize: 13.5, color: '#CBD5E1', marginTop: 4, lineHeight: 1.5 }}>
+              {t(
+                'Our Risev support team is ready to help with NFC stand setup, loyalty cards, POS, staff payroll, bookings, or branch quota.',
+                'Pasukan Sokongan Risev sedia membantu anda untuk sambungan stand NFC, kad kesetiaan, POS, gaji staf, tempahan, atau kuota cawangan.'
+              )}
+            </div>
+          </div>
+          <a
+            href={supportUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 8,
+              background: '#25D366',
+              color: '#FFFFFF',
+              borderRadius: 999,
+              padding: '11px 20px',
+              fontSize: 13.5,
+              fontWeight: 800,
+              textDecoration: 'none',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            <MessageCircle size={16} color="#FFFFFF" strokeWidth={2.4} />
+            {t('Chat on WhatsApp', 'Hubungi WhatsApp')}
+            <ArrowRight size={15} color="#FFFFFF" />
+          </a>
+        </section>
+      </main>
+    </div>
+  );
+}
+
+function PlaybookCard({
+  pb,
+  locale,
+  prefix,
+  isSpecialty = false,
+}: {
+  pb: Playbook;
+  locale: Locale;
+  prefix: string;
+  isSpecialty?: boolean;
+}) {
+  const t = (en: string, ms: string) => (locale === 'ms' ? ms : en);
+  const guideHref = `${prefix}/docs/guides/${pb.slug}`;
+  const pdfHref = `/pdfs/${pb.slug}-${locale}.pdf`;
+  const orderCode = pb.order ? String(pb.order).padStart(2, '0') : null;
+
+  return (
+    <div
+      style={{
+        background: isSpecialty ? c.amberSoft : c.surface,
+        border: `1px solid ${isSpecialty ? c.amberBorder : c.border}`,
+        borderRadius: 16,
+        padding: 18,
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 12,
+      }}
+    >
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           <div
             style={{
-              width: 44,
-              height: 44,
+              width: 42,
+              height: 42,
               borderRadius: 12,
-              background: c.tile,
+              background: isSpecialty ? c.amber : c.amberSoft,
+              border: `1px solid ${c.amberBorder}`,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               flexShrink: 0,
             }}
           >
-            <Headphones size={20} color={c.ink} />
+            <TutorialIcon name={pb.icon} size={20} color={c.ink} />
           </div>
-          <div style={{ minWidth: 0, flex: 1 }}>
-            <div style={{ fontSize: 15.5, fontWeight: 800, color: c.ink }}>
-              {t('Need a hand?', 'Perlukan bantuan?')}
-            </div>
-            <div style={{ fontSize: 12.5, color: c.muted, marginTop: 1 }}>
-              {t("We're here to help.", 'Kami sedia membantu.')}
-            </div>
-          </div>
-          <a
-            href={SUPPORT_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: 6,
-              background: c.amber,
-              color: c.ink,
-              borderRadius: 999,
-              padding: '9px 16px',
-              fontSize: 12.5,
-              fontWeight: 800,
-              flexShrink: 0,
-            }}
-          >
-            {t('Contact us', 'Hubungi kami')}
-            <ArrowRight size={14} color={c.ink} />
-          </a>
+          {orderCode ? (
+            <span
+              style={{
+                background: c.ink,
+                color: c.amber,
+                fontSize: 10.5,
+                fontWeight: 800,
+                letterSpacing: '0.07em',
+                padding: '3px 8px',
+                borderRadius: 5,
+              }}
+            >
+              {t(`GUIDE ${orderCode}`, `PANDUAN ${orderCode}`)}
+            </span>
+          ) : pb.edition ? (
+            <span
+              style={{
+                background: c.ink,
+                color: c.amber,
+                fontSize: 10.5,
+                fontWeight: 800,
+                letterSpacing: '0.05em',
+                padding: '3px 9px',
+                borderRadius: 5,
+              }}
+            >
+              ★ {pb.edition[locale]}
+            </span>
+          ) : null}
         </div>
-      </main>
+
+        <span
+          style={{
+            background: isSpecialty ? '#FFFFFF' : c.tile,
+            color: c.muted,
+            fontSize: 10.5,
+            fontWeight: 700,
+            padding: '3px 8px',
+            borderRadius: 999,
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {pb.steps.length} {t('steps', 'langkah')} · PDF
+        </span>
+      </div>
+
+      <div style={{ flex: 1 }}>
+        <Link
+          href={guideHref}
+          style={{
+            fontSize: 17,
+            fontWeight: 800,
+            letterSpacing: '-0.02em',
+            color: c.ink,
+            lineHeight: 1.25,
+            textDecoration: 'none',
+            display: 'block',
+          }}
+        >
+          {pb.title[locale]}
+        </Link>
+        <p
+          style={{
+            margin: '6px 0 0',
+            fontSize: 13,
+            color: c.body,
+            lineHeight: 1.5,
+          }}
+        >
+          {pb.summary[locale]}
+        </p>
+      </div>
+
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 8,
+          paddingTop: 12,
+          borderTop: `1px solid ${isSpecialty ? c.amberBorder : c.borderSoft}`,
+        }}
+      >
+        <Link
+          href={guideHref}
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 6,
+            background: c.amber,
+            color: c.ink,
+            borderRadius: 999,
+            padding: '8px 15px',
+            fontSize: 12.5,
+            fontWeight: 800,
+            textDecoration: 'none',
+          }}
+        >
+          <BookOpen size={14} color={c.ink} />
+          {t('Read Guide', 'Baca Panduan')}
+          <ArrowRight size={13} color={c.ink} />
+        </Link>
+
+        <a
+          href={pdfHref}
+          download={pb.pdfFileName[locale]}
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 5,
+            color: c.ink,
+            fontSize: 12.5,
+            fontWeight: 700,
+            textDecoration: 'none',
+            padding: '6px 10px',
+            borderRadius: 999,
+            background: isSpecialty ? '#FFFFFF' : c.tile,
+          }}
+        >
+          <FileDown size={13} color={c.ink} />
+          PDF
+        </a>
+      </div>
     </div>
   );
 }

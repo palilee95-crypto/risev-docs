@@ -7,5 +7,5 @@ export default async function LangRootPage({
 }) {
   const { lang } = await params;
   const currentLang = lang === 'ms' ? 'ms' : 'en';
-  redirect(`/${currentLang}/docs`);
+  redirect(currentLang === 'ms' ? '/ms/docs' : '/docs');
 }

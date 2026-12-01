@@ -116,7 +116,7 @@ export const TUTORIALS: Tutorial[] = [
       ],
       ms: [
         { title: 'Buka Card Design', body: 'Pergi ke Rewards, kemudian Card Design.' },
-        { title: 'Pilih warna', body: 'Tetapkan warna kad, cop dan tulisan.' },
+        { title: 'Pilih warna', body: 'Tetapkan warna kad, setem dan tulisan.' },
         { title: 'Muat naik gambar', body: 'Muat naik gambar depan dan belakang anda sendiri.' },
       ],
     },
@@ -130,11 +130,11 @@ export const TUTORIALS: Tutorial[] = [
     duration: '~1 min',
     title: {
       en: 'Set up stamp rewards',
-      ms: 'Setup ganjaran cop',
+      ms: 'Setup ganjaran setem',
     },
     subtitle: {
       en: 'Create your digital stamp card',
-      ms: 'Bina kad cop digital anda',
+      ms: 'Bina kad setem digital anda',
     },
     steps: {
       en: [
@@ -143,7 +143,7 @@ export const TUTORIALS: Tutorial[] = [
         { title: 'Save and test', body: 'Run one test claim at the counter.' },
       ],
       ms: [
-        { title: 'Tetapkan sasaran', body: 'Tetapkan berapa cop untuk buka ganjaran.' },
+        { title: 'Tetapkan sasaran', body: 'Tetapkan berapa setem untuk buka ganjaran.' },
         { title: 'Pilih hadiah', body: 'Pilih item yang pelanggan dapat.' },
         { title: 'Simpan dan uji', body: 'Buat satu tuntutan ujian di kaunter.' },
       ],

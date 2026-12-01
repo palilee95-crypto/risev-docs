@@ -12,7 +12,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata = {
   title: 'Risev Help Centre',
-  description: 'Short video guides for your Risev business.',
+  description: 'Step-by-step illustrated merchant handbook and downloadable PDF guides for Risev.',
 };
 
 export default function Layout({ children }: LayoutProps<'/'>) {
