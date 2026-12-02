@@ -41,8 +41,14 @@ function imgDataUri(relPublicPath) {
     throw new Error(`Missing playbook image: ${relPublicPath} (resolved ${full})`);
   }
   const buf = fs.readFileSync(full);
-  const ext = path.extname(full).toLowerCase() === '.jpg' ? 'image/jpeg' : 'image/png';
-  return `data:${ext};base64,${buf.toString('base64')}`;
+  const rawExt = path.extname(full).toLowerCase();
+  const mime =
+    rawExt === '.jpg' || rawExt === '.jpeg'
+      ? 'image/jpeg'
+      : rawExt === '.webp'
+        ? 'image/webp'
+        : 'image/png';
+  return `data:${mime};base64,${buf.toString('base64')}`;
 }
 
 function renderPlaybookHtml(pb, locale) {

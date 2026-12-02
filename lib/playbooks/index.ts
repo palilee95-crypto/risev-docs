@@ -9,6 +9,7 @@ import { onlineBookingsGuide } from './online-bookings-guide';
 import { googleReviewsAndMarketing } from './google-reviews-and-marketing';
 import { branchesQuotaAndPro } from './branches-quota-and-pro';
 import { staffCommissionBarbershop } from './staff-commission-barbershop';
+import { bookingPaymentQrAndDeposits } from './booking-payment-qr-and-deposits';
 
 export * from './types';
 
@@ -25,7 +26,10 @@ export const JOURNEY_PLAYBOOKS: Playbook[] = [
 ];
 
 /** Industry-specific specialty editions. */
-export const BONUS_PLAYBOOKS: Playbook[] = [staffCommissionBarbershop];
+export const BONUS_PLAYBOOKS: Playbook[] = [
+  bookingPaymentQrAndDeposits,
+  staffCommissionBarbershop,
+];
 
 /** Full playbook registry used for static route generation, search, and PDF builds. */
 export const PLAYBOOKS: Playbook[] = [...JOURNEY_PLAYBOOKS, ...BONUS_PLAYBOOKS];

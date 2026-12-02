@@ -18,6 +18,7 @@ import {
   Building2,
   Package,
   Users,
+  QrCode,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -39,6 +40,7 @@ const ICONS: Record<string, LucideIcon> = {
   building: Building2,
   package: Package,
   users: Users,
+  'qr-code': QrCode,
 };
 
 export function TutorialIcon({
