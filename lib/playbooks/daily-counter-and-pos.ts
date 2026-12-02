@@ -277,17 +277,34 @@ export const dailyCounterAndPos: Playbook = {
           'Enable once (Owner): Open Profile (or Settings on desktop) → Store & Operations → Cash Register & Closing Day and switch it ON. Existing stores stay OFF by default until you opt in.',
           'Open Shift each morning: Open POS, enter your Starting Cash Float (e.g. RM 200.00 using quick presets or custom RM), and tap Open Shift. Cashiers cannot ring up sales until their branch shift is open.',
           'Record Petty Cash anytime: Tap Petty Cash in the POS top bar whenever cash enters or leaves the drawer mid-day — choose Pay Out (e.g. buying ice, runner fee, supplier COD) or Pay In (adding small change), enter the reason, and optionally tap Attach receipt photo.',
-          'Close Day & Z-Report at night: Tap Close Day in the POS top bar, count physical notes & coins (or expand the built-in MYR Denomination Counter from RM100 down to 5 sen), add an optional closing note, and tap Close Shift.',
+          'Close Day & Z-Report at night: Tap Close Day in the POS top bar, count physical notes & coins (or expand the built-in MYR Denomination Counter from RM100 down to 5 sen), add an optional closing note, and tap Close Shift (Figure 05).',
           'Share or print Z-Report: Immediately share the Closing Day Z-Report via WhatsApp or tap Print Z-Report for a 58mm/80mm thermal slip. Owners can review all past shifts and petty cash receipt photos anytime under Customers → Reports → Cash Register.',
         ],
         ms: [
           'Aktifkan sekali (Pemilik): Buka Profil (atau Tetapan di desktop) → Kedai & Operasi → Daftar Tunai & Tutup Hari dan hidupkannya. Kedai sedia ada kekal MATI secara lalai sehingga anda mengaktifkannya.',
           'Buka Syif setiap pagi: Buka POS, masukkan Modal Tunai Permulaan (cth. RM 200.00 menggunakan pratetap atau jumlah sendiri), dan ketik Buka Syif. Juruwang tidak boleh merekod jualan selagi syif cawangan belum dibuka.',
           'Rekod Duit Runcit bila-bila masa: Ketik Duit Runcit di bar atas POS apabila tunai masuk atau keluar pada waktu bekerja — pilih Keluar Tunai (cth. beli ais, upah runner, bayar pembekal) atau Masuk Tunai (tambah duit kecil), tulis sebab, dan ketik Lampir gambar resit jika ada.',
-          'Tutup Hari & Laporan Z waktu malam: Ketik Tutup Hari di bar atas POS, kira wang kertas & syiling fizikal (atau guna Pengira Denominasi MYR dari RM100 hingga 5 sen), tambah nota penutup jika perlu, dan ketik Tutup Syif.',
+          'Tutup Hari & Laporan Z waktu malam: Ketik Tutup Hari di bar atas POS, kira wang kertas & syiling fizikal (atau guna Pengira Denominasi MYR dari RM100 hingga 5 sen), tambah nota penutup jika perlu, dan ketik Tutup Syif (Rajah 05).',
           'Kongsi atau cetak Laporan Z: Kongsi Laporan Z Tutup Hari terus ke WhatsApp atau ketik Cetak Laporan Z untuk slip terma 58mm/80mm. Pemilik boleh menyemak semua syif terdahulu dan gambar resit duit runcit bila-bila masa di bawah Pelanggan → Laporan → Daftar Tunai.',
         ],
       },
+      figures: [
+        {
+          src: {
+            en: '/guides/pos-nfc-and-void-sales/en/05_cash_register_close.png',
+            ms: '/guides/pos-nfc-and-void-sales/ms/05_cash_register_close.png',
+          },
+          figureNo: '05',
+          caption: {
+            en: 'Closing Day modal: automatic Expected Cash summary, MYR Denomination Counter, live balanced status, and Save Z-Report.',
+            ms: 'Skrin Tutup Hari: ringkasan Tunai Dijangka automatik, Kira Wang MYR, status laci seimbang langsung, dan Simpan Laporan Z.',
+          },
+          alt: {
+            en: 'Risev Close Shift and Reconcile modal showing expected cash, petty cash out, MYR counter, and drawer balanced status',
+            ms: 'Skrin Tutup Syif dan Kira Tunai Risev memaparkan tunai dijangka, duit runcit keluar, kira wang MYR, dan status laci seimbang',
+          },
+        },
+      ],
       table: {
         title: {
           en: 'How Expected Cash Is Reconciled Automatically',
@@ -342,17 +359,34 @@ export const dailyCounterAndPos: Playbook = {
       instructions: {
         en: [
           'Cash Tendered & Instant Change: Select Cash at checkout and tap one of the smart MYR cash pills (e.g. Exact, RM 20, RM 50, RM 100 — tailored automatically to the bill) or type the cash handed over. Risev calculates Change Due immediately and prints it on both the cashier banner and the customer receipt.',
-          'Split Payments (2+ methods): Tap Split Payment when a customer pays part Cash and part DuitNow QR / Card / Bank Transfer. Key in the first amount and tap Fill RM... on the remaining row to balance the remainder (or tap Add Another Payment for 3+ methods), enter Cash Tendered if cash is included, and tap Confirm.',
+          'Split Payments (2+ methods): Tap Split Payment (Figure 06) when a customer pays part Cash and part DuitNow QR / Card / Bank Transfer. Key in the first amount and tap Fill RM... on the remaining row to balance the remainder (or tap Add Another Payment for 3+ methods), enter Cash Tendered if cash is included, and tap Confirm.',
           'Accurate shift & Z-Report attribution: Split sales automatically credit each payment method to its own bucket (only the cash portion increases Expected Cash in your drawer!).',
           'Cash Refunds linked to your open shift (Owner only): Need to refund a customer from the till? Open Customers → tap customer → Recent activity → tap the pencil icon on that sale → switch to the Refund tab, pick Cash (or QR/Card/Transfer), and enter the amount and reason. Cash refunds automatically tag the active branch register shift so your Z-Report balances to the sen.',
         ],
         ms: [
           'Tunai Diterima & Baki Serta-Merta: Pilih Tunai semasa bayaran dan ketik pil tunai MYR pintar (cth. Tepat, RM 20, RM 50, RM 100 — dijana automatik mengikut jumlah bil) atau taip jumlah tunai diterima. Risev mengira Baki Pulangan secara automatik dan memaparkannya pada skrin juruwang serta resit pelanggan.',
-          'Pecah Bayaran (2+ kaedah): Ketik Pecah Bayaran apabila pelanggan membayar sebahagian Tunai dan sebahagian DuitNow QR / Kad / Pindahan Bank. Masukkan jumlah pertama dan ketik Isi RM... pada baris seterusnya untuk melaras baki (atau ketik Tambah Kaedah Bayaran untuk 3+ kaedah), masukkan Tunai Diterima jika ada tunai, dan ketik Sahkan.',
+          'Pecah Bayaran (2+ kaedah): Ketik Pecah Bayaran (Rajah 06) apabila pelanggan membayar sebahagian Tunai dan sebahagian DuitNow QR / Kad / Pindahan Bank. Masukkan jumlah pertama dan ketik Isi RM... pada baris seterusnya untuk melaras baki (atau ketik Tambah Kaedah Bayaran untuk 3+ kaedah), masukkan Tunai Diterima jika ada tunai, dan ketik Sahkan.',
           'Rekod syif & Laporan Z tepat: Jualan pecah bayaran secara automatik mengasingkan setiap kaedah bayaran ke lajur masing-masing (hanya bahagian tunai sahaja menambah Tunai Dijangka dalam laci!).',
           'Pulangan Tunai disambung ke syif aktif (Pemilik sahaja): Perlu pulangkan wang dari laci? Buka Pelanggan → ketik pelanggan → Aktiviti terkini → ketik ikon pensel pada jualan itu → buka tab Pulangan Wang, pilih Tunai (atau QR/Kad/Pindahan), dan masukkan jumlah serta sebab. Pulangan tunai secara automatik menolak Tunai Dijangka syif aktif supaya Laporan Z sentiasa tepat.',
         ],
       },
+      figures: [
+        {
+          src: {
+            en: '/guides/pos-nfc-and-void-sales/en/06_split_payment_change.png',
+            ms: '/guides/pos-nfc-and-void-sales/ms/06_split_payment_change.png',
+          },
+          figureNo: '06',
+          caption: {
+            en: 'Split Payment screen: combine Cash + QR / Card / Bank Transfer with live balanced status, Service Charge & SST summary, and Confirm Payment.',
+            ms: 'Skrin Pecah Bayaran: gabungkan Tunai + QR / Kad / Pindahan Bank dengan status jumlah seimbang langsung, ringkasan Caj Perkhidmatan & SST, dan Sahkan Bayaran.',
+          },
+          alt: {
+            en: 'Risev Split Payment screen showing balanced Cash and QR payment rows ready to confirm',
+            ms: 'Skrin Pecah Bayaran Risev memaparkan baris Tunai dan Bayaran QR yang seimbang dan sedia disahkan',
+          },
+        },
+      ],
       notes: {
         en: [
           { lead: 'Shortfall protection:', text: 'Risev blocks checkout if split legs do not add up to the bill total or if Cash Tendered is less than the cash amount due.' },
@@ -376,17 +410,49 @@ export const dailyCounterAndPos: Playbook = {
       instructions: {
         en: [
           'Park an Open Ticket: Building a dine-in table, car wash bay, or salon chair tab? Add items in Full POS and tap Save in the cart footer to open the Save Open Ticket sheet. Pick a preset chip (e.g. Table 1, Bay 2) or type any custom name + note, then tap Save Ticket.',
-          'Multi-device sync per branch: Open Tickets save straight to the server per outlet. Any tablet or phone signed into the same branch can tap Tickets (N) in the POS top bar, tap Resume & Edit to add items or take payment, or cancel an abandoned ticket.',
+          'Multi-device sync per branch: Open Tickets save straight to the server per outlet. Any tablet or phone signed into the same branch can tap Tickets (N) in the POS top bar (Figure 07A), tap Resume & Edit to add items or take payment, or cancel an abandoned ticket.',
           'Auto-close on checkout: When you settle a resumed ticket, Risev automatically marks it Closed once payment succeeds so no paid table stays stuck in the open list.',
-          'Optional Tax / SST & Service Charge (Owner): Open Profile (or Settings on desktop) → Store & Operations → POS Tax / SST & Service Charge. Both are OFF by default so non-SST stores see zero change. Toggle SST ON (choose Added to bill or Included in prices, e.g. 6% or 8%), optionally toggle Service Charge ON (e.g. 10%), customize your Open Ticket preset chips, check the Live RM 100.00 Preview, and tap Save.',
+          'Optional Tax / SST & Service Charge (Owner): Open Profile (or Settings on desktop) → Store & Operations → POS Tax / SST & Service Charge (Figure 07B). Both are OFF by default so non-SST stores see zero change. Toggle SST ON (choose Added to bill or Included in prices, e.g. 6% or 8%), optionally toggle Service Charge ON (e.g. 10%), customize your Open Ticket preset chips, check the Live RM 100.00 Preview, and tap Save.',
         ],
         ms: [
           'Simpan Tiket Terbuka: Mengurus pesanan meja makan, bay cuci kereta, atau kerusi salun? Pilih item dalam Sistem POS dan ketik Simpan di bahagian bawah troli untuk membuka paparan Simpan Tiket Terbuka. Pilih cip pratetap (cth. Meja 1, Bay 2) atau taip nama tersuai + nota, kemudian ketik Simpan Tiket.',
-          'Segerak berbilang peranti ikut cawangan: Tiket Terbuka disimpan terus ke pelayan bagi setiap cawangan. Mana-mana tablet atau telefon di cawangan yang sama boleh mengetik Tiket (N) di bar atas POS, ketik Sambung & Edit untuk tambah item atau terima bayaran, atau batalkan tiket yang tidak jadi.',
+          'Segerak berbilang peranti ikut cawangan: Tiket Terbuka disimpan terus ke pelayan bagi setiap cawangan. Mana-mana tablet atau telefon di cawangan yang sama boleh mengetik Tiket (N) di bar atas POS (Rajah 07A), ketik Sambung & Edit untuk tambah item atau terima bayaran, atau batalkan tiket yang tidak jadi.',
           'Tutup automatik selepas bayaran: Apabila anda menyelesaikan tiket yang disambung, Risev menandakannya Ditutup secara automatik sebaik sahaja bayaran berjaya.',
-          'Pilihan Cukai / SST & Caj Perkhidmatan (Pemilik): Buka Profil (atau Tetapan di desktop) → Kedai & Operasi → Cukai / SST & Caj Perkhidmatan POS. Kedua-duanya MATI secara lalai supaya kedai tanpa SST tidak terjejas. Hidupkan SST (pilih Ditambah pada bil atau Termasuk dalam harga, cth. 6% atau 8%), hidupkan Caj Perkhidmatan jika perlu (cth. 10%), ubah suai cip pratetap Tiket Terbuka, semak Pratonton Langsung RM 100.00, dan ketik Simpan.',
+          'Pilihan Cukai / SST & Caj Perkhidmatan (Pemilik): Buka Profil (atau Tetapan di desktop) → Kedai & Operasi → Cukai / SST & Caj Perkhidmatan POS (Rajah 07B). Kedua-duanya MATI secara lalai supaya kedai tanpa SST tidak terjejas. Hidupkan SST (pilih Ditambah pada bil atau Termasuk dalam harga, cth. 6% atau 8%), hidupkan Caj Perkhidmatan jika perlu (cth. 10%), ubah suai cip pratetap Tiket Terbuka, semak Pratonton Langsung RM 100.00, dan ketik Simpan.',
         ],
       },
+      figures: [
+        {
+          src: {
+            en: '/guides/pos-nfc-and-void-sales/en/07_open_tickets.png',
+            ms: '/guides/pos-nfc-and-void-sales/ms/07_open_tickets.png',
+          },
+          figureNo: '07A',
+          caption: {
+            en: 'Open Tickets modal: branch-synced table/bay tabs with notes, one-tap Resume & Edit, or cancel.',
+            ms: 'Skrin Tiket Terbuka: pesanan meja/bay yang disegerak mengikut cawangan dengan nota, Sambung & Edit, atau batal.',
+          },
+          alt: {
+            en: 'Risev Open Tickets modal listing Table 2 and Table 4 with Resume and Edit buttons',
+            ms: 'Skrin Tiket Terbuka Risev menyenaraikan Table 2 dan Table 4 dengan butang Sambung dan Edit',
+          },
+        },
+        {
+          src: {
+            en: '/guides/pos-nfc-and-void-sales/en/08_pos_tax_settings.png',
+            ms: '/guides/pos-nfc-and-void-sales/ms/08_pos_tax_settings.png',
+          },
+          figureNo: '07B',
+          caption: {
+            en: 'Tax, Service Charge & Presets modal: toggle SST (Added or Included), Service Charge %, and verify live RM 100.00 math.',
+            ms: 'Tetapan Cukai, Caj Perkhidmatan & Pratetap: aktifkan SST (Ditambah atau Termasuk), Caj Perkhidmatan %, dan semak pratonton langsung RM 100.00.',
+          },
+          alt: {
+            en: 'Risev Tax, Service Charge and Presets settings modal showing 6 percent SST, 10 percent Service Charge, and live RM 116.60 preview',
+            ms: 'Skrin tetapan Cukai, Caj Perkhidmatan dan Pratetap Risev memaparkan SST 6 peratus, Caj Perkhidmatan 10 peratus, dan pratonton langsung RM 116.60',
+          },
+        },
+      ],
       table: {
         title: {
           en: 'Added vs. Included Tax Example (RM 100.00 Order)',
@@ -429,20 +495,37 @@ export const dailyCounterAndPos: Playbook = {
       },
       instructions: {
         en: [
-          'Choose Paper Width: Select 58mm (compact portable printers, 32 chars/line) or 80mm (standard counter printers like Epson TM-T82 / Xprinter XP-80, 48 chars/line).',
+          'Choose Paper Width: Select 58mm (compact portable printers, 32 chars/line) or 80mm (standard counter printers like Epson TM-T82 / Xprinter XP-80, 48 chars/line) in Receipt Printer Settings (Figure 08).',
           'Pick your Print Method: Keep Universal Print for iPad, iPhone, Android, Mac & Windows (works with any AirPrint, Android Print Service, or OS thermal driver), OR pick Direct USB (WebUSB) / Direct Bluetooth (BLE) on Chrome or Edge and tap Connect for instant silent ESC/POS printing.',
           'Optional Auto-Print & RJ11 Cash Drawer Kick: Toggle Auto-Print After Checkout to print receipts automatically after each sale, and toggle Kick Cash Drawer on Cash Sale to pop open your RJ11 drawer automatically on Cash and Split-Cash payments (requires Direct USB or Bluetooth ESC/POS).',
           'Add an optional Custom Receipt Footer (e.g. "Thank you! Goods sold are not refundable."), tap Test Print to check alignment on your paper roll, and tap Save Printer Settings.',
           'Print Receipts & Z-Reports anytime: Tap Print on the Receipt Preview screen after checkout, or tap Print Z-Report when closing a Cash Register shift (or under Customers → Reports → Cash Register).',
         ],
         ms: [
-          'Pilih Lebar Kertas: Pilih 58mm (pencetak mudah alih, 32 aksara/baris) atau 80mm (pencetak kaunter standard seperti Epson TM-T82 / Xprinter XP-80, 48 aksara/baris).',
+          'Pilih Lebar Kertas: Pilih 58mm (pencetak mudah alih, 32 aksara/baris) atau 80mm (pencetak kaunter standard seperti Epson TM-T82 / Xprinter XP-80, 48 aksara/baris) dalam Tetapan Pencetak Resit (Rajah 08).',
           'Pilih Kaedah Cetakan: Kekalkan Cetakan Universal untuk iPad, iPhone, Android, Mac & Windows (serasi dengan AirPrint, Android Print Service, atau pemacu terma OS), ATAU pilih USB Terus (WebUSB) / Bluetooth Terus (BLE) di Chrome atau Edge dan ketik Sambung untuk cetakan ESC/POS pantas tanpa dialog.',
           'Pilihan Cetak Automatik & Buka Laci Tunai RJ11: Hidupkan Cetak Automatik Selepas Bayaran untuk mencetak resit terus selepas jualan, dan hidupkan Buka Laci Tunai Untuk Jualan Tunai supaya laci RJ11 terbuka secara automatik bagi bayaran Tunai dan Pecah-Tunai (perlukan USB atau Bluetooth ESC/POS terus).',
           'Tambah Nota Kaki Resit pilihan (cth. "Terima kasih! Barangan dijual tidak boleh dipulangkan."), ketik Uji Cetak untuk menyemak penjajaran kertas, dan ketik Simpan Tetapan Pencetak.',
           'Cetak Resit & Laporan Z bila-bila masa: Ketik Cetak pada skrin Pratonton Resit selepas bayaran, atau ketik Cetak Laporan Z semasa menutup syif Daftar Tunai (atau di bawah Pelanggan → Laporan → Daftar Tunai).',
         ],
       },
+      figures: [
+        {
+          src: {
+            en: '/guides/pos-nfc-and-void-sales/en/09_printer_settings.png',
+            ms: '/guides/pos-nfc-and-void-sales/ms/09_printer_settings.png',
+          },
+          figureNo: '08',
+          caption: {
+            en: 'Receipt Printer Settings modal: pick 58mm or 80mm paper, choose Universal Print vs Direct USB/Bluetooth ESC/POS, and run a Test Print.',
+            ms: 'Tetapan Pencetak Resit: pilih kertas 58mm atau 80mm, pilih Cetakan Universal atau USB/Bluetooth ESC/POS Terus, dan jalankan Uji Cetak.',
+          },
+          alt: {
+            en: 'Risev Receipt Printer Settings modal showing 58mm and 80mm paper options, Universal Print, Direct USB, Direct Bluetooth, and Test Print button',
+            ms: 'Skrin Tetapan Pencetak Resit Risev memaparkan pilihan kertas 58mm dan 80mm, Cetakan Universal, USB Terus, Bluetooth Terus, dan butang Uji Cetak',
+          },
+        },
+      ],
       optionCards: [
         {
           badge: { en: 'WORKS EVERYWHERE', ms: 'SERASI SEMUA PERANTI' },
