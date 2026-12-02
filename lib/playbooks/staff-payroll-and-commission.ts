@@ -9,20 +9,20 @@ export const staffPayrollAndCommission: Playbook = {
     ms: 'BUKU PANDUAN PENIAGA · PANDUAN 05',
   },
   badge: {
-    en: 'GUIDE 05 · STAFF, ATTENDANCE & SLIP GAJI',
-    ms: 'PANDUAN 05 · STAF, KEHADIRAN & SLIP GAJI',
+    en: 'GUIDE 05 · STAFF, SHIFTS, ATTENDANCE & SLIP GAJI',
+    ms: 'PANDUAN 05 · STAF, SYIF, KEHADIRAN & SLIP GAJI',
   },
   title: {
-    en: 'Add Staff, Track Attendance, Commission & Monthly Slip Gaji',
-    ms: 'Tambah Staf, Rekod Kehadiran, Komisen & Slip Gaji Bulanan',
+    en: 'Add Staff, Set Shifts, Track Attendance, Commission & Slip Gaji',
+    ms: 'Tambah Staf, Tetapkan Syif, Kehadiran, Komisen & Slip Gaji',
   },
   summary: {
-    en: 'Give each worker their own cashier login, track clock-ins automatically, calculate both fixed salary and sales commission, and review clean monthly Slip Gaji totals before payday.',
-    ms: 'Beri setiap pekerja akses juruwang sendiri, rekod waktu masuk kerja secara automatik, kira gaji asas serta komisen jualan, dan semak jumlah Slip Gaji bulanan sebelum hari gaji.',
+    en: 'Give each worker their own cashier login, set weekly shift schedules and off days, track clock-ins automatically, calculate fixed salary and sales commission, and review monthly Slip Gaji totals before payday.',
+    ms: 'Beri setiap pekerja akses juruwang sendiri, tetapkan jadual syif mingguan dan hari cuti, rekod waktu masuk kerja secara automatik, kira gaji asas serta komisen jualan, dan semak Slip Gaji bulanan sebelum hari gaji.',
   },
   readTime: {
-    en: '7 min read',
-    ms: '7 minit bacaan',
+    en: '8 min read',
+    ms: '8 minit bacaan',
   },
   icon: 'users',
   keywords: [
@@ -37,6 +37,16 @@ export const staffPayrollAndCommission: Playbook = {
     'kehadiran',
     'clock in',
     'shift',
+    'syif',
+    'work schedule',
+    'jadual kerja',
+    'weekly pattern',
+    'jadual mingguan',
+    'roster',
+    'day off',
+    'hari cuti',
+    'overnight shift',
+    'syif malam',
     'commission',
     'komisen',
     'salary',
@@ -62,16 +72,21 @@ export const staffPayrollAndCommission: Playbook = {
     },
     {
       stepNo: '02',
+      label: { en: 'Set Staff Shifts', ms: 'Tetapkan Syif Staf' },
+      detail: { en: 'Weekly pattern, off days & overnight', ms: 'Jadual mingguan, hari cuti & syif malam' },
+    },
+    {
+      stepNo: '03',
       label: { en: 'Track Attendance', ms: 'Rekod Kehadiran' },
       detail: { en: 'Clock-in, grace period & shift lock', ms: 'Masuk kerja, tempoh lewat & kunci syif' },
     },
     {
-      stepNo: '03',
+      stepNo: '04',
       label: { en: 'Salary & Commission', ms: 'Gaji & Komisen' },
       detail: { en: 'Fixed salary, mixed, or 100% split', ms: 'Gaji tetap, campuran, atau komisen penuh' },
     },
     {
-      stepNo: '04',
+      stepNo: '05',
       label: { en: 'Monthly Slip Gaji', ms: 'Slip Gaji Bulanan' },
       detail: { en: 'Review net pay & share PDF', ms: 'Semak gaji bersih & kongsi PDF' },
     },
@@ -150,6 +165,79 @@ export const staffPayrollAndCommission: Playbook = {
     {
       number: '02',
       title: {
+        en: 'Set Weekly Staff Shifts & One-Day Overrides',
+        ms: 'Tetapkan Jadual Syif Mingguan & Perubahan Harian',
+      },
+      duration: { en: '2 minutes', ms: '2 minit' },
+      path: {
+        en: 'Profile → Manage Staff → Team → Tap a Staff Member → Work Schedule',
+        ms: 'Profil → Urus Staf → Pasukan → Ketik Nama Staf → Jadual Kerja',
+      },
+      intro: {
+        en: 'Set each worker’s recurring weekly shift once, then adjust individual dates whenever someone swaps shifts, covers a teammate, or takes a special day off.',
+        ms: 'Tetapkan jadual syif mingguan setiap pekerja sekali sahaja, kemudian ubah tarikh tertentu bila-bila masa staf bertukar syif, menggantikan rakan, atau mengambil hari cuti khas.',
+      },
+      instructions: {
+        en: [
+          'Open Manage Staff → Team, tap a staff member to open their Staff Profile, then tap Work Schedule to expand the 7-day strip.',
+          'Tap Set a weekly pattern to create their repeating schedule. Choose which weekdays apply (use Mon–Sat or Every day for one-tap selection), set Start and End hours using the − / + steppers or exact HH:MM input, and tap Save shift.',
+          'For regular rest days (such as Sunday), select that weekday and switch on Day off — scheduled off days are never counted as absent. For overnight shifts that run past midnight (e.g. 22:00 to 02:00), tick Ends next day.',
+          'To change just one date (e.g. covering a colleague), use ‹ / › to pick the week, tap that date on the strip, edit the hours or add an optional note, and tap Save shift. Tap Use the weekly pattern instead anytime to revert a date back to the usual rule.',
+        ],
+        ms: [
+          'Buka Urus Staf → Pasukan, ketik nama pekerja untuk membuka Profil Staf, kemudian tekan Jadual Kerja untuk memaparkan jadual 7 hari.',
+          'Tekan Tetapkan jadual mingguan untuk cipta jadual berulang. Pilih hari bekerja (guna pintasan Isnin–Sabtu atau Setiap hari), tetapkan waktu Mula dan Tamat dengan butang − / + atau taip format HH:MM, kemudian tekan Simpan syif.',
+          'Untuk hari rehat tetap (contohnya Ahad), pilih hari tersebut dan aktifkan Hari cuti — hari cuti dijadualkan tidak akan dikira tidak hadir. Untuk syif malam melepasi tengah malam (cth. 22:00 hingga 02:00), tandakan Tamat esok hari.',
+          'Untuk ubah satu tarikh khas sahaja (cth. ganti rakan sekerja), guna anak panah ‹ / › untuk pilih minggu, ketik tarikh berkenaan, ubah waktu atau tambah nota pilihan, dan tekan Simpan syif. Tekan Guna jadual mingguan bila-bila masa untuk kembali ke jadual biasa.',
+        ],
+      },
+      callout: {
+        kind: 'tip',
+        title: {
+          en: 'Why setting staff shifts saves time everywhere',
+          ms: 'Kenapa tetapan syif menjimatkan masa di seluruh sistem',
+        },
+        body: {
+          en: 'Your shift schedule automatically powers late-arrival checks, hides off-day staff from customer online booking slots, enforces POS Shift Lock, and groups counter transactions into Sales by shift reports (including overnight shifts).',
+          ms: 'Jadual syif anda menggerakkan semakan lewat hadir secara automatik, menyembunyikan staf yang bercuti daripada slot tempahan pelanggan, menguatkuasakan Kunci Syif POS, dan menyusun transaksi kaunter ke dalam laporan Jualan ikut syif (termasuk syif malam).',
+        },
+      },
+      figures: [
+        {
+          src: {
+            en: '/guides/attendance-shift-lock-payslip/en/05_work_schedule.png',
+            ms: '/guides/attendance-shift-lock-payslip/ms/05_work_schedule.png',
+          },
+          figureNo: '03',
+          caption: {
+            en: 'Staff Profile → Work Schedule: tap any day for a one-off override, or tap Set a weekly pattern for repeating shifts.',
+            ms: 'Profil Staf → Jadual Kerja: ketik mana-mana hari untuk perubahan khas, atau tekan Tetapkan jadual mingguan untuk syif berulang.',
+          },
+          alt: {
+            en: 'Risev Staff Profile Work Schedule Strip',
+            ms: 'Paparan Jadual Kerja Profil Staf Risev',
+          },
+        },
+        {
+          src: {
+            en: '/guides/attendance-shift-lock-payslip/en/06_weekly_pattern_sheet.png',
+            ms: '/guides/attendance-shift-lock-payslip/ms/06_weekly_pattern_sheet.png',
+          },
+          figureNo: '04',
+          caption: {
+            en: 'Weekly pattern editor: apply the same shift across Mon–Sat at once, toggle Day off, or enable Ends next day for overnight hours.',
+            ms: 'Editor Jadual Mingguan: tetapkan syif sama untuk Isnin–Sabtu serentak, aktifkan Hari cuti, atau tandakan Tamat esok hari untuk syif malam.',
+          },
+          alt: {
+            en: 'Risev Weekly Shift Pattern Editor',
+            ms: 'Editor Jadual Syif Mingguan Risev',
+          },
+        },
+      ],
+    },
+    {
+      number: '03',
+      title: {
         en: 'Track Daily Attendance & Optional Shift Lock',
         ms: 'Rekod Kehadiran Harian & Kunci Syif (Pilihan)',
       },
@@ -182,7 +270,7 @@ export const staffPayrollAndCommission: Playbook = {
             en: '/guides/attendance-shift-lock-payslip/en/01_attendance_today.png',
             ms: '/guides/attendance-shift-lock-payslip/ms/01_attendance_today.png',
           },
-          figureNo: '03',
+          figureNo: '05',
           caption: {
             en: 'See who is clocked in right now, total hours worked, and any late arrivals at a glance.',
             ms: 'Lihat siapa yang sedang bertugas, jumlah jam bekerja, dan rekod lewat dalam satu paparan.',
@@ -197,7 +285,7 @@ export const staffPayrollAndCommission: Playbook = {
             en: '/guides/attendance-shift-lock-payslip/en/02_attendance_policy.png',
             ms: '/guides/attendance-shift-lock-payslip/ms/02_attendance_policy.png',
           },
-          figureNo: '04',
+          figureNo: '06',
           caption: {
             en: 'Set late grace periods, yearly leave quotas, and Shift Lock rules for your shop.',
             ms: 'Tetapkan tempoh kelonggaran lewat, kuota cuti tahunan, dan peraturan Kunci Syif untuk kedai anda.',
@@ -210,7 +298,7 @@ export const staffPayrollAndCommission: Playbook = {
       ],
     },
     {
-      number: '03',
+      number: '04',
       title: {
         en: 'Choose How You Pay Each Worker (Fixed Salary, Commission, or Both)',
         ms: 'Pilih Cara Bayaran Setiap Pekerja (Gaji Tetap, Komisen, atau Kedua-duanya)',
@@ -292,7 +380,7 @@ export const staffPayrollAndCommission: Playbook = {
             en: '/guides/staff-commission-barbershop/en/04_commission_rate.png',
             ms: '/guides/staff-commission-barbershop/ms/04_commission_rate.png',
           },
-          figureNo: '05',
+          figureNo: '07',
           caption: {
             en: 'Configure a percentage or fixed-RM commission rule (for Everyone, Per Staff, or Per Item) and preview live sample payouts.',
             ms: 'Tetapkan peraturan komisen peratus atau RM tetap (untuk Semua, Ikut Staf, atau Ikut Item) dan uji contoh kiraan secara langsung.',
@@ -305,7 +393,7 @@ export const staffPayrollAndCommission: Playbook = {
       ],
     },
     {
-      number: '04',
+      number: '05',
       title: {
         en: 'Review Monthly Slip Gaji & Pay Your Team',
         ms: 'Semak Slip Gaji Bulanan & Bayar Pasukan Anda',
@@ -369,7 +457,7 @@ export const staffPayrollAndCommission: Playbook = {
             en: '/guides/attendance-shift-lock-payslip/en/03_payroll_overview.png',
             ms: '/guides/attendance-shift-lock-payslip/ms/03_payroll_overview.png',
           },
-          figureNo: '06',
+          figureNo: '08',
           caption: {
             en: 'Monthly Payroll Overview shows every worker’s total earnings and payment status.',
             ms: 'Ringkasan Gaji Bulanan memaparkan jumlah pendapatan setiap pekerja dan status bayaran.',
@@ -384,7 +472,7 @@ export const staffPayrollAndCommission: Playbook = {
             en: '/guides/attendance-shift-lock-payslip/en/04_staff_payslip_card.png',
             ms: '/guides/attendance-shift-lock-payslip/ms/04_staff_payslip_card.png',
           },
-          figureNo: '07',
+          figureNo: '09',
           caption: {
             en: 'Open any worker’s Slip Gaji breakdown to inspect basic pay, commission, deductions, and export PDF.',
             ms: 'Buka butiran Slip Gaji mana-mana pekerja untuk semak gaji asas, komisen, potongan, dan eksport PDF.',
@@ -407,11 +495,13 @@ export const staffPayrollAndCommission: Playbook = {
       items: {
         en: [
           'Every worker has their own staff account (no shared owner password)',
+          'Weekly shift pattern and regular rest days are saved under Work Schedule',
           'Role permissions hide sensitive shop settings from cashiers',
           'Basic salary and/or commission rate is saved for each worker',
         ],
         ms: [
           'Setiap pekerja mempunyai akaun staf sendiri (tidak berkongsi kata laluan pemilik)',
+          'Jadual syif mingguan dan hari cuti tetap telah disimpan di bahagian Jadual Kerja',
           'Kebenaran peranan menyembunyikan tetapan sensitif daripada juruwang',
           'Gaji asas dan/atau kadar komisen telah disimpan untuk setiap pekerja',
         ],
@@ -434,6 +524,26 @@ export const staffPayrollAndCommission: Playbook = {
     },
   ],
   faqs: [
+    {
+      question: {
+        en: 'How do I set a night shift that ends after midnight?',
+        ms: 'Bagaimanakah cara menetapkan syif malam yang tamat selepas tengah malam?',
+      },
+      answer: {
+        en: 'Open the worker’s Work Schedule, enter the start and end hours (for example, Start 22:00 and End 02:00), and tick Ends next day before tapping Save shift. Risev calculates the full overnight duration and attributes midnight-crossing POS sales to that same shift.',
+        ms: 'Buka Jadual Kerja pekerja, masukkan masa mula dan tamat (contohnya Mula 22:00 dan Tamat 02:00), dan tandakan Tamat esok hari sebelum menekan Simpan syif. Risev akan mengira tempoh penuh syif malam dan memadankan jualan POS selepas tengah malam kepada syif yang sama.',
+      },
+    },
+    {
+      question: {
+        en: 'Can I change a staff member’s shift for just one day without editing their weekly pattern?',
+        ms: 'Bolehkah saya tukar syif staf untuk satu hari sahaja tanpa mengubah jadual mingguan?',
+      },
+      answer: {
+        en: 'Yes. Tap that specific date on the 7-day Work Schedule strip to set a one-day override (new hours, a special day off, or a cover note). Your repeating weekly pattern stays untouched, and you can tap Use the weekly pattern instead anytime to revert that date.',
+        ms: 'Boleh. Ketik tarikh tertentu pada jalur Jadual Kerja 7 hari untuk menetapkan perubahan satu hari (waktu baharu, hari cuti khas, atau nota ganti). Jadual mingguan biasa kekal tidak berubah, dan anda boleh menekan Guna jadual mingguan bila-bila masa untuk kembali ke jadual asal.',
+      },
+    },
     {
       question: {
         en: 'Is the Risev Payslip an official monthly Slip Gaji?',
@@ -488,6 +598,13 @@ export const staffPayrollAndCommission: Playbook = {
       definition: {
         en: 'The staff tag chosen during checkout that tells Risev who gets credit and commission for that sale.',
         ms: 'Nama staf yang dipilih semasa bayaran supaya Risev tahu siapa layak menerima rekod jualan dan komisen.',
+      },
+    },
+    {
+      term: { en: 'Weekly Pattern', ms: 'Jadual Mingguan' },
+      definition: {
+        en: 'A staff member’s repeating weekday shift rule (hours, overnight flag, and regular off days) that automatically fills each week.',
+        ms: 'Peraturan syif berulang mengikut hari bekerja (waktu syif, tanda syif malam, dan hari cuti tetap) yang mengisi jadual setiap minggu secara automatik.',
       },
     },
     {
