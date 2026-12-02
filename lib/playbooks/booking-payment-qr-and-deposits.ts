@@ -54,6 +54,11 @@ export const bookingPaymentQrAndDeposits: Playbook = {
     'hold timer',
     'no show',
     'tidak hadir',
+    'crop',
+    'crop qr',
+    'auto-trim',
+    'trim',
+    'potong qr',
   ],
   overview: [
     {
@@ -96,14 +101,14 @@ export const bookingPaymentQrAndDeposits: Playbook = {
       instructions: {
         en: [
           'Open Bookings → Booking Page and scroll down to Deposit Payment QR & Bank Details.',
-          'Upload your DuitNow QR image (PNG, JPG, or WEBP up to 5 MB) so customers can scan or save it directly into MAE, TNG eWallet, or any Malaysian banking app.',
+          'Upload your DuitNow QR poster or bank-app screenshot (PNG, JPG, or WebP — up to 15 MB before cropping on web). The Crop Payment QR modal automatically trims empty margins from tall MAE, TNG eWallet, or CIMB OCTO screenshots while keeping a safe QR quiet zone; adjust corners or choose Auto-Trim, Square 1:1, or Full Image, then tap Use Cropped QR.',
           'Fill in your Bank Name, Account Number, Account Holder Name, and optional DuitNow ID (Phone / SSM).',
           'Under Appointment Deposit Default, choose Off, Fixed RM, Percentage (%), or Full 100%, then pick the Slot Hold Window (15m, 20m, 30m, or 60m) before unpaid slots auto-release.',
           'Tap Save Payment & Deposit Settings to publish immediately to your public booking page.',
         ],
         ms: [
           'Buka Tempahan → Halaman Tempahan dan tatal ke bawah ke bahagian Deposit Payment QR & Bank Details.',
-          'Muat naik gambar DuitNow QR anda (PNG, JPG, atau WEBP sehingga 5 MB) supaya pelanggan boleh imbas atau simpan terus ke aplikasi MAE, TNG eWallet, atau mana-mana aplikasi perbankan Malaysia.',
+          'Muat naik poster DuitNow QR atau tangkap layar aplikasi bank anda (PNG, JPG, atau WebP — sehingga 15 MB sebelum dipotong di web). Alat Crop Payment QR akan memotong ruang kosong daripada tangkap layar MAE, TNG eWallet, atau CIMB OCTO secara automatik sambil mengekalkan ruang tepi QR yang selamat; laraskan bucu atau pilih Auto-Trim, Square 1:1, atau Full Image, kemudian tekan Use Cropped QR.',
           'Isi Nama Bank, Nombor Akaun, Nama Pemegang Akaun, dan ID DuitNow (Telefon / SSM) jika ada.',
           'Di bawah Tetapan Deposit Lalai, pilih Tutup, RM Tetap, Peratus (%), atau Penuh 100%, kemudian pilih Tempoh Kunci Slot (15m, 20m, 30m, atau 60m) sebelum slot yang tidak dibayar dilepaskan secara automatik.',
           'Tekan Save Payment & Deposit Settings untuk mengaktifkan serta-merta di halaman tempahan awam anda.',
@@ -137,7 +142,7 @@ export const bookingPaymentQrAndDeposits: Playbook = {
             en: '/guides/booking-payment-qr-and-deposits/en/01_merchant_qr_setup.png',
             ms: '/guides/booking-payment-qr-and-deposits/ms/01_merchant_qr_setup.png',
           },
-          figureNo: '01',
+          figureNo: '01A',
           caption: {
             en: 'Upload your DuitNow QR, bank details, and slot hold window once under Bookings → Booking Page.',
             ms: 'Muat naik DuitNow QR, butiran bank, dan tempoh kunci slot sekali sahaja di bawah Tempahan → Halaman Tempahan.',
@@ -145,6 +150,21 @@ export const bookingPaymentQrAndDeposits: Playbook = {
           alt: {
             en: 'Merchant Deposit Payment QR and Bank Details setup card in Risev',
             ms: 'Kad tetapan DuitNow QR dan butiran bank peniaga di Risev',
+          },
+        },
+        {
+          src: {
+            en: '/guides/booking-payment-qr-and-deposits/en/01b_merchant_qr_crop.png',
+            ms: '/guides/booking-payment-qr-and-deposits/ms/01b_merchant_qr_crop.png',
+          },
+          figureNo: '01B',
+          caption: {
+            en: 'Crop Payment QR automatically trims empty bank-app margins with draggable corners and Auto-Trim, Square 1:1, or Full Image presets.',
+            ms: 'Crop Payment QR memotong ruang kosong tangkap layar bank secara automatik dengan bucu boleh laras serta pilihan Auto-Trim, Square 1:1, atau Full Image.',
+          },
+          alt: {
+            en: 'Crop Payment QR modal showing auto-trimmed margins around a DuitNow QR screenshot',
+            ms: 'Modal Crop Payment QR yang memotong ruang kosong tangkap layar DuitNow QR secara automatik',
           },
         },
       ],
@@ -167,12 +187,12 @@ export const bookingPaymentQrAndDeposits: Playbook = {
       instructions: {
         en: [
           'The customer sees PENDING DEPOSIT badges and a ticking hold timer (for example, 29m 33s left) showing how long the slot is reserved.',
-          'They tap Save QR Image (for MAE / TNG / Bank App) to download your DuitNow QR to their gallery, or tap Account / DuitNow ID to copy your bank details in one tap.',
+          'They can tap the QR code to enlarge it full-screen, tap Save QR Image (for MAE / TNG / Bank App) to save it to their gallery, or tap Account / DuitNow ID to copy your bank details in one tap.',
           'After completing payment in their banking app, they return to the pass, tap Upload Receipt (PDF / Image), add an optional transfer reference note, and tap Submit Proof.',
         ],
         ms: [
           'Pelanggan melihat lencana PENDING DEPOSIT dan pemasa undur langsung (contohnya 29m 33s berbaki) yang menunjukkan baki masa slot dikunci.',
-          'Mereka menekan butang Save QR Image untuk menyimpan DuitNow QR ke galeri telefon (untuk MAE / TNG / aplikasi bank), atau tekan Nombor Akaun / ID DuitNow untuk salin butiran bank dalam satu sentuhan.',
+          'Mereka boleh tekan kod QR untuk besarkan ke skrin penuh, tekan butang Save QR Image untuk menyimpan DuitNow QR ke galeri telefon (untuk MAE / TNG / aplikasi bank), atau tekan Nombor Akaun / ID DuitNow untuk salin butiran bank dalam satu sentuhan.',
           'Selepas selesai membuat pindahan di aplikasi bank, mereka kembali ke pas tempahan, tekan Upload Receipt (PDF / Image), isi nota rujukan jika mahu, dan tekan Submit Proof.',
         ],
       },
@@ -348,13 +368,13 @@ export const bookingPaymentQrAndDeposits: Playbook = {
       heading: { en: 'Store & Outlet Setup', ms: 'Tetapan Kedai & Cawangan' },
       items: {
         en: [
-          'Uploaded a crisp DuitNow QR poster under Bookings → Booking Page',
+          'Uploaded and auto-trimmed your DuitNow QR poster or bank screenshot under Bookings → Booking Page',
           'Filled in Bank Name, Account Holder Name, and Account Number for manual transfers',
           'Picked your default deposit amount (Fixed RM, %, or 100%) and slot hold window (15m–60m)',
           'Added per-branch QR overrides in Branches if outlets use separate bank accounts',
         ],
         ms: [
-          'Muat naik poster DuitNow QR yang jelas di Tempahan → Halaman Tempahan',
+          'Muat naik dan potong ruang kosong poster DuitNow QR atau tangkap layar bank di Tempahan → Halaman Tempahan',
           'Isi Nama Bank, Nama Pemegang Akaun, dan Nombor Akaun untuk pindahan manual',
           'Pilih kadar deposit lalai (RM Tetap, %, atau 100%) dan tempoh kunci slot (15m–60m)',
           'Tambah tetapan QR khas cawangan di Cawangan jika cawangan guna akaun bank berbeza',
@@ -416,6 +436,16 @@ export const bookingPaymentQrAndDeposits: Playbook = {
       answer: {
         en: 'No. Deposit verification and rejection are scoped strictly to the store owner and active staff assigned to that booking’s outlet.',
         ms: 'Tidak boleh. Pengesahan dan penolakan deposit dihadkan secara ketat kepada pemilik kedai dan staf aktif yang ditugaskan di cawangan tempahan tersebut sahaja.',
+      },
+    },
+    {
+      question: {
+        en: 'Can I upload a full phone screenshot from Maybank MAE, TNG eWallet, or CIMB OCTO?',
+        ms: 'Bolehkah saya muat naik tangkap layar telefon daripada Maybank MAE, TNG eWallet, atau CIMB OCTO?',
+      },
+      answer: {
+        en: 'Yes. Upload the screenshot directly (up to 15 MB on web) — the Crop Payment QR tool automatically trims empty outer margins while keeping a safe QR quiet zone, and lets you drag corners or switch between Auto-Trim, Square 1:1, and Full Image before saving. On mobile apps, the native cropper opens right after you pick the image.',
+        ms: 'Boleh. Muat naik tangkap layar tersebut terus (sehingga 15 MB di web) — alat Crop Payment QR akan memotong ruang kosong di sekeliling secara automatik sambil mengekalkan ruang tepi QR yang selamat, dan anda boleh seret bucu atau pilih Auto-Trim, Square 1:1, atau Full Image sebelum simpan. Di aplikasi telefon, alat potong gambar akan terbuka terus selepas anda memilih gambar.',
       },
     },
   ],
