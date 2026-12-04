@@ -17,12 +17,12 @@ export const onlineBookingsGuide: Playbook = {
     ms: 'Terima Tempahan Dalam Talian Melalui Pautan Kedai Anda',
   },
   summary: {
-    en: 'Let customers book in-store appointments, door-to-door mobile services (with area transport fees), hotel or homestay rooms, or sports courts 24/7 from your Instagram bio or WhatsApp — with live availability and zero double-bookings.',
-    ms: 'Benarkan pelanggan menempah janji temu di kedai, servis bergerak ke rumah (dengan caj pengangkutan ikut kawasan), bilik hotel/homestay, atau gelanggang sukan 24 jam melalui bio Instagram atau WhatsApp — dengan kekosongan langsung dan sifar tempahan bertindih.',
+    en: 'Let customers book in-store appointments, door-to-door mobile services (with area transport fees), hotel or homestay rooms, or sports courts 24/7 from your Instagram bio or WhatsApp — with store-wide timing rules, live availability, and zero double-bookings.',
+    ms: 'Benarkan pelanggan menempah janji temu di kedai, servis bergerak ke rumah (dengan caj pengangkutan ikut kawasan), bilik hotel/homestay, atau gelanggang sukan 24 jam melalui bio Instagram atau WhatsApp — lengkap dengan peraturan masa kedai, kekosongan langsung, dan sifar tempahan bertindih.',
   },
   readTime: {
-    en: '8 min read',
-    ms: '8 minit bacaan',
+    en: '9 min read',
+    ms: '9 minit bacaan',
   },
   icon: 'calendar',
   keywords: [
@@ -61,6 +61,17 @@ export const onlineBookingsGuide: Playbook = {
     'kawasan servis',
     'waze',
     'google maps',
+    'timing rules',
+    'peraturan masa',
+    'advance notice',
+    'notis awal',
+    'cancellation cutoff',
+    'had pembatalan',
+    'buffer',
+    'masa selang',
+    'bulk apply',
+    'festive',
+    'musim perayaan',
   ],
   overview: [
     {
@@ -92,6 +103,11 @@ export const onlineBookingsGuide: Playbook = {
       stepNo: '06',
       label: { en: 'Maps & Waze Crew', ms: 'Navigasi Waze & Maps' },
       detail: { en: '1-tap route & POS transport line', ms: 'Laluan 1-sentuh & caj di POS' },
+    },
+    {
+      stepNo: '07',
+      label: { en: 'Timing Rules', ms: 'Peraturan Masa' },
+      detail: { en: '1-tap notice, cancel & buffer', ms: 'Notis, batal & selang 1-sentuh' },
     },
   ],
   steps: [
@@ -407,6 +423,64 @@ export const onlineBookingsGuide: Playbook = {
         },
       ],
     },
+    {
+      number: '07',
+      title: {
+        en: 'Set Store-Wide Timing Rules & Apply to All Services in One Tap',
+        ms: 'Tetapkan Peraturan Masa Kedai & Guna pada Semua Servis dalam Satu Sentuhan',
+      },
+      duration: { en: '1 minute', ms: '1 minit' },
+      path: {
+        en: 'Bookings → Booking Page → Booking Timing Rules',
+        ms: 'Tempahan → Halaman Tempahan → Peraturan Masa Tempahan',
+      },
+      intro: {
+        en: 'Running 20 or 100 services in your catalogue? Instead of editing advance notice, cancellation cutoff, and slot buffer one service at a time, configure your store defaults once and apply them across every bookable service in a single tap — ideal for switching between normal days (e.g. 30 min notice) and festive seasons like Raya (e.g. 14–21 days).',
+        ms: 'Ada 20 atau 100 servis dalam katalog anda? Daripada menyunting notis awal, had pembatalan, dan masa selang satu per satu, tetapkan peraturan kedai sekali sahaja dan gunakan pada semua servis yang boleh ditempah dengan satu sentuhan — sangat mudah untuk bertukar antara hari biasa (contoh: 30 minit) dan musim perayaan seperti Raya (contoh: 14–21 hari).',
+      },
+      instructions: {
+        en: [
+          'Open Bookings → Booking Page and expand Booking Timing Rules.',
+          'Tap Advance booking notice, Cancellation cutoff, or Buffer between slots to adjust each rule using the − / + stepper (or type any number) and switch units between Min, Hours, and Days.',
+          'Tap the yellow Save & Apply to All Services button to update your store defaults and every bookable service in your catalogue at once.',
+          'Want to keep custom overrides on existing services? Tap Save as Default for New Services Only so only newly added services inherit these timing rules.',
+        ],
+        ms: [
+          'Buka Tempahan → Halaman Tempahan dan kembangkan bahagian Peraturan Masa Tempahan.',
+          'Tekan Notis tempahan awal, Had masa pembatalan, atau Masa selang antara slot untuk laraskan setiap peraturan menggunakan butang − / + (atau taip nombor) dan tukar unit antara Minit, Jam, dan Hari.',
+          'Tekan butang kuning Simpan & Guna pada Semua Servis untuk mengemas kini tetapan kedai serta semua servis yang boleh ditempah dalam katalog anda serentak.',
+          'Mahu kekalkan tetapan khas pada servis sedia ada? Tekan Simpan untuk Servis Baharu Sahaja supaya hanya servis yang baru ditambah mengikuti peraturan masa ini.',
+        ],
+      },
+      callout: {
+        kind: 'tip',
+        title: {
+          en: 'Customers only see bookable slots — even for 14-day festive windows',
+          ms: 'Pelanggan hanya nampak slot yang sah — termasuk tempahan awal 14 hari musim perayaan',
+        },
+        body: {
+          en: 'Your public booking page automatically hides slots inside your advance notice window. When you set multi-day festive notice (such as 7, 14, or 21 days), the calendar jumps straight to the earliest eligible date so customers never waste taps on unavailable days.',
+          ms: 'Halaman tempahan awam anda menyembunyikan slot dalam tempoh notis awal secara automatik. Apabila anda menetapkan notis berbilang hari (seperti 7, 14, atau 21 hari), kalendar terus melompat ke tarikh terawal yang layak supaya pelanggan tidak membuang masa menekan hari yang tidak tersedia.',
+        },
+      },
+      figures: [
+        {
+          src: {
+            en: '/guides/online-bookings-stays-courts/en/07_booking_timing_rules.png',
+            ms: '/guides/online-bookings-stays-courts/ms/07_booking_timing_rules.png',
+          },
+          figureNo: '07',
+          caption: {
+            en: 'Adjust Advance booking notice, Cancellation cutoff, and Buffer between slots in one place, then apply to your entire catalogue in one tap.',
+            ms: 'Laraskan Notis tempahan awal, Had masa pembatalan, dan Masa selang antara slot di satu tempat, kemudian gunakan pada seluruh katalog dengan satu sentuhan.',
+          },
+          alt: {
+            en: 'Risev Booking Timing Rules with Numeric Stepper, Unit Switcher, and Save & Apply to All Services',
+            ms: 'Peraturan Masa Tempahan Risev dengan Pelaras Nombor, Unit Minit/Jam/Hari, dan Simpan & Guna pada Semua Servis',
+          },
+        },
+      ],
+    },
   ],
   checklistTitle: {
     en: 'Online Booking Launch Checklist',
@@ -420,12 +494,14 @@ export const onlineBookingsGuide: Playbook = {
           'Store opening hours are accurate in Edit Store Profile',
           'Bookable services, rooms, or courts are added in Catalogue (Guide 03)',
           'For mobile/door-to-door services: Service Areas & Transport fees are saved and items are set to At Customer Location or Store or Customer Location',
+          'Booking Timing Rules (advance notice, cancellation cutoff, buffer) are set and applied to your catalogue',
           'Upcoming public holidays or off-days are blocked on the calendar',
         ],
         ms: [
           'Waktu operasi kedai tepat di Sunting Profil Kedai',
           'Servis, bilik, atau gelanggang yang boleh ditempah telah ditambah di Katalog (Panduan 03)',
           'Untuk servis bergerak/ke rumah: Kawasan Servis & Pengangkutan disimpan dan item ditetapkan ke At Customer Location atau Store or Customer Location',
+          'Peraturan Masa Tempahan (notis awal, had pembatalan, masa selang) ditetapkan dan digunakan pada katalog anda',
           'Cuti umum atau hari tutup kedai akan datang telah disekat pada kalendar',
         ],
       },
@@ -507,6 +583,16 @@ export const onlineBookingsGuide: Playbook = {
         ms: 'Boleh! Sunting servis tersebut di Katalog dan tetapkan Lokasi kepada Store or Customer Location. Pelanggan akan nampak pilihan Di Kedai atau Di Lokasi Anda semasa tempahan — ruangan alamat dan caj pengangkutan hanya muncul apabila mereka pilih Di Lokasi Anda.',
       },
     },
+    {
+      question: {
+        en: 'I have dozens of services — do I have to change advance booking notice one by one?',
+        ms: 'Saya ada puluhan servis — adakah saya perlu ubah notis tempahan awal satu per satu?',
+      },
+      answer: {
+        en: 'No! Open Bookings → Booking Page → Booking Timing Rules, set your advance notice (for example 30 min on normal days, or 14–21 days during festive seasons), cancellation cutoff, and buffer, then tap Save & Apply to All Services. Every bookable service updates in one tap, and you can still fine-tune individual items in Catalogue whenever needed.',
+        ms: 'Tidak perlu! Buka Tempahan → Halaman Tempahan → Peraturan Masa Tempahan, tetapkan notis awal anda (contohnya 30 minit pada hari biasa, atau 14–21 hari ketika musim perayaan), had pembatalan, dan masa selang, kemudian tekan Simpan & Guna pada Semua Servis. Semua servis dikemas kini serentak dalam satu sentuhan, dan anda masih boleh melaras servis tertentu di Katalog bila-bila masa.',
+      },
+    },
   ],
   glossary: [
     {
@@ -542,6 +628,13 @@ export const onlineBookingsGuide: Playbook = {
       definition: {
         en: 'A flat travel charge configured by neighbourhood or distance tier, added once per door-to-door booking.',
         ms: 'Caj perjalanan tetap yang ditetapkan mengikut kawasan atau tahap jarak, ditambah sekali sahaja bagi setiap tempahan ke rumah.',
+      },
+    },
+    {
+      term: { en: 'Booking Timing Rules', ms: 'Peraturan Masa Tempahan' },
+      definition: {
+        en: 'Store-wide advance booking notice, cancellation cutoff, and slot buffer settings that can be applied across every bookable service in one tap.',
+        ms: 'Tetapan notis tempahan awal, had pembatalan, dan masa selang peringkat kedai yang boleh digunakan pada semua servis dalam satu sentuhan.',
       },
     },
   ],
