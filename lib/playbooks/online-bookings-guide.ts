@@ -17,12 +17,12 @@ export const onlineBookingsGuide: Playbook = {
     ms: 'Terima Tempahan Dalam Talian Melalui Pautan Kedai Anda',
   },
   summary: {
-    en: 'Let customers book appointments, hotel or homestay rooms, or sports courts 24/7 from your Instagram bio or WhatsApp — with live availability and zero double-bookings.',
-    ms: 'Benarkan pelanggan menempah janji temu, bilik hotel/homestay, atau gelanggang sukan 24 jam melalui bio Instagram atau WhatsApp — dengan kekosongan langsung dan sifar tempahan bertindih.',
+    en: 'Let customers book in-store appointments, door-to-door mobile services (with area transport fees), hotel or homestay rooms, or sports courts 24/7 from your Instagram bio or WhatsApp — with live availability and zero double-bookings.',
+    ms: 'Benarkan pelanggan menempah janji temu di kedai, servis bergerak ke rumah (dengan caj pengangkutan ikut kawasan), bilik hotel/homestay, atau gelanggang sukan 24 jam melalui bio Instagram atau WhatsApp — dengan kekosongan langsung dan sifar tempahan bertindih.',
   },
   readTime: {
-    en: '6 min read',
-    ms: '6 minit bacaan',
+    en: '8 min read',
+    ms: '8 minit bacaan',
   },
   icon: 'calendar',
   keywords: [
@@ -49,6 +49,18 @@ export const onlineBookingsGuide: Playbook = {
     'deposit',
     'link',
     'pautan',
+    'door to door',
+    'door-to-door',
+    'mobile service',
+    'servis ke rumah',
+    'car wash bergerak',
+    'mobile detailing',
+    'transport fee',
+    'caj pengangkutan',
+    'service area',
+    'kawasan servis',
+    'waze',
+    'google maps',
   ],
   overview: [
     {
@@ -70,6 +82,16 @@ export const onlineBookingsGuide: Playbook = {
       stepNo: '04',
       label: { en: 'Block Dates', ms: 'Sekat Tarikh' },
       detail: { en: 'Holidays, maintenance & closures', ms: 'Cuti umum, selenggara & tutup kedai' },
+    },
+    {
+      stepNo: '05',
+      label: { en: 'Door-to-Door Areas', ms: 'Kawasan Ke Rumah' },
+      detail: { en: 'Address & transport fee by area', ms: 'Alamat & caj pengangkutan kawasan' },
+    },
+    {
+      stepNo: '06',
+      label: { en: 'Maps & Waze Crew', ms: 'Navigasi Waze & Maps' },
+      detail: { en: '1-tap route & POS transport line', ms: 'Laluan 1-sentuh & caj di POS' },
     },
   ],
   steps: [
@@ -265,6 +287,126 @@ export const onlineBookingsGuide: Playbook = {
         },
       ],
     },
+    {
+      number: '05',
+      title: {
+        en: 'Set Up Door-to-Door & Mobile Services with Area Transport Fees',
+        ms: 'Tetapkan Servis Bergerak & Ke Rumah dengan Caj Pengangkutan Kawasan',
+      },
+      duration: { en: '3 minutes', ms: '3 minit' },
+      path: {
+        en: 'Bookings → Booking Page → Service Areas & Transport',
+        ms: 'Tempahan → Halaman Tempahan → Kawasan Servis & Pengangkutan',
+      },
+      intro: {
+        en: 'Run a mobile car wash, detailing crew, aircond service, home cleaning, home barber, makeup artist, or confinement care? Set your coverage areas and flat transport fees once, then let customers choose At Store or At Your Location right at checkout.',
+        ms: 'Menjalankan servis cuci kereta bergerak, aircond, pembersihan rumah, gunting rambut ke rumah, jurusolek, atau penjagaan berpantang? Tetapkan kawasan liputan dan caj pengangkutan tetap sekali sahaja, kemudian biarkan pelanggan pilih Di Kedai atau Di Lokasi Anda semasa menempah.',
+      },
+      instructions: {
+        en: [
+          'Open Bookings → Booking Page and expand Service Areas & Transport.',
+          'Switch on Charge transport fee by area and add your coverage areas or distance tiers (for example: Shah Alam / Subang — RM15, PJ / Damansara — RM25, KL / Ampang — RM35). You can also tap Use sample tiers to fill 3 distance tiers in one tap, then press Save Service Areas.',
+          'Next, open Catalogue, edit any mobile service, expand Online Booking & Staff (make sure Bookable online is switched on), and pick Location: choose At Customer Location (door-to-door only) or Store or Customer Location (lets customers choose walk-in or home service at checkout).',
+          'At checkout, customers booking at their location must pick their Service Area and enter their full Service Address. Risev adds the transport fee once per booking (even if they book multiple services) and verifies the fee on the server.',
+        ],
+        ms: [
+          'Buka Tempahan → Halaman Tempahan dan kembangkan bahagian Kawasan Servis & Pengangkutan.',
+          'Aktifkan Caj pengangkutan ikut kawasan dan masukkan kawasan liputan atau tahap jarak (contoh: Shah Alam / Subang — RM15, PJ / Damansara — RM25, KL / Ampang — RM35). Anda juga boleh tekan Guna contoh jarak untuk isi 3 tahap jarak terus, kemudian tekan Simpan Kawasan Servis.',
+          'Seterusnya, buka Katalog, sunting mana-mana servis bergerak, kembangkan Tempahan Dalam Talian & Staf (pastikan Boleh ditempah dalam talian diaktifkan), dan pilih Lokasi: pilih At Customer Location (ke rumah sahaja) atau Store or Customer Location (pelanggan boleh pilih di kedai atau di lokasi mereka semasa tempahan).',
+          'Semasa pengesahan tempahan, pelanggan yang memilih ke rumah wajib memilih Kawasan Servis dan mengisi Alamat Servis penuh. Risev menambah caj pengangkutan sekali sahaja bagi setiap tempahan (walaupun lebih daripada satu servis dipilih) dan mengesahkan jumlah di pelayan.',
+        ],
+      },
+      callout: {
+        kind: 'tip',
+        title: {
+          en: 'Works seamlessly with deposits & multi-service carts',
+          ms: 'Berfungsi lancar bersama deposit & tempahan berbilang servis',
+        },
+        body: {
+          en: 'Transport fees are charged once per trip — never doubled when a customer books 2 services together. If you turn on store percentage or full deposits, the transport fee is automatically included in the total.',
+          ms: 'Caj pengangkutan dicaj sekali sahaja bagi setiap perjalanan — tidak digandakan walaupun pelanggan menempah 2 servis serentak. Jika anda aktifkan deposit peratusan atau penuh kedai, caj pengangkutan turut dikira secara automatik dalam jumlah keseluruhan.',
+        },
+      },
+      figures: [
+        {
+          src: {
+            en: '/guides/online-bookings-stays-courts/en/05a_service_areas_settings.png',
+            ms: '/guides/online-bookings-stays-courts/ms/05a_service_areas_settings.png',
+          },
+          figureNo: '05A',
+          caption: {
+            en: 'Configure coverage areas or distance tiers and flat RM transport fees once in Booking Page settings.',
+            ms: 'Tetapkan kawasan liputan atau jarak serta caj pengangkutan RM tetap sekali sahaja di tetapan Halaman Tempahan.',
+          },
+          alt: {
+            en: 'Risev Service Areas and Transport Settings',
+            ms: 'Tetapan Kawasan Servis dan Pengangkutan Risev',
+          },
+        },
+        {
+          src: {
+            en: '/guides/online-bookings-stays-courts/en/05b_customer_door_to_door.png',
+            ms: '/guides/online-bookings-stays-courts/ms/05b_customer_door_to_door.png',
+          },
+          figureNo: '05B',
+          caption: {
+            en: 'Customers switch between At Store and At Your Location, select their area, enter their address, and see the exact transport fee in Order Summary.',
+            ms: 'Pelanggan memilih Di Kedai atau Di Lokasi Anda, pilih kawasan, isi alamat penuh, dan melihat caj pengangkutan tepat di Ringkasan Tempahan.',
+          },
+          alt: {
+            en: 'Customer Door-to-Door Checkout with Area and Address',
+            ms: 'Paparan Tempahan Ke Rumah Pelanggan dengan Kawasan dan Alamat',
+          },
+        },
+      ],
+    },
+    {
+      number: '06',
+      title: {
+        en: 'Navigate to Customer Locations with 1-Tap Google Maps & Waze',
+        ms: 'Navigasi ke Lokasi Pelanggan dengan 1-Sentuh Google Maps & Waze',
+      },
+      duration: { en: '1 minute', ms: '1 minit' },
+      path: {
+        en: 'Bookings → Tap any Door-to-Door Booking',
+        ms: 'Tempahan → Tekan mana-mana Tempahan Ke Rumah',
+      },
+      intro: {
+        en: 'No more scrolling through WhatsApp chats to copy-paste house addresses. Every door-to-door booking stores the customer’s address, area, and transport fee right inside the Booking Detail drawer and digital pass.',
+        ms: 'Tiada lagi pening mencari dan menyalin alamat rumah di WhatsApp. Setiap tempahan ke rumah menyimpan alamat pelanggan, kawasan, dan caj pengangkutan terus di dalam panel Butiran Tempahan dan pas digital.',
+      },
+      instructions: {
+        en: [
+          'Tap any upcoming door-to-door booking in Bookings to open its detail sheet.',
+          'Check the itemized breakdown showing the service subtotal, transport fee line, and combined Total.',
+          'Tap Google Maps or Waze inside the At Customer Location card to launch turn-by-turn navigation straight to the customer’s address.',
+          'When you finish the job and check the booking out on POS, Risev automatically imports the transport fee line onto the bill (and excludes transport fees from staff percentage commission).',
+        ],
+        ms: [
+          'Tekan mana-mana tempahan ke rumah di skrin Tempahan untuk membuka panel butiran.',
+          'Semak pecahan harga yang memaparkan subjumlah servis, baris Caj Pengangkutan, dan Jumlah keseluruhan.',
+          'Tekan Google Maps atau Waze di dalam kad Di Lokasi Pelanggan untuk terus membuka navigasi ke alamat pelanggan.',
+          'Apabila tugasan selesai dan anda membuat bayaran di POS, Risev memasukkan baris caj pengangkutan secara automatik ke dalam bil (dan mengecualikan caj pengangkutan daripada kiraan komisen peratusan staf).',
+        ],
+      },
+      figures: [
+        {
+          src: {
+            en: '/guides/online-bookings-stays-courts/en/06_merchant_d2d_drawer.png',
+            ms: '/guides/online-bookings-stays-courts/ms/06_merchant_d2d_drawer.png',
+          },
+          figureNo: '06',
+          caption: {
+            en: 'The merchant booking detail drawer shows the transport fee breakdown, full selectable address, and 1-tap Google Maps and Waze buttons.',
+            ms: 'Panel butiran tempahan peniaga memaparkan pecahan caj pengangkutan, alamat penuh, dan butang 1-sentuh Google Maps serta Waze.',
+          },
+          alt: {
+            en: 'Merchant Door-to-Door Booking Detail Drawer with Google Maps and Waze',
+            ms: 'Panel Butiran Tempahan Ke Rumah dengan Butang Google Maps dan Waze',
+          },
+        },
+      ],
+    },
   ],
   checklistTitle: {
     en: 'Online Booking Launch Checklist',
@@ -277,11 +419,13 @@ export const onlineBookingsGuide: Playbook = {
         en: [
           'Store opening hours are accurate in Edit Store Profile',
           'Bookable services, rooms, or courts are added in Catalogue (Guide 03)',
+          'For mobile/door-to-door services: Service Areas & Transport fees are saved and items are set to At Customer Location or Store or Customer Location',
           'Upcoming public holidays or off-days are blocked on the calendar',
         ],
         ms: [
           'Waktu operasi kedai tepat di Sunting Profil Kedai',
           'Servis, bilik, atau gelanggang yang boleh ditempah telah ditambah di Katalog (Panduan 03)',
+          'Untuk servis bergerak/ke rumah: Kawasan Servis & Pengangkutan disimpan dan item ditetapkan ke At Customer Location atau Store or Customer Location',
           'Cuti umum atau hari tutup kedai akan datang telah disekat pada kalendar',
         ],
       },
@@ -343,6 +487,26 @@ export const onlineBookingsGuide: Playbook = {
         ms: 'Anda boleh cuba tempahan dalam talian terus pada akaun kedai anda, dan naik taraf ke Risev PRO membuka tempahan dalam talian tanpa had setiap bulan.',
       },
     },
+    {
+      question: {
+        en: 'How does transport pricing work for door-to-door / mobile businesses?',
+        ms: 'Bagaimana pengiraan caj pengangkutan berfungsi untuk servis bergerak / ke rumah?',
+      },
+      answer: {
+        en: 'Set flat rates by area or distance tier (for example: Within 10 km RM15, 10–20 km RM25) once in Booking Page → Service Areas & Transport. When a customer selects At Your Location, they must choose their area and type their full address before confirming. The transport fee is added once per booking and carried into your POS bill automatically.',
+        ms: 'Tetapkan kadar tetap ikut kawasan atau tahap jarak (contoh: Dalam 10 km RM15, 10–20 km RM25) sekali sahaja di Halaman Tempahan → Kawasan Servis & Pengangkutan. Apabila pelanggan memilih Di Lokasi Anda, mereka wajib pilih kawasan dan isi alamat penuh sebelum mengesahkan tempahan. Caj pengangkutan ditambah sekali bagi setiap tempahan dan dibawa ke bil POS secara automatik.',
+      },
+    },
+    {
+      question: {
+        en: 'Can customers choose between coming to my shop or booking home service for the same package?',
+        ms: 'Bolehkah pelanggan pilih sama ada datang ke kedai atau minta servis ke rumah untuk pakej yang sama?',
+      },
+      answer: {
+        en: 'Yes! Edit the service in Catalogue and set its Location to Store or Customer Location. Customers will see an At Store vs At Your Location toggle at checkout — transport fees and address fields only appear when they choose At Your Location.',
+        ms: 'Boleh! Sunting servis tersebut di Katalog dan tetapkan Lokasi kepada Store or Customer Location. Pelanggan akan nampak pilihan Di Kedai atau Di Lokasi Anda semasa tempahan — ruangan alamat dan caj pengangkutan hanya muncul apabila mereka pilih Di Lokasi Anda.',
+      },
+    },
   ],
   glossary: [
     {
@@ -371,6 +535,13 @@ export const onlineBookingsGuide: Playbook = {
       definition: {
         en: 'A manual pause that hides a day, hour, or specific room from online booking.',
         ms: 'Sekatan manual untuk menyembunyikan hari, jam, atau bilik tertentu daripada tempahan dalam talian.',
+      },
+    },
+    {
+      term: { en: 'Service Area & Transport Fee', ms: 'Kawasan Servis & Caj Pengangkutan' },
+      definition: {
+        en: 'A flat travel charge configured by neighbourhood or distance tier, added once per door-to-door booking.',
+        ms: 'Caj perjalanan tetap yang ditetapkan mengikut kawasan atau tahap jarak, ditambah sekali sahaja bagi setiap tempahan ke rumah.',
       },
     },
   ],
