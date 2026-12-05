@@ -9,8 +9,8 @@ export const loyaltyCardsAndRewards: Playbook = {
     ms: 'PANDUAN 02 · KESETIAAN & GANJARAN · PANDUAN ASAS',
   },
   badge: {
-    en: 'STAMPS · CARD DESIGN · BIRTHDAY · FREE ITEMS',
-    ms: 'SETEM · REKA KAD · HARI JADI · ITEM PERCUMA',
+    en: 'STAMPS · PRODUCT CARDS · CARD DESIGN · BIRTHDAY',
+    ms: 'SETEM · KAD PRODUK · REKA KAD · HARI JADI',
   },
   title: {
     en: 'Loyalty Cards, Stamps, Points & Rewards',
@@ -29,6 +29,7 @@ export const loyaltyCardsAndRewards: Playbook = {
     'loyalty', 'kesetiaan', 'stamp', 'setem', 'points', 'mata', 'voucher', 'baucar',
     'card design', 'reka kad', 'birthday', 'hari jadi', 'free item', 'item percuma',
     'minimum spend', 'belanja minimum', 'ganjaran', 'rewards',
+    'product stamp card', 'product stamp cards', 'kad setem produk', 'per item stamp',
   ],
   overview: [
     {
@@ -50,6 +51,11 @@ export const loyaltyCardsAndRewards: Playbook = {
       stepNo: '04',
       label: { en: 'Reward Catalogue', ms: 'Katalog Ganjaran' },
       detail: { en: 'Free items & RM/percent off', ms: 'Item percuma & diskaun RM/%' },
+    },
+    {
+      stepNo: '05',
+      label: { en: 'Product Stamp Cards', ms: 'Kad Setem Produk' },
+      detail: { en: 'Per-item auto-stamping', ms: 'Setem automatik ikut produk' },
     },
   ],
   steps: [
@@ -232,6 +238,81 @@ export const loyaltyCardsAndRewards: Playbook = {
         },
       },
     },
+    {
+      number: '05',
+      title: {
+        en: 'Set Up Per-Item Product Stamp Cards (Auto-Stamp in POS)',
+        ms: 'Tetapkan Kad Setem Produk Ikut Item (Setem Automatik di POS)',
+      },
+      duration: { en: '~2 min', ms: '~2 minit' },
+      path: {
+        en: 'Rewards → Stamps tab → Product Stamp Cards',
+        ms: 'Ganjaran → tab Setem → Kad Setem Produk',
+      },
+      intro: {
+        en: 'Sell products at very different price tiers — such as Baju Melayu (RM 200), Kurta (RM 100), and Butang (RM 25), or Basic Wash vs Coating? Product Stamp Cards let you run separate per-item punch cards inside your store\'s single loyalty card.',
+        ms: 'Menjual produk pada julat harga berbeza — seperti Baju Melayu (RM 200), Kurta (RM 100), dan Butang (RM 25), atau Cuci Asas vs Coating? Kad Setem Produk membolehkan anda menjalankan kad setem berasingan ikut produk di dalam satu kad kesetiaan kedai anda.',
+      },
+      instructions: {
+        en: [
+          'Scroll down on the Stamps tab to Product Stamp Cards (Figure 04) and tap + Add Product Card.',
+          'Enter a clear Card Name (e.g. Signature Fade Card or Kurta Card), set Stamps Required (2–50), and pick an accent colour & icon (Figure 05).',
+          'Tick one or more Qualifying Catalogue Items that earn stamps on this card — each item can belong to one active card at a time so customers never double-stamp accidentally.',
+          'Pick the Completion Reward (Free Item linked to your catalogue, % Off, or RM Off) and unlocked voucher validity, then tap Save Product Card.',
+          'At POS or Online Booking checkout, Risev reads the paid cart quantities automatically (e.g. buying 1× Baju Melayu + 2× Kurta credits +1 and +2 in one tap) and mints the reward voucher automatically on completion with overflow rollover. Quick Bill and Manual Give also show simple − / + steppers, and owners can adjust customer stamps anytime in CRM.',
+        ],
+        ms: [
+          'Skrol ke bawah pada tab Setem ke bahagian Kad Setem Produk (Rajah 04) dan tekan + Tambah Kad Produk.',
+          'Masukkan Nama Kad yang jelas (cth. Kad Kurta atau Signature Fade Card), tetapkan Jumlah Setem Diperlukan (2–50), serta pilih warna & ikon kad (Rajah 05).',
+          'Tandakan satu atau lebih Item Katalog Yang Layak untuk kad ini — setiap item hanya boleh aktif pada satu kad pada satu masa bagi mengelak setem berganda secara tidak sengaja.',
+          'Pilih Ganjaran Tamat Kad (Item Percuma yang dipautkan ke katalog, Diskaun %, atau Diskaun RM) dan tempoh sah baucar, kemudian tekan Simpan Kad Produk.',
+          'Semasa bayaran POS atau Tempahan Dalam Talian, Risev mengira kuantiti item yang dibayar secara automatik (cth. beli 1× Baju Melayu + 2× Kurta terus kredit +1 dan +2 dalam satu ketikan) dan mengeluarkan baucar ganjaran secara automatik bersama baki setem lebihan. Bil Pantas dan Beri Manual turut menyediakan butang − / +, dan pemilik boleh melaras setem pelanggan bila-bila masa di CRM.',
+        ],
+      },
+      callout: {
+        kind: 'tip',
+        title: {
+          en: 'Coexist or go 100% Per-Item · Free = 2 Active, PRO = Unlimited',
+          ms: 'Guna Bersama atau 100% Ikut Produk · Percuma = 2 Aktif, PRO = Tanpa Had',
+        },
+        body: {
+          en: 'Want per-item stamp cards only? Simply toggle the General Stamp Card OFF at the top — your Product Stamp Cards stay live and automatically promote to the top of your customer\'s wallet card. Every Free stand includes up to 2 active Product Stamp Cards; upgrade to Risev PRO for unlimited Product Stamp Cards.',
+          ms: 'Mahu guna kad setem ikut produk sahaja? Matikan sahaja Kad Setem Umum di bahagian atas — Kad Setem Produk anda kekal aktif dan automatik dipaparkan di bahagian teratas kad pelanggan. Setiap stand Percuma merangkumi sehingga 2 Kad Setem Produk aktif; naik taraf ke Risev PRO untuk jumlah tanpa had.',
+        },
+      },
+      figures: [
+        {
+          src: {
+            en: '/guides/loyalty-cards-and-rewards/en/04_product_stamp_cards.png',
+            ms: '/guides/loyalty-cards-and-rewards/ms/04_product_stamp_cards.png',
+          },
+          figureNo: '04',
+          caption: {
+            en: 'Product Stamp Cards section inside Rewards → Stamps: view live quota, toggle individual cards on/off without losing customer progress, or add new item-linked cards.',
+            ms: 'Bahagian Kad Setem Produk dalam Ganjaran → Setem: semak kuota aktif, jeda atau aktifkan kad individu tanpa memadam kemajuan pelanggan, atau tambah kad produk baharu.',
+          },
+          alt: {
+            en: 'Risev Product Stamp Cards list with active toggles and PRO quota status',
+            ms: 'Senarai Kad Setem Produk Risev dengan suis aktif dan status kuota PRO',
+          },
+        },
+        {
+          src: {
+            en: '/guides/loyalty-cards-and-rewards/en/05_product_stamp_editor.png',
+            ms: '/guides/loyalty-cards-and-rewards/ms/05_product_stamp_editor.png',
+          },
+          figureNo: '05',
+          caption: {
+            en: 'Product Stamp Card Editor: set stamp goal, accent colour & icon, tick qualifying catalogue items (items already linked to another active card are clearly marked), and choose the completion prize.',
+            ms: 'Editor Kad Setem Produk: tetapkan sasaran setem, warna & ikon kad, tandakan item katalog yang layak (item yang sudah dipautkan ke kad aktif lain ditanda jelas), dan pilih hadiah tamat kad.',
+          },
+          alt: {
+            en: 'Risev Product Stamp Card Editor showing multi-item checklist and overlap protection',
+            ms: 'Editor Kad Setem Produk Risev memaparkan senarai semak item dan perlindungan pertindihan',
+          },
+        },
+      ],
+    },
   ],
   checklistTitle: {
     en: 'Loyalty Card Launch Checklist',
@@ -245,11 +326,13 @@ export const loyaltyCardsAndRewards: Playbook = {
           'Enabled Stamps (and/or Points) and set a realistic stamp goal (5–10).',
           'Checked Minimum Spend per Stamp matches your lowest qualifying item.',
           'Linked Free-Item rewards to real items from your Catalogue.',
+          'Optional: Created Product Stamp Cards for high-value or multi-tier products.',
         ],
         ms: [
           'Sudah aktifkan Setem (dan/atau Mata) serta sasaran realistik (5–10).',
           'Sudah semak Belanja Minimum per Setem sepadan dengan harga servis asas.',
           'Sudah pautkan ganjaran Item Percuma kepada item sebenar di Katalog.',
+          'Pilihan: Sudah cipta Kad Setem Produk untuk produk berbeza harga atau kategori.',
         ],
       },
     },
@@ -276,6 +359,16 @@ export const loyaltyCardsAndRewards: Playbook = {
       answer: {
         en: 'Stamps work best when most customers buy similar items (barbershops, cafés, car washes — e.g. 10 cuts = 1 free). Points work best when bill sizes vary widely (retail, restaurants, clinics — e.g. spend RM 1 = 1 point). You can also enable both.',
         ms: 'Setem paling sesuai apabila pelanggan membeli servis yang hampir sama (barbershop, kafe, car wash — cth. 10 kali = 1 percuma). Mata paling sesuai jika jumlah bil berbeza-beza (kedai runcit, restoran, klinik — cth. belanja RM 1 = 1 mata). Anda juga boleh aktifkan kedua-duanya.',
+      },
+    },
+    {
+      question: {
+        en: 'When should I use Product Stamp Cards instead of a General Stamp Card?',
+        ms: 'Bilakah saya patut guna Kad Setem Produk berbanding Kad Setem Umum?',
+      },
+      answer: {
+        en: 'Use Product Stamp Cards when you sell items at different price tiers and want separate rewards per item (e.g. 10× Baju Melayu = Free Kurta, 10× Kurta = Free Butang, 10× Butang = Free 1 Butang). Buying 3× Kurta in one receipt automatically awards +3 stamps on the Kurta card, while redeemed RM 0 free items never self-stamp. Free stands include up to 2 active Product Stamp Cards; Risev PRO unlocks unlimited cards.',
+        ms: 'Gunakan Kad Setem Produk apabila anda menjual item pada tahap harga berbeza dan mahu ganjaran berasingan bagi setiap produk (cth. 10× Baju Melayu = Percuma Kurta, 10× Kurta = Percuma Butang, 10× Butang = Percuma 1 Butang). Pembelian 3× Kurta dalam satu resit akan memberi +3 setem secara automatik pada kad Kurta, manakala item percuma RM 0 yang ditebus tidak memberi setem pada dirinya sendiri. Stand Percuma merangkumi sehingga 2 Kad Setem Produk aktif; Risev PRO membuka jumlah tanpa had.',
       },
     },
     {

@@ -78,7 +78,7 @@ function renderPlaybookHtml(pb, locale) {
         .join('');
 
       const optionsHtml = step.optionCards?.length
-        ? `<div class="opt-grid">${step.optionCards
+        ? `<div class="opt-grid" style="grid-template-columns: repeat(${Math.min(3, step.optionCards.length)}, 1fr);">${step.optionCards
             .map(
               (c) => `
             <div class="opt-card ${c.popular ? 'opt-popular' : ''}">

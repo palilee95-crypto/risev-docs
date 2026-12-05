@@ -10,6 +10,7 @@ import { googleReviewsAndMarketing } from './google-reviews-and-marketing';
 import { branchesQuotaAndPro } from './branches-quota-and-pro';
 import { staffCommissionBarbershop } from './staff-commission-barbershop';
 import { bookingPaymentQrAndDeposits } from './booking-payment-qr-and-deposits';
+import { freeVsProBenefits } from './free-vs-pro-benefits';
 
 export * from './types';
 
@@ -27,6 +28,7 @@ export const JOURNEY_PLAYBOOKS: Playbook[] = [
 
 /** Industry-specific specialty editions. */
 export const BONUS_PLAYBOOKS: Playbook[] = [
+  freeVsProBenefits,
   bookingPaymentQrAndDeposits,
   staffCommissionBarbershop,
 ];
