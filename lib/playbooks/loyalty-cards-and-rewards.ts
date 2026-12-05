@@ -255,14 +255,14 @@ export const loyaltyCardsAndRewards: Playbook = {
       },
       instructions: {
         en: [
-          'Scroll down on the Stamps tab to Product Stamp Cards (Figure 04) and tap + Add Product Card.',
+          'Scroll down on the Stamps tab to Product Stamp Cards (Figure 04) and tap + Add Card.',
           'Enter a clear Card Name (e.g. Signature Fade Card or Kurta Card), set Stamps Required (2–50), and pick an accent colour & icon (Figure 05).',
           'Tick one or more Qualifying Catalogue Items that earn stamps on this card — each item can belong to one active card at a time so customers never double-stamp accidentally.',
           'Pick the Completion Reward (Free Item linked to your catalogue, % Off, or RM Off) and unlocked voucher validity, then tap Save Product Card.',
           'At POS or Online Booking checkout, Risev reads the paid cart quantities automatically (e.g. buying 1× Baju Melayu + 2× Kurta credits +1 and +2 in one tap) and mints the reward voucher automatically on completion with overflow rollover. Quick Bill and Manual Give also show simple − / + steppers, and owners can adjust customer stamps anytime in CRM.',
         ],
         ms: [
-          'Skrol ke bawah pada tab Setem ke bahagian Kad Setem Produk (Rajah 04) dan tekan + Tambah Kad Produk.',
+          'Skrol ke bawah pada tab Setem ke bahagian Kad Setem Produk (Rajah 04) dan tekan + Tambah Kad.',
           'Masukkan Nama Kad yang jelas (cth. Kad Kurta atau Signature Fade Card), tetapkan Jumlah Setem Diperlukan (2–50), serta pilih warna & ikon kad (Rajah 05).',
           'Tandakan satu atau lebih Item Katalog Yang Layak untuk kad ini — setiap item hanya boleh aktif pada satu kad pada satu masa bagi mengelak setem berganda secara tidak sengaja.',
           'Pilih Ganjaran Tamat Kad (Item Percuma yang dipautkan ke katalog, Diskaun %, atau Diskaun RM) dan tempoh sah baucar, kemudian tekan Simpan Kad Produk.',
@@ -288,8 +288,8 @@ export const loyaltyCardsAndRewards: Playbook = {
           },
           figureNo: '04',
           caption: {
-            en: 'Product Stamp Cards section inside Rewards → Stamps: view live quota, toggle individual cards on/off without losing customer progress, or add new item-linked cards.',
-            ms: 'Bahagian Kad Setem Produk dalam Ganjaran → Setem: semak kuota aktif, jeda atau aktifkan kad individu tanpa memadam kemajuan pelanggan, atau tambah kad produk baharu.',
+            en: 'Product Stamp Cards section inside Rewards → Stamps: toggle individual cards on/off without losing customer progress, edit linked items, or tap + Add Card to create a new card.',
+            ms: 'Bahagian Kad Setem Produk dalam Ganjaran → Setem: jeda atau aktifkan kad individu tanpa memadam kemajuan pelanggan, edit item berkaitan, atau tekan + Tambah Kad untuk cipta kad baharu.',
           },
           alt: {
             en: 'Risev Product Stamp Cards list with active toggles and PRO quota status',
