@@ -265,8 +265,8 @@ export const dailyCounterAndPos: Playbook = {
       },
       duration: { en: 'Open & close daily', ms: 'Buka & tutup harian' },
       path: {
-        en: 'Profile (Settings on desktop) → Store & Operations → Cash Register & Closing Day · POS top bar → Petty Cash / Close Day',
-        ms: 'Profil (Tetapan di desktop) → Kedai & Operasi → Daftar Tunai & Tutup Hari · Bar atas POS → Duit Runcit / Tutup Hari',
+        en: 'Profile → POS Management (or Sidebar → POS Management) → Settings tab → Cash Register · POS top bar → Petty Cash / Close Day',
+        ms: 'Profil → Pengurusan POS (atau Menu Sisi → Pengurusan POS) → tab Tetapan → Daftar Tunai · Bar atas POS → Duit Runcit / Tutup Hari',
       },
       intro: {
         en: 'Track every ringgit in the drawer from morning opening float to night closing count — per branch/outlet, with optional Blind Close so staff count honestly without seeing the expected total first.',
@@ -274,27 +274,42 @@ export const dailyCounterAndPos: Playbook = {
       },
       instructions: {
         en: [
-          'Enable once (Owner): Open Profile (or Settings on desktop) → Store & Operations → Cash Register & Closing Day and switch it ON. Existing stores stay OFF by default until you opt in.',
-          'Open Shift each morning: Open POS, enter your Starting Cash Float (e.g. RM 200.00 using quick presets or custom RM), and tap Open Shift. Cashiers cannot ring up sales until their branch shift is open.',
-          'Record Petty Cash anytime: Tap Petty Cash in the POS top bar whenever cash enters or leaves the drawer mid-day — choose Pay Out (e.g. buying ice, runner fee, supplier COD) or Pay In (adding small change), enter the reason, and optionally tap Attach receipt photo.',
-          'Close Day & Z-Report at night: Tap Close Day in the POS top bar, count physical notes & coins (or expand the built-in MYR Denomination Counter from RM100 down to 5 sen), add an optional closing note, and tap Close Shift (Figure 05).',
+          'Enable once (Owner): Open Profile → POS Management (or Sidebar → POS Management), switch to the Settings tab (Figure 05A), tap Cash Register, and switch it ON. Existing stores stay OFF by default until you opt in.',
+          'Open Shift each morning: Open POS, enter your Opening Float (RM) (e.g. RM 200.00 using quick presets or custom RM), and tap Open Register. Cashiers cannot ring up sales until their branch shift is open.',
+          'Record Petty Cash anytime: Tap Petty Cash in the POS top bar whenever cash enters or leaves the drawer mid-day — choose Pay Out (−) (e.g. buying ice, runner fee, supplier COD) or Pay In (+) (adding small change), enter the reason, and optionally tap Attach receipt photo.',
+          'Close Day & Z-Report at night: Tap Close Day in the POS top bar, count physical notes & coins (or expand the built-in MYR Counter from RM100 down to 5 sen), add an optional closing note, and tap Close Shift & Save Z-Report (Figure 05B).',
           'Share or print Z-Report: Immediately share the Closing Day Z-Report via WhatsApp or tap Print Z-Report for a 58mm/80mm thermal slip. Owners can review all past shifts and petty cash receipt photos anytime under Customers → Reports → Cash Register.',
         ],
         ms: [
-          'Aktifkan sekali (Pemilik): Buka Profil (atau Tetapan di desktop) → Kedai & Operasi → Daftar Tunai & Tutup Hari dan hidupkannya. Kedai sedia ada kekal MATI secara lalai sehingga anda mengaktifkannya.',
-          'Buka Syif setiap pagi: Buka POS, masukkan Modal Tunai Permulaan (cth. RM 200.00 menggunakan pratetap atau jumlah sendiri), dan ketik Buka Syif. Juruwang tidak boleh merekod jualan selagi syif cawangan belum dibuka.',
-          'Rekod Duit Runcit bila-bila masa: Ketik Duit Runcit di bar atas POS apabila tunai masuk atau keluar pada waktu bekerja — pilih Keluar Tunai (cth. beli ais, upah runner, bayar pembekal) atau Masuk Tunai (tambah duit kecil), tulis sebab, dan ketik Lampir gambar resit jika ada.',
-          'Tutup Hari & Laporan Z waktu malam: Ketik Tutup Hari di bar atas POS, kira wang kertas & syiling fizikal (atau guna Pengira Denominasi MYR dari RM100 hingga 5 sen), tambah nota penutup jika perlu, dan ketik Tutup Syif (Rajah 05).',
+          'Aktifkan sekali (Pemilik): Buka Profil → Pengurusan POS (atau Menu Sisi → Pengurusan POS), tukar ke tab Tetapan (Rajah 05A), ketik Daftar Tunai, dan hidupkannya. Kedai sedia ada kekal MATI secara lalai sehingga anda mengaktifkannya.',
+          'Buka Syif setiap pagi: Buka POS, masukkan Modal Awal (RM) (cth. RM 200.00 menggunakan pratetap atau jumlah sendiri), dan ketik Buka Daftar Tunai. Juruwang tidak boleh merekod jualan selagi syif cawangan belum dibuka.',
+          'Rekod Duit Runcit bila-bila masa: Ketik Duit Runcit di bar atas POS apabila tunai masuk atau keluar pada waktu bekerja — pilih Tunai Keluar (−) (cth. beli ais, upah runner, bayar pembekal) atau Tunai Masuk (+) (tambah duit kecil), tulis sebab, dan ketik Lampir gambar resit jika ada.',
+          'Tutup Hari & Laporan Z waktu malam: Ketik Tutup Hari di bar atas POS, kira wang kertas & syiling fizikal (atau guna Kira Wang MYR dari RM100 hingga 5 sen), tambah nota penutup jika perlu, dan ketik Tutup Syif & Simpan Laporan Z (Rajah 05B).',
           'Kongsi atau cetak Laporan Z: Kongsi Laporan Z Tutup Hari terus ke WhatsApp atau ketik Cetak Laporan Z untuk slip terma 58mm/80mm. Pemilik boleh menyemak semua syif terdahulu dan gambar resit duit runcit bila-bila masa di bawah Pelanggan → Laporan → Daftar Tunai.',
         ],
       },
       figures: [
         {
           src: {
+            en: '/guides/pos-nfc-and-void-sales/en/08_pos_settings_hub.png',
+            ms: '/guides/pos-nfc-and-void-sales/ms/08_pos_settings_hub.png',
+          },
+          figureNo: '05A',
+          caption: {
+            en: 'Manage POS → Settings tab: configure store-wide Cash Register, Tax & Charges (SST / Service Charge), and Order Types (ticket presets) in one place.',
+            ms: 'Urus POS → tab Tetapan: urus Daftar Tunai, Cukai & Caj (SST / Caj Perkhidmatan), dan Jenis Pesanan (pratetap tiket) untuk seluruh kedai di satu tempat.',
+          },
+          alt: {
+            en: 'Risev Manage POS Settings tab showing Cash Register, Tax and Charges, and Order Types rows',
+            ms: 'Tab Tetapan Urus POS Risev memaparkan baris Daftar Tunai, Cukai dan Caj, serta Jenis Pesanan',
+          },
+        },
+        {
+          src: {
             en: '/guides/pos-nfc-and-void-sales/en/05_cash_register_close.png',
             ms: '/guides/pos-nfc-and-void-sales/ms/05_cash_register_close.png',
           },
-          figureNo: '05',
+          figureNo: '05B',
           caption: {
             en: 'Closing Day modal: automatic Expected Cash summary, MYR Denomination Counter, live balanced status, and Save Z-Report.',
             ms: 'Skrin Tutup Hari: ringkasan Tunai Dijangka automatik, Kira Wang MYR, status laci seimbang langsung, dan Simpan Laporan Z.',
@@ -327,8 +342,8 @@ export const dailyCounterAndPos: Playbook = {
             { cells: ['Modal Permulaan', 'Tunai awal laci', 'RM 200.00'] },
             { cells: ['Jualan Tunai (termasuk bahagian tunai pecah)', '+ Ditambah', '+RM 480.00'] },
             { cells: ['Pulangan Tunai', '− Ditolak', '−RM 20.00'] },
-            { cells: ['Masuk Tunai Duit Runcit (cth. duit kecil)', '+ Ditambah', '+RM 50.00'] },
-            { cells: ['Keluar Tunai Duit Runcit (cth. ais & cawan)', '− Ditolak', '−RM 35.00'] },
+            { cells: ['Tunai Masuk (+) Duit Runcit (cth. duit kecil)', '+ Ditambah', '+RM 50.00'] },
+            { cells: ['Tunai Keluar (−) Duit Runcit (cth. ais & cawan)', '− Ditolak', '−RM 35.00'] },
             { cells: ['Tunai Dijangka Dalam Laci', 'Jumlah formula', 'RM 675.00'], boldRow: true, highlightLast: true },
           ],
         },
@@ -404,21 +419,21 @@ export const dailyCounterAndPos: Playbook = {
       },
       duration: { en: '~2 min setup', ms: '~2 min tetapan' },
       path: {
-        en: 'POS → Save / Tickets (N) · Profile (Settings on desktop) → Store & Operations → POS Tax / SST & Service Charge',
-        ms: 'POS → Simpan / Tiket (N) · Profil (Tetapan di desktop) → Kedai & Operasi → Cukai / SST & Caj Perkhidmatan POS',
+        en: 'POS → Save / Tickets (N) · Profile → POS Management → Settings tab → Tax & Charges / Order Types',
+        ms: 'POS → Simpan / Tiket (N) · Profil → Pengurusan POS → tab Tetapan → Cukai & Caj / Jenis Pesanan',
       },
       instructions: {
         en: [
-          'Park an Open Ticket: Building a dine-in table, car wash bay, or salon chair tab? Add items in Full POS and tap Save in the cart footer to open the Save Open Ticket sheet. Pick a preset chip (e.g. Table 1, Bay 2) or type any custom name + note, then tap Save Ticket.',
+          'Park an Open Ticket: Building a dine-in table, car wash bay, or salon chair tab? Add items in Full POS and tap Save in the cart footer to open the Save Open Ticket sheet. Pick a preset chip (e.g. Table 1, Bay 2 — customizable anytime under Manage POS → Settings → Order Types) or type any custom name + note, then tap Save Ticket.',
           'Multi-device sync per branch: Open Tickets save straight to the server per outlet. Any tablet or phone signed into the same branch can tap Tickets (N) in the POS top bar (Figure 07A), tap Resume & Edit to add items or take payment, or cancel an abandoned ticket.',
           'Auto-close on checkout: When you settle a resumed ticket, Risev automatically marks it Closed once payment succeeds so no paid table stays stuck in the open list.',
-          'Optional Tax / SST & Service Charge (Owner): Open Profile (or Settings on desktop) → Store & Operations → POS Tax / SST & Service Charge (Figure 07B). Both are OFF by default so non-SST stores see zero change. Toggle SST ON (choose Added to bill or Included in prices, e.g. 6% or 8%), optionally toggle Service Charge ON (e.g. 10%), customize your Open Ticket preset chips, check the Live RM 100.00 Preview, and tap Save.',
+          'Optional Tax / SST & Service Charge (Owner): Open Profile → POS Management → Settings tab → Tax & Charges (Figure 07B). Both are OFF by default so non-SST stores see zero change. Toggle Enable Tax / SST ON (choose Added to bill or Included in prices, e.g. 6% or 8%), optionally toggle Enable Service Charge ON (e.g. 10%), check the Live Preview (RM 100.00 Order), and tap Save.',
         ],
         ms: [
-          'Simpan Tiket Terbuka: Mengurus pesanan meja makan, bay cuci kereta, atau kerusi salun? Pilih item dalam Sistem POS dan ketik Simpan di bahagian bawah troli untuk membuka paparan Simpan Tiket Terbuka. Pilih cip pratetap (cth. Meja 1, Bay 2) atau taip nama tersuai + nota, kemudian ketik Simpan Tiket.',
+          'Simpan Tiket Terbuka: Mengurus pesanan meja makan, bay cuci kereta, atau kerusi salun? Pilih item dalam Sistem POS dan ketik Simpan di bahagian bawah troli untuk membuka paparan Simpan Tiket Terbuka. Pilih cip pratetap (cth. Meja 1, Bay 2 — boleh diubah suai bila-bila masa di bawah Urus POS → Tetapan → Jenis Pesanan) atau taip nama tersuai + nota, kemudian ketik Simpan Tiket.',
           'Segerak berbilang peranti ikut cawangan: Tiket Terbuka disimpan terus ke pelayan bagi setiap cawangan. Mana-mana tablet atau telefon di cawangan yang sama boleh mengetik Tiket (N) di bar atas POS (Rajah 07A), ketik Sambung & Edit untuk tambah item atau terima bayaran, atau batalkan tiket yang tidak jadi.',
           'Tutup automatik selepas bayaran: Apabila anda menyelesaikan tiket yang disambung, Risev menandakannya Ditutup secara automatik sebaik sahaja bayaran berjaya.',
-          'Pilihan Cukai / SST & Caj Perkhidmatan (Pemilik): Buka Profil (atau Tetapan di desktop) → Kedai & Operasi → Cukai / SST & Caj Perkhidmatan POS (Rajah 07B). Kedua-duanya MATI secara lalai supaya kedai tanpa SST tidak terjejas. Hidupkan SST (pilih Ditambah pada bil atau Termasuk dalam harga, cth. 6% atau 8%), hidupkan Caj Perkhidmatan jika perlu (cth. 10%), ubah suai cip pratetap Tiket Terbuka, semak Pratonton Langsung RM 100.00, dan ketik Simpan.',
+          'Pilihan Cukai / SST & Caj Perkhidmatan (Pemilik): Buka Profil → Pengurusan POS → tab Tetapan → Cukai & Caj (Rajah 07B). Kedua-duanya MATI secara lalai supaya kedai tanpa SST tidak terjejas. Hidupkan Aktifkan Cukai / SST (pilih Ditambah pada bil atau Termasuk dalam harga, cth. 6% atau 8%), hidupkan Aktifkan Caj Perkhidmatan jika perlu (cth. 10%), semak Pratonton Langsung (Pesanan RM 100.00), dan ketik Simpan.',
         ],
       },
       figures: [
@@ -444,12 +459,12 @@ export const dailyCounterAndPos: Playbook = {
           },
           figureNo: '07B',
           caption: {
-            en: 'Tax, Service Charge & Presets modal: toggle SST (Added or Included), Service Charge %, and verify live RM 100.00 math.',
-            ms: 'Tetapan Cukai, Caj Perkhidmatan & Pratetap: aktifkan SST (Ditambah atau Termasuk), Caj Perkhidmatan %, dan semak pratonton langsung RM 100.00.',
+            en: 'Tax & Service Charge modal: toggle SST (Added or Included), Service Charge %, and verify live RM 100.00 order math.',
+            ms: 'Tetapan Cukai & Caj Perkhidmatan: aktifkan SST (Ditambah atau Termasuk), Caj Perkhidmatan %, dan semak kiraan langsung pesanan RM 100.00.',
           },
           alt: {
-            en: 'Risev Tax, Service Charge and Presets settings modal showing 6 percent SST, 10 percent Service Charge, and live RM 116.60 preview',
-            ms: 'Skrin tetapan Cukai, Caj Perkhidmatan dan Pratetap Risev memaparkan SST 6 peratus, Caj Perkhidmatan 10 peratus, dan pratonton langsung RM 116.60',
+            en: 'Risev Tax and Service Charge settings modal showing Enable Tax / SST, Enable Service Charge, and live RM 100.00 order preview',
+            ms: 'Skrin tetapan Cukai dan Caj Perkhidmatan Risev memaparkan suis SST, Caj Perkhidmatan, dan pratonton langsung pesanan RM 100.00',
           },
         },
       ],
@@ -486,8 +501,8 @@ export const dailyCounterAndPos: Playbook = {
       },
       duration: { en: '~2 min setup', ms: '~2 min tetapan' },
       path: {
-        en: 'Profile (Settings on desktop) → Store & Operations → Receipt Printer & Cash Drawer · OR tap the Printer chip inside POS / Receipt Preview',
-        ms: 'Profil (Tetapan di desktop) → Kedai & Operasi → Pencetak Resit & Laci Tunai · ATAU ketik cip Pencetak di dalam POS / Pratonton Resit',
+        en: 'Profile → POS Management (or Sidebar → POS Management) → Devices tab → Printer & Cash Drawer · OR tap the Printer chip inside POS / Receipt Preview',
+        ms: 'Profil → Pengurusan POS (atau Menu Sisi → Pengurusan POS) → tab Peranti → Pencetak & Laci Tunai · ATAU ketik cip Pencetak di dalam POS / Pratonton Resit',
       },
       intro: {
         en: 'Printer settings save locally on each counter device (so your front counter 80mm USB printer and mobile 58mm Bluetooth printer each keep their own settings) and are accessible to both owners and counter cashiers.',
@@ -633,7 +648,7 @@ export const dailyCounterAndPos: Playbook = {
         {
           badge: '6 · TUTUP HARI',
           title: 'Rekod Duit Runcit & ketik Tutup Hari waktu malam',
-          detail: 'Kira laci guna Pengira MYR, kemudian Cetak atau WhatsApp Laporan Z Tutup Hari.',
+          detail: 'Kira laci guna Kira Wang MYR, kemudian Cetak atau WhatsApp Laporan Z Tutup Hari.',
         },
       ],
     },
@@ -649,13 +664,13 @@ export const dailyCounterAndPos: Playbook = {
         en: [
           'Keep the counter phone/tablet logged in with NFC Claim Alerts on.',
           'Check the yellow stand is clean and right beside your QR payment stand.',
-          'If Cash Register & Closing Day is ON: count the opening float and tap Open Shift.',
+          'If Cash Register & Closing Day is ON: count the opening float and tap Open Register.',
           'If using a thermal printer: verify paper roll is loaded and run a quick Test Print if reconnected.',
         ],
         ms: [
           'Pastikan telefon/tablet kaunter log masuk dengan Amaran Tuntutan NFC aktif.',
           'Pastikan stand kuning bersih dan diletakkan di sebelah kod QR bayaran.',
-          'Jika Daftar Tunai & Tutup Hari AKTIF: kira modal permulaan dan ketik Buka Syif.',
+          'Jika Daftar Tunai & Tutup Hari AKTIF: kira modal awal dan ketik Buka Daftar Tunai.',
           'Jika guna pencetak terma: pastikan kertas mencukupi dan jalankan Uji Cetak jika baru disambung.',
         ],
       },
@@ -666,13 +681,13 @@ export const dailyCounterAndPos: Playbook = {
         en: [
           'Settle or cancel any leftover Open Tickets before closing.',
           'Record any remaining Petty Cash pay-outs (with attached receipt photos) and owner cash refunds.',
-          'Count physical cash using the MYR Denomination Counter, tap Close Day, and share/print the Z-Report.',
+          'Count physical cash using the MYR Counter, tap Close Day, and share/print the Z-Report.',
           'Review today\'s Transactions to verify every sale was credited to the right staff under Served by.',
         ],
         ms: [
           'Selesaikan atau batalkan sebarang Tiket Terbuka yang masih tinggal sebelum tutup.',
           'Rekod baki keluar tunai Duit Runcit (berserta gambar resit dilampirkan) dan pulangan tunai oleh pemilik.',
-          'Kira tunai fizikal menggunakan Pengira Denominasi MYR, ketik Tutup Hari, dan kongsi/cetak Laporan Z.',
+          'Kira tunai fizikal menggunakan Kira Wang MYR, ketik Tutup Hari, dan kongsi/cetak Laporan Z.',
           'Semak Transaksi hari ini untuk pastikan setiap jualan dikreditkan kepada staf yang betul di bawah Dilayan oleh.',
         ],
       },
@@ -715,8 +730,8 @@ export const dailyCounterAndPos: Playbook = {
         ms: 'Adakah ciri SST atau Daftar Tunai & Tutup Hari akan mengganggu tetapan kedai sedia ada saya?',
       },
       answer: {
-        en: 'No — both features are opt-in and OFF by default. Your store keeps its current fast checkout flow until the owner explicitly turns them on under Profile (or Settings on desktop) → Store & Operations.',
-        ms: 'Tidak — kedua-dua ciri ini adalah pilihan dan MATI secara lalai. Kedai anda kekal dengan aliran bayaran pantas sedia ada sehingga pemilik mengaktifkannya di bawah Profil (atau Tetapan di desktop) → Kedai & Operasi.',
+        en: 'No — both features are opt-in and OFF by default. Your store keeps its current fast checkout flow until the owner explicitly turns them on under Profile → POS Management → Settings tab.',
+        ms: 'Tidak — kedua-dua ciri ini adalah pilihan dan MATI secara lalai. Kedai anda kekal dengan aliran bayaran pantas sedia ada sehingga pemilik mengaktifkannya di bawah Profil → Pengurusan POS → tab Tetapan.',
       },
     },
     {

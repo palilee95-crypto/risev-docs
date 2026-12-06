@@ -5,86 +5,107 @@ export const catalogueMenuAndStock: Playbook = {
   slug: 'catalogue-menu-and-stock',
   topic: 'counter-pos',
   kicker: {
-    en: 'GUIDE 03 · CATALOGUE & MENU · BEGINNER GUIDE',
-    ms: 'PANDUAN 03 · KATALOG & MENU · PANDUAN ASAS',
+    en: 'GUIDE 03 · CATALOGUE & STOCK · BEGINNER GUIDE',
+    ms: 'PANDUAN 03 · KATALOG & STOK · PANDUAN ASAS',
   },
   badge: {
-    en: 'SERVICES · PRODUCTS · ADD-ONS · PHOTOS',
-    ms: 'SERVIS · PRODUK · TAMBAHAN · GAMBAR',
+    en: 'MANAGE POS · CATALOGUE · CATEGORIES · STOCKS',
+    ms: 'URUS POS · KATALOG · KATEGORI · STOK',
   },
   title: {
-    en: 'Set Up Your Catalogue, Services, Add-Ons & Stock',
-    ms: 'Tetapkan Katalog, Servis, Pilihan Tambahan & Stok',
+    en: 'Set Up Your Catalogue, Categories, Add-Ons & Stock',
+    ms: 'Tetapkan Katalog, Kategori, Pilihan Tambahan & Stok',
   },
   summary: {
-    en: 'Your Catalogue is your shop\'s master menu. Add your services, drinks, retail products, or rooms once — and Risev automatically powers your POS counter, online booking page, per-item staff commissions, and Free-Item rewards.',
-    ms: 'Katalog ialah menu utama kedai anda. Masukkan servis, minuman, produk runcit, atau bilik anda sekali sahaja — dan Risev terus menyambungkannya ke kaunter POS, halaman tempahan online, komisen ikut item, serta ganjaran Item Percuma.',
+    en: 'Your Catalogue lives inside Manage POS and powers your entire shop. Organise categories, add tailored products, services, or add-ons once — and Risev automatically syncs them across Full POS, your online booking page, staff commissions, Free-Item rewards, and Stocks tracking.',
+    ms: 'Katalog anda terletak di dalam Urus POS dan menggerakkan keseluruhan kedai anda. Susun kategori, tambah produk, servis, atau pilihan tambahan sekali sahaja — dan Risev terus menyegerakkannya ke Sistem POS, halaman tempahan online, komisen staf, ganjaran Item Percuma, dan pemantauan Stok.',
   },
   readTime: {
-    en: '3 min read',
-    ms: '3 min bacaan',
+    en: '4 min read',
+    ms: '4 min bacaan',
   },
   icon: 'package',
   keywords: [
     'catalogue', 'katalog', 'menu', 'services', 'servis', 'products', 'produk',
     'add item', 'tambah item', 'add-on', 'tambahan', 'harga', 'price', 'stock', 'stok',
-    'category', 'kategori', 'photo', 'gambar', 'gallery', 'galeri',
+    'inventory', 'inventori', 'category', 'kategori', 'categories', 'reorder', 'susun',
+    'photo', 'gambar', 'gallery', 'galeri', 'pos management', 'pengurusan pos', 'manage pos',
   ],
   overview: [
     {
       stepNo: '01',
-      label: { en: 'Organise Menu', ms: 'Susun Menu' },
-      detail: { en: 'Group by clear categories', ms: 'Susun ikut kategori jelas' },
+      label: { en: 'Manage POS & Catalogue', ms: 'Urus POS & Katalog' },
+      detail: { en: 'Browse items, search & filter', ms: 'Semak item, cari & tapis' },
     },
     {
       stepNo: '02',
-      label: { en: 'Pick Item Type', ms: 'Pilih Jenis Item' },
-      detail: { en: 'Service, Product, or Add-on', ms: 'Servis, Produk, atau Tambahan' },
+      label: { en: 'Categories & Reorder', ms: 'Kategori & Susunan' },
+      detail: { en: 'Suggested ideas & custom order', ms: 'Cadangan & susunan tersuai' },
     },
     {
       stepNo: '03',
-      label: { en: 'Photos & Stock', ms: 'Gambar & Stok' },
-      detail: { en: 'Add real photos & track stock', ms: 'Muat naik gambar & jejak stok' },
+      label: { en: 'Add Item & Settings', ms: 'Tambah Item & Tetapan' },
+      detail: { en: 'Tailored types, options & photos', ms: 'Jenis item, pilihan & gambar' },
+    },
+    {
+      stepNo: '04',
+      label: { en: 'Track Stock Levels', ms: 'Pantau Baki Stok' },
+      detail: { en: 'Low-stock alerts & restock log', ms: 'Amaran stok rendah & rekod' },
     },
   ],
   steps: [
     {
       number: '01',
       title: {
-        en: 'Open Your Catalogue & Organise Categories',
-        ms: 'Buka Katalog & Susun Kategori Kedai',
+        en: 'Open Manage POS & Browse Your Catalogue',
+        ms: 'Buka Urus POS & Semak Katalog Kedai Anda',
       },
       duration: { en: '~1 min', ms: '~1 minit' },
       path: {
-        en: 'Profile → Catalogue (or Sidebar → Catalogue)',
-        ms: 'Profil → Katalog (atau Menu Sisi → Katalog)',
+        en: 'Profile → POS Management (or Sidebar → POS Management) → Catalogue tab → Catalogue',
+        ms: 'Profil → Pengurusan POS (atau Menu Sisi → Pengurusan POS) → tab Katalog → Katalog',
       },
       instructions: {
         en: [
-          'Open Catalogue (Figure 01) to view every item your shop sells, grouped neatly under category tabs (e.g. Haircuts, Drinks, Pastries, Rooms, or Car Wash).',
-          'Use the quick toggle switch on the right of any item to temporarily hide sold-out or seasonal items without deleting them.',
-          'Tap the tag icon next to + Add Item to create or reorder your store categories first so your POS and booking page look clean from day one.',
+          'Open Profile → POS Management (or POS Management in the desktop sidebar) to enter the Manage POS hub (Figure 01A). Under the Catalogue tab, tap Catalogue to manage your menu or Inventory to manage stock.',
+          'Inside Catalogue (Figure 01B), check the summary bar showing total items and active count, switch between Items and Add-ons, search by name or category, or tap a category filter pill.',
+          'Tap any item row to edit its price, photo, options, stock, or toggle it inactive temporarily without deleting it.',
         ],
         ms: [
-          'Buka Katalog (Rajah 01) untuk melihat semua item yang dijual di kedai anda, disusun kemas mengikut tab kategori (cth. Gunting, Minuman, Pastri, Bilik, atau Cuci Kereta).',
-          'Gunakan suis pantas di sebelah kanan mana-mana item untuk menyembunyikan sementara item yang habis stok atau bermusim tanpa memadamnya.',
-          'Ketik ikon tag di sebelah + Tambah Item untuk mencipta atau menyusun kategori kedai dahulu supaya skrin POS dan halaman tempahan kelihatan kemas dari hari pertama.',
+          'Buka Profil → Pengurusan POS (atau Pengurusan POS di menu sisi desktop) untuk masuk ke hab Urus POS (Rajah 01A). Di bawah tab Katalog, ketik Katalog untuk mengurus menu atau Inventori untuk mengurus stok.',
+          'Di dalam Katalog (Rajah 01B), semak bar ringkasan jumlah item serta bilangan aktif, tukar antara tab Item dan Tambahan, cari mengikut nama atau kategori, atau ketik pil penapis kategori.',
+          'Ketik mana-mana baris item untuk menyunting harga, gambar, pilihan, stok, atau menyahaktifkannya sementara tanpa memadamnya.',
         ],
       },
       figures: [
         {
           src: {
+            en: '/guides/catalogue-menu-and-stock/en/00_pos_management_hub.png',
+            ms: '/guides/catalogue-menu-and-stock/ms/00_pos_management_hub.png',
+          },
+          figureNo: '01A',
+          caption: {
+            en: 'Manage POS hub (Catalogue tab): jump straight into Catalogue to edit products & services, or Inventory to track stock quantities.',
+            ms: 'Hab Urus POS (tab Katalog): terus ke Katalog untuk urus produk & perkhidmatan, atau Inventori untuk pantau kuantiti stok.',
+          },
+          alt: {
+            en: 'Risev Manage POS screen showing Catalogue and Inventory rows under the Catalogue tab',
+            ms: 'Skrin Urus POS Risev memaparkan baris Katalog dan Inventori di bawah tab Katalog',
+          },
+        },
+        {
+          src: {
             en: '/guides/catalogue-menu-and-stock/en/01_catalogue_items.png',
             ms: '/guides/catalogue-menu-and-stock/ms/01_catalogue_items.png',
           },
-          figureNo: '01',
+          figureNo: '01B',
           caption: {
-            en: 'Catalogue screen: browse items by category, toggle availability on/off in 1 tap, or press + Add Item to add new items.',
-            ms: 'Skrin Katalog: semak item mengikut kategori, buka/tutup ketersediaan dengan 1 ketik, atau tekan + Tambah Item untuk menambah item baharu.',
+            en: 'Catalogue screen: live item summary bar, Items / Add-ons tabs, search, category pills, grouped list, and Categories + Add Item actions.',
+            ms: 'Skrin Katalog: bar ringkasan item langsung, tab Item / Tambahan, carian, pil kategori, senarai berkumpulan, serta butang Kategori dan Tambah Item.',
           },
           alt: {
-            en: 'Risev Catalogue items screen showing categories and toggles',
-            ms: 'Skrin item Katalog Risev memaparkan kategori dan suis aktif',
+            en: 'Risev Catalogue screen showing grouped items, active status, Categories, and Add Item buttons',
+            ms: 'Skrin Katalog Risev memaparkan item mengikut kategori, status aktif, serta butang Kategori dan Tambah Item',
           },
         },
       ],
@@ -92,26 +113,67 @@ export const catalogueMenuAndStock: Playbook = {
     {
       number: '02',
       title: {
-        en: 'Add Services, Counter Products & Optional Add-Ons',
-        ms: 'Tambah Servis, Produk Kaunter & Pilihan Tambahan',
+        en: 'Organise & Reorder Your Categories',
+        ms: 'Susun & Atur Semula Kategori Kedai Anda',
       },
-      duration: { en: '~2 min', ms: '~2 minit' },
+      duration: { en: '~1 min', ms: '~1 minit' },
       path: {
-        en: 'Catalogue → + Add Item (yellow button top right)',
-        ms: 'Katalog → + Tambah Item (butang kuning kanan atas)',
+        en: 'Catalogue → Categories (bottom left on mobile · top right on desktop)',
+        ms: 'Katalog → Kategori (bawah kiri di telefon · kanan atas di desktop)',
       },
       instructions: {
         en: [
-          'Tap the yellow + Add Item button to choose what you are adding (Figure 02):',
-          'Choose Service for timed appointments like haircuts, facials, spa treatments, or car detailing (you set duration in minutes).',
-          'Choose Product for counter items like coffee, pastries, pomade, or retail goods (you can also turn on Stock Tracking so POS deducts inventory automatically).',
-          'Choose Add-on / Extra for optional upgrades like extra espresso shot, oat milk, beard oil, or hot towel — or expand More booking types for overnight rooms & sports courts.',
+          'Tap Categories at the bottom of the Catalogue screen (Figure 02) to view all categories split neatly into In Use and Unused tabs.',
+          'Tap Suggested Categories for one-tap category ideas tailored to your business type (such as Haircuts, Grooming, Drinks, or Rooms), or tap + Add Category to create your own.',
+          'Tap Reorder next to Your Categories and tap the up/down arrows to move categories into the exact order you want cashiers and online booking customers to see.',
         ],
         ms: [
-          'Ketik butang kuning + Tambah Item untuk memilih jenis item yang ingin ditambah (Rajah 02):',
-          'Pilih Servis untuk janji temu bermasa seperti gunting rambut, rawatan muka, spa, atau cuci kereta (anda tetapkan tempoh dalam minit).',
-          'Pilih Produk untuk barangan kaunter seperti kopi, kek, pomade, atau produk runcit (anda juga boleh hidupkan Jejak Stok supaya POS menolak stok secara automatik).',
-          'Pilih Tambahan / Ekstra untuk pilihan naik taraf seperti extra shot kopi, susu oat, minyak janggut, atau tuala panas — atau buka Jenis tempahan lain untuk bilik penginapan & gelanggang sukan.',
+          'Ketik Kategori di bahagian bawah skrin Katalog (Rajah 02) untuk melihat semua kategori yang diasingkan kemas kepada tab Digunakan dan Belum Digunakan.',
+          'Ketik Kategori Cadangan untuk cadangan 1-ketik mengikut jenis perniagaan anda (seperti Haircuts, Grooming, Minuman, atau Bilik), atau ketik + Tambah Kategori untuk mencipta kategori sendiri.',
+          'Ketik Susun di sebelah Kategori Anda untuk menyusun semula turutan kategori mengikut paparan yang anda mahu di kaunter POS dan halaman tempahan online.',
+        ],
+      },
+      figures: [
+        {
+          src: {
+            en: '/guides/catalogue-menu-and-stock/en/04_categories_manager.png',
+            ms: '/guides/catalogue-menu-and-stock/ms/04_categories_manager.png',
+          },
+          figureNo: '02',
+          caption: {
+            en: 'Categories screen: filter In Use vs Unused, add one-tap Suggested Categories, Reorder your menu sections, or tap + Add Category.',
+            ms: 'Skrin Kategori: tapis Digunakan vs Belum Digunakan, tambah Kategori Cadangan dengan 1 ketik, Susun bahagian menu, atau tekan + Tambah Kategori.',
+          },
+          alt: {
+            en: 'Risev Categories manager screen showing In Use and Unused tabs, Suggested Categories, and Your Categories list',
+            ms: 'Skrin pengurus Kategori Risev memaparkan tab Digunakan dan Belum Digunakan, Kategori Cadangan, serta senarai Kategori Anda',
+          },
+        },
+      ],
+    },
+    {
+      number: '03',
+      title: {
+        en: 'Choose an Item Type & Fill Out Item Details',
+        ms: 'Pilih Jenis Item & Lengkapkan Maklumat Item',
+      },
+      duration: { en: '~2 min', ms: '~2 minit' },
+      path: {
+        en: 'Catalogue → + Add Item → pick item type → Save Product / Save Service',
+        ms: 'Katalog → + Tambah Item → pilih jenis item → Simpan Produk / Simpan Servis',
+      },
+      instructions: {
+        en: [
+          'Tap the yellow + Add Item button to open Add to Catalogue (Figure 03A). Risev highlights Recommended for you types based on your business category (e.g. Product, Service, and Add-on) and lists Other item types below (Court & Facility, Dining Table, Auto & Workshop, Event & Catering, Class & Session, or Room & Stay).',
+          'On the New Product / New Service sheet (Figure 03B), tap Add photo to upload a real image, enter the item name and Selling price (RM), and tap Category to pick or create a category.',
+          'Use the Product settings / Service settings rows below to configure Options & Sizes (e.g. Regular / Large), Add-ons & Extras, Track Stock, Online Booking & Rules (or Online Booking & Staff for services), and Description & Visibility.',
+          'Tap Save & Add More to enter several items quickly in a row, or tap Save Product / Save Service when done.',
+        ],
+        ms: [
+          'Ketik butang kuning + Tambah Item untuk membuka Tambah ke Katalog (Rajah 03A). Risev menonjolkan pilihan Disyorkan untuk anda mengikut kategori perniagaan anda (cth. Produk, Servis, dan Tambahan) serta menyenaraikan Jenis item lain di bawah (Gelanggang & Fasiliti, Meja Makan, Auto & Bengkel, Acara & Katering, Kelas & Sesi, atau Bilik & Penginapan).',
+          'Pada skrin Produk Baharu / Servis Baharu (Rajah 03B), ketik Tambah foto untuk muat naik foto sebenar, masukkan nama item dan Harga jualan (RM), kemudian ketik Kategori untuk memilih atau mencipta kategori.',
+          'Gunakan baris Tetapan produk / Tetapan servis di bawah untuk menetapkan Pilihan & Saiz (cth. Biasa / Besar), Tambahan & Ekstra, Jejak Stok, Tempahan Dalam Talian & Peraturan (atau Tempahan Dalam Talian & Staf untuk servis), dan Penerangan & Keterlihatan.',
+          'Ketik Simpan & Tambah Lagi untuk memasukkan beberapa item secara pantas berturut-turut, atau ketik Simpan Produk / Simpan Servis apabila selesai.',
         ],
       },
       figures: [
@@ -120,14 +182,29 @@ export const catalogueMenuAndStock: Playbook = {
             en: '/guides/catalogue-menu-and-stock/en/02_add_item_modal.png',
             ms: '/guides/catalogue-menu-and-stock/ms/02_add_item_modal.png',
           },
-          figureNo: '02',
+          figureNo: '03A',
           caption: {
-            en: 'Add to Catalogue picker: choose Service, Product, Add-on / Extra, or expand More booking types for rooms & sports courts.',
-            ms: 'Pilihan Tambah ke Katalog: pilih Servis, Produk, Tambahan / Ekstra, atau buka Jenis tempahan lain untuk bilik & gelanggang.',
+            en: 'Add to Catalogue screen: shows Recommended for you tailored to your store category plus Other item types below.',
+            ms: 'Skrin Tambah ke Katalog: memaparkan Disyorkan untuk anda mengikut kategori perniagaan anda serta Jenis item lain di bawah.',
           },
           alt: {
-            en: 'Risev Add to Catalogue type selector modal',
-            ms: 'Modal pilihan jenis item Tambah ke Katalog Risev',
+            en: 'Risev Add to Catalogue screen showing business category banner, Recommended for you, and Other item types',
+            ms: 'Skrin Tambah ke Katalog Risev memaparkan sepanduk kategori perniagaan, Disyorkan untuk anda, dan Jenis item lain',
+          },
+        },
+        {
+          src: {
+            en: '/guides/catalogue-menu-and-stock/en/03_add_item_form.png',
+            ms: '/guides/catalogue-menu-and-stock/ms/03_add_item_form.png',
+          },
+          figureNo: '03B',
+          caption: {
+            en: 'New Product sheet: add photo, name, selling price, category, options, add-ons, Track Stock switch, and Save & Add More.',
+            ms: 'Skrin Produk Baharu: muat naik gambar, nama, harga jualan, kategori, pilihan, tambahan, suis Jejak Stok, dan Simpan & Tambah Lagi.',
+          },
+          alt: {
+            en: 'Risev New Product form showing Product details, Selling price, Category, Product settings, and Save actions',
+            ms: 'Borang Produk Baharu Risev memaparkan Butiran produk, Harga jualan, Kategori, Tetapan produk, dan butang Simpan',
           },
         },
       ],
@@ -142,79 +219,100 @@ export const catalogueMenuAndStock: Playbook = {
         },
         rows: {
           en: [
-            { cells: ['Haircut, Massage, Car Wash', 'Service', 'Price (RM) + duration + assigned staff'] },
-            { cells: ['Coffee, Food, Pomade, Retail', 'Product', 'Price (RM) + optional stock count'] },
-            { cells: ['Oat Milk, Hair Wash, Topping', 'Add-on / Extra', 'Extra RM price linked to main items'] },
-            { cells: ['Hotel Room / Futsal Court', 'More booking types', 'Nightly rate or hourly court units'] },
+            { cells: ['Coffee, Food, Pomade, Retail', 'Product', 'Selling price (RM) + Options & Sizes + Track Stock'] },
+            { cells: ['Haircut, Massage, Facial, Spa', 'Service', 'Selling price (RM) + duration + Online Booking & Staff'] },
+            { cells: ['Oat Milk, Hair Wash, Topping', 'Add-on', 'Extra RM price attached to main items or categories'] },
+            { cells: ['Hotel Room / Futsal Court / Workshop', 'Other item types', 'Nightly stay rules, hourly courts, or tailored booking rules'] },
           ],
           ms: [
-            { cells: ['Gunting, Urutan, Cuci Kereta', 'Servis', 'Harga (RM) + tempoh + staf bertugas'] },
-            { cells: ['Kopi, Makanan, Pomade, Runcit', 'Produk', 'Harga (RM) + pilihan jejak stok'] },
-            { cells: ['Susu Oat, Cuci Rambut, Topping', 'Tambahan / Ekstra', 'Harga tambahan RM dipaut pada item utama'] },
-            { cells: ['Bilik Hotel / Gelanggang Futsal', 'Jenis tempahan lain', 'Kadar semalam atau unit gelanggang sejam'] },
+            { cells: ['Kopi, Makanan, Pomade, Runcit', 'Produk', 'Harga jualan (RM) + Pilihan & Saiz + Jejak Stok'] },
+            { cells: ['Gunting, Urutan, Rawatan Muka, Spa', 'Servis', 'Harga jualan (RM) + tempoh + Tempahan Dalam Talian & Staf'] },
+            { cells: ['Susu Oat, Cuci Rambut, Topping', 'Tambahan', 'Harga tambahan RM dipaut pada item utama atau kategori'] },
+            { cells: ['Bilik Hotel / Gelanggang Futsal / Bengkel', 'Jenis item lain', 'Peraturan penginapan, gelanggang sejam, atau tempahan khusus'] },
           ],
         },
       },
     },
     {
-      number: '03',
+      number: '04',
       title: {
-        en: 'Upload Real Photos & Keep Your Menu Fresh',
-        ms: 'Muat Naik Gambar Sebenar & Pastikan Menu Sentiasa Terkini',
+        en: 'Track Stock Quantities & Low-Stock Alerts in Inventory',
+        ms: 'Pantau Baki Stok & Amaran Stok Rendah di Inventori',
       },
       duration: { en: '~1 min', ms: '~1 minit' },
+      path: {
+        en: 'Profile → POS Management → Catalogue tab → Inventory',
+        ms: 'Profil → Pengurusan POS → tab Katalog → Inventori',
+      },
       instructions: {
         en: [
-          'Add real photos of your own drinks, haircuts, products, or rooms (you can upload multiple photos per item for a swipeable gallery on your booking page).',
-          'Good real photos help cashiers spot items faster in Full POS and make customers much more confident when booking online.',
-          'Whenever prices change, edit the item once in Catalogue — it updates across POS, Bookings, and your public menu immediately.',
+          'Open Manage POS → Catalogue tab → Inventory to open the dedicated Stocks screen (Figure 04).',
+          'Turn on stock tracking right from any physical product via Track Stock in the item editor, or tap Enable Stock on any untracked physical product listed at the bottom of Stocks.',
+          'Filter by All, In Stock, Low, or Out to spot items needing restock, record stock-in / stock-out adjustments, and review every movement in your stock ledger. Paid POS checkouts deduct tracked stock automatically.',
         ],
         ms: [
-          'Muat naik gambar sebenar minuman, hasil guntingan, produk, atau bilik anda sendiri (anda boleh muat naik beberapa keping gambar untuk galeri di halaman tempahan).',
-          'Gambar sebenar membantu juruwang mencari item lebih pantas di Sistem POS dan meningkatkan keyakinan pelanggan semasa menempah secara online.',
-          'Apabila harga berubah, kemas kini item sekali sahaja di Katalog — ia terus berubah di POS, Tempahan, dan menu awam anda serta-merta.',
+          'Buka Urus POS → tab Katalog → Inventori untuk membuka skrin khusus Stok (Rajah 04).',
+          'Hidupkan pemantauan stok terus pada mana-mana produk fizikal melalui suis Jejak Stok di borang item, atau ketik Aktifkan Stok pada produk fizikal belum dipantau di bahagian bawah skrin Stok.',
+          'Tapis mengikut Semua, Ada Stok, Rendah, atau Habis untuk mengenal pasti item yang perlu ditambah stok, rekod pelarasan stok masuk/keluar, dan semak setiap pergerakan dalam rekod stok anda. Bayaran POS menolak stok yang dipantau secara automatik.',
         ],
       },
+      figures: [
+        {
+          src: {
+            en: '/guides/catalogue-menu-and-stock/en/05_stocks_management.png',
+            ms: '/guides/catalogue-menu-and-stock/ms/05_stocks_management.png',
+          },
+          figureNo: '04',
+          caption: {
+            en: 'Stocks screen: monitor Tracked, Low Stock, and Out of Stock counts, filter by stock status, or tap Enable Stock on any physical product.',
+            ms: 'Skrin Stok: pantau bilangan Dipantau, Stok Rendah, dan Habis Stok, tapis mengikut status stok, atau ketik Aktifkan Stok pada mana-mana produk fizikal.',
+          },
+          alt: {
+            en: 'Risev Stocks management screen showing tracked KPI summary, status filter pills, and Enable Stock option',
+            ms: 'Skrin pengurusan Stok Risev memaparkan ringkasan KPI stok, pil tapisan status, dan pilihan Aktifkan Stok',
+          },
+        },
+      ],
       callout: {
         kind: 'tip',
         title: { en: 'Do I have to add every single item before opening?', ms: 'Perlukah saya masukkan semua item sebelum mula guna Risev?' },
         body: {
-          en: 'No! Start with your top 5–10 best-selling services or products (takes 3 minutes). For anything unlisted, cashiers can always type a custom RM amount right at checkout.',
-          ms: 'Tidak perlu! Mulakan dengan 5–10 servis atau produk paling laris dahulu (ambil masa 3 minit sahaja). Untuk item lain yang belum disenaraikan, juruwang sentiasa boleh menaip jumlah RM tersuai di kaunter.',
+          en: 'No! Start with your top 5–10 best-selling services or products (takes 3 minutes using Save & Add More). For anything unlisted, cashiers can always type a custom RM amount right at checkout.',
+          ms: 'Tidak perlu! Mulakan dengan 5–10 servis atau produk paling laris dahulu (ambil masa 3 minit sahaja dengan Simpan & Tambah Lagi). Untuk item lain yang belum disenaraikan, juruwang sentiasa boleh menaip jumlah RM tersuai di kaunter.',
         },
       },
     },
   ],
   checklistTitle: {
-    en: 'Catalogue Quick Checklist',
-    ms: 'Senarai Semak Pantas Katalog',
+    en: 'Catalogue & Stock Quick Checklist',
+    ms: 'Senarai Semak Pantas Katalog & Stok',
   },
   checklists: [
     {
-      heading: { en: 'Menu Setup', ms: 'Tetapan Menu' },
+      heading: { en: 'Menu & Categories', ms: 'Menu & Kategori' },
       items: {
         en: [
-          'Created 2–4 clean categories for your shop.',
-          'Added your top 5–10 best-selling services or products with accurate RM prices.',
-          'Added optional Add-ons (extras) if your shop offers upgrades.',
+          'Organised 2–4 clean categories under Catalogue → Categories (and set your preferred order with Reorder).',
+          'Added your top 5–10 best-selling services or products with accurate RM prices and real photos.',
+          'Added optional Add-ons (extras) and Options & Sizes if your shop offers upgrades.',
         ],
         ms: [
-          'Sudah cipta 2–4 kategori yang kemas untuk kedai anda.',
-          'Sudah masukkan 5–10 servis atau produk paling laris dengan harga RM tepat.',
-          'Sudah tambah pilihan Tambahan (ekstra) jika kedai anda menawarkan naik taraf.',
+          'Sudah susun 2–4 kategori kemas di bawah Katalog → Kategori (dan tetapkan turutan pilihan dengan Susun).',
+          'Sudah masukkan 5–10 servis atau produk paling laris dengan harga RM tepat serta gambar sebenar.',
+          'Sudah tambah pilihan Tambahan (ekstra) dan Pilihan & Saiz jika kedai anda menawarkan naik taraf.',
         ],
       },
     },
     {
-      heading: { en: 'Connected Everywhere', ms: 'Disambungkan ke Semua Skrin' },
+      heading: { en: 'Stock & Rewards Ready', ms: 'Stok & Ganjaran Sedia' },
       items: {
         en: [
-          'Uploaded real photos for your main items.',
-          'Linked your Free-Item loyalty reward to the matching item here.',
+          'Turned on Track Stock (or Enable Stock under Manage POS → Inventory) for physical retail items.',
+          'Linked your Free-Item loyalty reward to the matching item in your Catalogue.',
         ],
         ms: [
-          'Sudah muat naik gambar sebenar bagi item utama anda.',
-          'Sudah pautkan ganjaran Item Percuma kesetiaan kepada item sepadan di sini.',
+          'Sudah hidupkan Jejak Stok (atau Aktifkan Stok di bawah Urus POS → Inventori) untuk produk runcit fizikal.',
+          'Sudah pautkan ganjaran Item Percuma kesetiaan kepada item sepadan dalam Katalog anda.',
         ],
       },
     },
@@ -226,8 +324,8 @@ export const catalogueMenuAndStock: Playbook = {
         ms: 'Jika satu item habis stok hari ini, perlukah saya padamkannya?',
       },
       answer: {
-        en: 'No — just tap the toggle switch next to the item to turn it off temporarily. Turn it back on tomorrow with 1 tap without re-typing anything.',
-        ms: 'Tidak perlu — hanya ketik suis di sebelah item tersebut untuk menutupnya sementara. Hidupkan semula esok dengan 1 ketik tanpa perlu menaip semula.',
+        en: 'No — tap the item in Catalogue, open Description & Visibility, and toggle it off temporarily (or track its quantity in Inventory so it marks Out of Stock automatically). Turn it back on anytime without re-typing anything.',
+        ms: 'Tidak perlu — ketik item tersebut di Katalog, buka Penerangan & Keterlihatan, dan nyahaktifkannya sementara (atau pantau kuantitinya di Inventori supaya ditanda Habis Stok secara automatik). Hidupkan semula bila-bila masa tanpa menaip semula.',
       },
     },
     {
@@ -237,26 +335,26 @@ export const catalogueMenuAndStock: Playbook = {
       },
       answer: {
         en: 'Yes. In Full POS there is an "Add an unlisted item" RM box, and Quick Bill lets you key in any total amount directly.',
-        ms: 'Boleh. Di Sistem POS terdapat ruangan "Tambah item tidak tersenarai", dan Bayaran Pantas membolehkan anda menaip sebarang jumlah bil secara terus.',
+        ms: 'Boleh. Di Sistem POS terdapat ruangan "Tambah item luar katalog", dan Bayaran Pantas membolehkan anda menaip sebarang jumlah bil secara terus.',
       },
     },
   ],
   glossary: [
     {
+      term: { en: 'Manage POS', ms: 'Urus POS' },
+      definition: { en: 'Central hub under Profile → POS Management for Catalogue, Inventory, Counter Settings, and Devices', ms: 'Hab utama di bawah Profil → Pengurusan POS untuk Katalog, Inventori, Tetapan Kaunter, dan Peranti' },
+    },
+    {
       term: { en: 'Service', ms: 'Servis' },
-      definition: { en: 'Time-based work like haircuts, facials, or car washes', ms: 'Perkhidmatan bermasa seperti gunting rambut, rawatan muka, atau cuci kereta' },
+      definition: { en: 'Time-based work like haircuts, facials, or car washes with duration and booking rules', ms: 'Perkhidmatan bermasa seperti gunting rambut, rawatan muka, atau cuci kereta dengan tempoh dan peraturan tempahan' },
     },
     {
       term: { en: 'Product', ms: 'Produk' },
-      definition: { en: 'Physical items sold at the counter with optional stock tracking', ms: 'Barangan fizikal dijual di kaunter dengan pilihan jejak stok' },
+      definition: { en: 'Physical items sold at the counter with optional Options & Sizes and Track Stock', ms: 'Barangan fizikal dijual di kaunter dengan pilihan Pilihan & Saiz serta Jejak Stok' },
     },
     {
-      term: { en: 'Add-on / Extra', ms: 'Tambahan / Ekstra' },
-      definition: { en: 'Optional paid upgrades attached to a main drink or service', ms: 'Pilihan naik taraf berbayar yang dipautkan pada minuman atau servis utama' },
-    },
-    {
-      term: { en: 'Active Toggle', ms: 'Suis Aktif' },
-      definition: { en: '1-tap switch to hide sold-out items without deleting them', ms: 'Suis 1-ketik untuk sembunyikan item habis stok tanpa memadamnya' },
+      term: { en: 'Add-on', ms: 'Tambahan' },
+      definition: { en: 'Optional paid upgrades attached to main drinks, services, or categories', ms: 'Pilihan naik taraf berbayar yang dipautkan pada minuman, servis, atau kategori utama' },
     },
   ],
   pdfFileName: {

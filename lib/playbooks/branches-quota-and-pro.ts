@@ -208,25 +208,25 @@ export const branchesQuotaAndPro: Playbook = {
       },
       duration: { en: '2 minutes', ms: '2 minit' },
       path: {
-        en: 'Profile → Manage Branches',
-        ms: 'Profil → Pengurusan Cawangan',
+        en: 'Profile → Manage Branches (or Sidebar → Branches)',
+        ms: 'Profil → Pengurusan Cawangan (atau Menu Sisi → Cawangan)',
       },
       intro: {
-        en: 'Opening outlet #2, #3, or a weekend kiosk? Connect all your branches under your HQ account so customers can collect stamps at any outlet while you compare sales side by side.',
-        ms: 'Membuka cawangan ke-2, ke-3, atau kiosk hujung minggu? Sambungkan semua cawangan di bawah akaun HQ anda supaya pelanggan boleh mengumpul setem di mana-mana cawangan sementara anda memantau jualan semua outlet sekali gus.',
+        en: 'Opening outlet #2, #3, or a weekend kiosk? Connect all your branches under your HQ account so customers can collect stamps at any outlet while you manage stands and compare sales side by side.',
+        ms: 'Membuka cawangan ke-2, ke-3, atau kiosk hujung minggu? Sambungkan semua cawangan di bawah akaun HQ anda supaya pelanggan boleh mengumpul setem di mana-mana cawangan sementara anda mengurus stand dan membandingkan jualan semua outlet sekali gus.',
       },
       instructions: {
         en: [
-          'Open Profile and tap Manage Branches.',
-          'Check the top Branch Overview card showing combined sales, total active stands, and total team size across every location.',
-          'Tap the yellow + Add branch button, enter the new outlet’s name and address, and assign a branch manager or staff.',
-          'Pair the new outlet’s NFC stand to that branch so every tap and sale is tracked separately per location.',
+          'Open Profile → Manage Branches (or Branches in the desktop sidebar) (Figure 03A). The top bar summarises your total branches and active stands across three clean tabs: Branches (outlet list with HQ badge, sales, and stamps), Stands (assign or move Risev Stands across outlets in 1 tap), and Performance (combined sales overview, All time / This month toggle, and revenue share bar — also reachable via Overview).',
+          'Tap any branch row to open Branch Details for its join QR code, join link, assigned team, Google Review status, and branch editor.',
+          'To open a new outlet, tap the yellow + Add Branch button (Figure 03B). Fill in Branch details (Branch name, City / Area, Full address), enter your new stand\'s activation code under Stand activation (Activate Risev Stand), and configure Branch settings (Branch Manager, Contact Number, Google Review, Payment Settings, or Set as HQ).',
+          'Tap Create Branch — your new outlet and its Risev Stand are bound in one step so every tap, sale, and staff shift is tracked per branch automatically.',
         ],
         ms: [
-          'Buka Profil dan tekan Pengurusan Cawangan.',
-          'Semak kad Gambaran Cawangan di atas yang memaparkan jumlah jualan gabungan, bilangan stand aktif, dan saiz pasukan bagi semua lokasi.',
-          'Tekan butang kuning + Tambah cawangan, masukkan nama dan alamat cawangan baharu, serta tetapkan pengurus atau staf cawangan tersebut.',
-          'Sambungkan stand NFC cawangan baharu itu ke cawangan berkenaan supaya setiap tap dan jualan direkodkan secara berasingan mengikut lokasi.',
+          'Buka Profil → Pengurusan Cawangan (atau Cawangan di menu sisi desktop) (Rajah 03A). Bar atas meringkaskan jumlah cawangan dan stand aktif merentasi tiga tab kemas: Cawangan (senarai outlet dengan lencana HQ, jualan, dan setem), Stand (tetapkan atau pindahkan Risev Stand antara cawangan dengan 1 ketik), dan Prestasi (ringkasan jualan gabungan, penapis Sepanjang masa / Bulan ini, serta bar pecahan hasil — juga boleh dibuka melalui butang Ringkasan).',
+          'Ketik mana-mana baris cawangan untuk membuka Butiran Cawangan bagi kod QR keahlian, pautan sertai, staf bertugas, status Ulasan Google, dan suntingan maklumat cawangan.',
+          'Untuk menambah cawangan baharu, tekan butang kuning + Tambah Cawangan (Rajah 03B). Lengkapkan Maklumat cawangan (Nama cawangan, Bandar / Kawasan, Alamat penuh), masukkan kod pengaktifan stand baharu di bawah Pengaktifan stand (Aktifkan Risev Stand), dan laraskan Tetapan cawangan (Pengurus Cawangan, Nombor Telefon, Google Review, Tetapan Bayaran, atau Tetapkan sebagai HQ).',
+          'Tekan Daftar Cawangan — cawangan baharu dan Risev Stand anda terus dipautkan dalam satu langkah supaya setiap tap, jualan, dan syif staf direkod secara berasingan mengikut cawangan.',
         ],
       },
       callout: {
@@ -243,14 +243,29 @@ export const branchesQuotaAndPro: Playbook = {
             en: '/guides/branches-quota-and-pro/en/03_branches_list.png',
             ms: '/guides/branches-quota-and-pro/ms/03_branches_list.png',
           },
-          figureNo: '03',
+          figureNo: '03A',
           caption: {
-            en: 'Compare total sales, active stands, and stamps collected across your HQ and every branch.',
-            ms: 'Bandingkan jumlah jualan, stand aktif, dan setem terkumpul antara HQ dan setiap cawangan anda.',
+            en: 'Manage Branches screen: switch between Branches, Stands, and Performance tabs, view per-branch Sales & Stamps, or tap Overview / + Add Branch.',
+            ms: 'Skrin Urus Cawangan: tukar antara tab Cawangan, Stand, dan Prestasi, semak Jualan & Setem setiap cawangan, atau tekan Ringkasan / + Tambah Cawangan.',
           },
           alt: {
-            en: 'Risev Branches Overview and Outlet List',
-            ms: 'Gambaran Cawangan dan Senarai Outlet Risev',
+            en: 'Risev Manage Branches screen showing Branches, Stands, and Performance tabs with outlet sales and stamps',
+            ms: 'Skrin Urus Cawangan Risev memaparkan tab Cawangan, Stand, dan Prestasi bersama jualan dan setem outlet',
+          },
+        },
+        {
+          src: {
+            en: '/guides/branches-quota-and-pro/en/04_add_branch_form.png',
+            ms: '/guides/branches-quota-and-pro/ms/04_add_branch_form.png',
+          },
+          figureNo: '03B',
+          caption: {
+            en: 'Add Branch sheet: enter Branch details, link your Risev Stand activation code, and configure Manager, Contact Number, Google Review, Payment Settings, and HQ toggle.',
+            ms: 'Skrin Tambah Cawangan: masukkan Maklumat cawangan, pautkan kod pengaktifan Risev Stand, dan tetapkan Pengurus, Nombor Telefon, Google Review, Tetapan Bayaran, serta suis HQ.',
+          },
+          alt: {
+            en: 'Risev Add Branch form showing Branch details, Stand activation required row, and Branch settings',
+            ms: 'Borang Tambah Cawangan Risev memaparkan Maklumat cawangan, baris wajib Pengaktifan stand, dan Tetapan cawangan',
           },
         },
       ],
@@ -281,12 +296,12 @@ export const branchesQuotaAndPro: Playbook = {
       items: {
         en: [
           'Check your Customer Quota ring monthly before busy festive peaks',
-          'Review combined Branch Overview sales weekly from your owner phone',
+          'Review combined multi-branch sales weekly under Manage Branches → Performance tab',
           'Save Risev WhatsApp Support (+60 10-464 8598) for fast hardware or branch help',
         ],
         ms: [
           'Semak graf Kuota Pelanggan setiap bulan sebelum musim perayaan yang sibuk',
-          'Pantau jualan gabungan Gambaran Cawangan setiap minggu dari telefon pemilik anda',
+          'Pantau jualan gabungan semua cawangan setiap minggu di bawah Urus Cawangan → tab Prestasi',
           'Simpan WhatsApp Sokongan Risev (+60 10-464 8598) untuk bantuan pantas stand atau cawangan',
         ],
       },

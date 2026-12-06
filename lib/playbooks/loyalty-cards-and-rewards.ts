@@ -71,21 +71,21 @@ export const loyaltyCardsAndRewards: Playbook = {
         ms: 'Utama → Ganjaran (atau Profil → Urus Ganjaran)',
       },
       intro: {
-        en: 'You can turn on Stamps, Points, or both at the top of Loyalty Settings (Figure 01). Most small shops start with Stamps because every customer immediately understands "Collect 10 stamps, get 1 free".',
-        ms: 'Anda boleh mengaktifkan Setem, Mata, atau kedua-duanya di bahagian atas Tetapan Kesetiaan (Rajah 01). Kebanyakan kedai bermula dengan Setem kerana pelanggan terus faham "Kumpul 10 setem, dapat 1 percuma".',
+        en: 'At the top of Loyalty Settings (Figure 01), the Loyalty Engines card shows Stamps, Points, and your active Product Cards count (tap Manage › to jump straight to them). Most small shops start with Stamps because every customer immediately understands "Collect 5 stamps, get 1 free".',
+        ms: 'Di bahagian atas Tetapan Kesetiaan (Rajah 01), kad Enjin Kesetiaan memaparkan Setem, Mata, dan bilangan Kad Produk aktif anda (ketik Urus › untuk terus ke bahagian tersebut). Kebanyakan kedai bermula dengan Setem kerana pelanggan terus faham "Kumpul 5 setem, dapat 1 percuma".',
       },
       instructions: {
         en: [
-          'Open Loyalty Settings (Figure 01) and toggle Stamps ON (and Points ON if you also want customers to earn points per RM spent).',
+          'Open Loyalty Settings (Figure 01) and toggle Stamps ON (and Points ON if you also want customers to earn points per RM spent). If you run Product Stamp Cards only, you can switch the general Stamps toggle OFF once at least 1 Product Card is active.',
           'Tap Stamps Required to pick your goal — 5, 8, or 10 stamps works best for cafés, barbershops, and car washes.',
-          'Tap Completion Reward to choose what the customer automatically wins once their card is full (e.g. Free Haircut, Free Drink, or RM 10 Off).',
-          'Check Minimum Spend per Stamp carefully: if your basic haircut or drink costs RM 10 and should earn a stamp, set Minimum Spend to RM 10 (or leave at no minimum).',
+          'Tap Completion Reward to choose what the customer automatically wins once their card is full (e.g. Free Classic Cut, Free Drink, or RM 10 Off).',
+          'Check Minimum Spend per Stamp carefully: if your basic haircut or drink costs RM 10 and should earn a stamp, set Minimum Spend to RM 10 (or leave at No minimum spend).',
         ],
         ms: [
-          'Buka Tetapan Kesetiaan (Rajah 01) dan hidupkan suis Setem (serta Mata jika anda juga mahu pelanggan mengumpul mata bagi setiap RM dibelanjakan).',
+          'Buka Tetapan Kesetiaan (Rajah 01) dan hidupkan suis Setem (serta Mata jika anda juga mahu pelanggan mengumpul mata bagi setiap RM dibelanjakan). Jika anda guna Kad Setem Produk sahaja, suis Setem umum boleh dimatikan sebaik sahaja sekurang-kurangnya 1 Kad Produk aktif.',
           'Ketik Setem Diperlukan untuk pilih sasaran — 5, 8, atau 10 setem paling berkesan untuk kafe, barbershop, dan car wash.',
-          'Ketik Ganjaran Tamat Setem untuk pilih hadiah automatik apabila kad penuh (cth. Gunting Percuma, Minuman Percuma, atau Diskaun RM 10).',
-          'Semak Belanja Minimum per Setem dengan teliti: jika servis asas atau minuman anda berharga RM 10 dan sepatutnya dapat setem, tetapkan Belanja Minimum kepada RM 10 (atau tiada had minimum).',
+          'Ketik Ganjaran Tamat Setem untuk pilih hadiah automatik apabila kad penuh (cth. Free Classic Cut, Minuman Percuma, atau Diskaun RM 10).',
+          'Semak Belanja Minimum per Setem dengan teliti: jika servis asas atau minuman anda berharga RM 10 dan sepatutnya dapat setem, tetapkan Belanja Minimum kepada RM 10 (atau biarkan Tiada belanja minimum).',
         ],
       },
       figures: [
@@ -96,12 +96,12 @@ export const loyaltyCardsAndRewards: Playbook = {
           },
           figureNo: '01',
           caption: {
-            en: 'Loyalty Settings: toggle Stamps or Points on, set stamps needed, completion reward, card expiry, and minimum spend per stamp.',
-            ms: 'Tetapan Kesetiaan: hidupkan Setem atau Mata, tetapkan bilangan setem, ganjaran tamat setem, tamat tempoh kad, dan belanja minimum.',
+            en: 'Loyalty Settings: manage Stamps, Points, and Product Cards in the Loyalty Engines panel, then set your stamp goal, completion reward, card expiry, and minimum spend.',
+            ms: 'Tetapan Kesetiaan: urus Setem, Mata, dan Kad Produk di panel Enjin Kesetiaan, kemudian tetapkan bilangan setem, ganjaran tamat setem, tamat tempoh kad, dan belanja minimum.',
           },
           alt: {
-            en: 'Risev Loyalty Settings screen showing Stamps and Points toggles and rules',
-            ms: 'Skrin Tetapan Kesetiaan Risev memaparkan suis Setem dan Mata serta peraturan utama',
+            en: 'Risev Loyalty Settings screen showing Loyalty Engines (Stamps, Points, Product Cards) and core stamp rules',
+            ms: 'Skrin Tetapan Kesetiaan Risev memaparkan Enjin Kesetiaan (Setem, Mata, Kad Produk) serta peraturan utama setem',
           },
         },
       ],
@@ -136,7 +136,7 @@ export const loyaltyCardsAndRewards: Playbook = {
       },
       duration: { en: '~2 min', ms: '~2 minit' },
       path: {
-        en: 'Rewards → Card tab (or tap Design card)',
+        en: 'Rewards → Card tab (or tap Customize card)',
         ms: 'Ganjaran → tab Kad (atau ketik Reka kad)',
       },
       instructions: {
@@ -187,7 +187,7 @@ export const loyaltyCardsAndRewards: Playbook = {
           'Risev automatically delivers the pass straight to their phone wallet on their birthday morning — bringing them back with friends and family.',
         ],
         ms: [
-          'Tukar ke tab Hari Jadi (Rajah 03) dan hidupkan suis Automasi Pas Hari Jadi.',
+          'Tukar ke tab Hari Jadi (Rajah 03) dan hidupkan suis Automasi Baucar Hari Jadi.',
           'Pilih sama ada pelanggan menerima Baucar Hari Jadi (cth. Minuman Hari Jadi Percuma atau Diskaun 20%) atau Setem Bonus, serta tempoh sahnya (cth. 3 atau 7 hari).',
           'Risev menghantar pas tersebut terus ke telefon pelanggan secara automatik pada pagi hari lahir mereka — menarik mereka datang bersama keluarga dan rakan.',
         ],
@@ -255,17 +255,17 @@ export const loyaltyCardsAndRewards: Playbook = {
       },
       instructions: {
         en: [
-          'Scroll down on the Stamps tab to Product Stamp Cards (Figure 04) and tap + Add Card.',
-          'Enter a clear Card Name (e.g. Signature Fade Card or Kurta Card), set Stamps Required (2–50), and pick an accent colour & icon (Figure 05).',
-          'Tick one or more Qualifying Catalogue Items that earn stamps on this card — each item can belong to one active card at a time so customers never double-stamp accidentally.',
-          'Pick the Completion Reward (Free Item linked to your catalogue, % Off, or RM Off) and unlocked voucher validity, then tap Save Product Card.',
+          'Scroll down on the Stamps tab to Product Stamp Cards (or tap Manage › on the Product Cards row under Loyalty Engines) (Figure 04) and tap + Add Card.',
+          'Under Qualifying Products, tap Select products and tick one or more Catalogue items that earn stamps on this card — each item can belong to one active card at a time so customers never double-stamp accidentally.',
+          'Under Card Rules (Figure 05), enter a clear Card name (e.g. Signature Fade Card), adjust Stamps required (2–50) with the − / + stepper, pick the Completion reward (Free Item, % Off, or RM Off), and set Voucher validity.',
+          'Preview your live flippable Risev credit card under Card Preview — tap Customize to adjust card colour and stamp icon, and tap "Tap card to flip" to check the symmetrical stamp grid on the back before saving.',
           'At POS or Online Booking checkout, Risev reads the paid cart quantities automatically (e.g. buying 1× Baju Melayu + 2× Kurta credits +1 and +2 in one tap) and mints the reward voucher automatically on completion with overflow rollover. Quick Bill and Manual Give also show simple − / + steppers, and owners can adjust customer stamps anytime in CRM.',
         ],
         ms: [
-          'Skrol ke bawah pada tab Setem ke bahagian Kad Setem Produk (Rajah 04) dan tekan + Tambah Kad.',
-          'Masukkan Nama Kad yang jelas (cth. Kad Kurta atau Signature Fade Card), tetapkan Jumlah Setem Diperlukan (2–50), serta pilih warna & ikon kad (Rajah 05).',
-          'Tandakan satu atau lebih Item Katalog Yang Layak untuk kad ini — setiap item hanya boleh aktif pada satu kad pada satu masa bagi mengelak setem berganda secara tidak sengaja.',
-          'Pilih Ganjaran Tamat Kad (Item Percuma yang dipautkan ke katalog, Diskaun %, atau Diskaun RM) dan tempoh sah baucar, kemudian tekan Simpan Kad Produk.',
+          'Skrol ke bawah pada tab Setem ke bahagian Kad Setem Produk (atau ketik Urus › pada baris Kad Produk dalam Enjin Kesetiaan) (Rajah 04) dan tekan + Tambah Kad.',
+          'Di bawah Produk Layak, ketik Pilih produk dan tandakan satu atau lebih item Katalog yang layak untuk kad ini — setiap item hanya boleh aktif pada satu kad pada satu masa bagi mengelak setem berganda secara tidak sengaja.',
+          'Di bawah Peraturan Kad (Rajah 05), masukkan Nama kad yang jelas (cth. Signature Fade Card), laraskan Setem diperlukan (2–50) menggunakan butang − / +, pilih Ganjaran tamat kad (Item Percuma, Diskaun %, atau Diskaun RM), dan tetapkan Tempoh sah baucar.',
+          'Semak pratonton kad kredit Risev langsung di bawah Pratonton Kad — ketik Ubah Suai untuk melaras warna kad serta ikon setem, dan ketik "Ketik kad untuk terbalikkan" bagi menyemak susunan grid setem yang seimbang di bahagian belakang sebelum menyimpan.',
           'Semasa bayaran POS atau Tempahan Dalam Talian, Risev mengira kuantiti item yang dibayar secara automatik (cth. beli 1× Baju Melayu + 2× Kurta terus kredit +1 dan +2 dalam satu ketikan) dan mengeluarkan baucar ganjaran secara automatik bersama baki setem lebihan. Bil Pantas dan Beri Manual turut menyediakan butang − / +, dan pemilik boleh melaras setem pelanggan bila-bila masa di CRM.',
         ],
       },
@@ -303,12 +303,12 @@ export const loyaltyCardsAndRewards: Playbook = {
           },
           figureNo: '05',
           caption: {
-            en: 'Product Stamp Card Editor: set stamp goal, accent colour & icon, tick qualifying catalogue items (items already linked to another active card are clearly marked), and choose the completion prize.',
-            ms: 'Editor Kad Setem Produk: tetapkan sasaran setem, warna & ikon kad, tandakan item katalog yang layak (item yang sudah dipautkan ke kad aktif lain ditanda jelas), dan pilih hadiah tamat kad.',
+            en: 'Edit Product Card screen: choose qualifying products, configure Card Rules (name, stamps required, completion reward, validity), and inspect the live flippable Risev credit card preview.',
+            ms: 'Skrin Edit Kad Produk: pilih produk yang layak, tetapkan Peraturan Kad (nama, setem diperlukan, ganjaran tamat kad, tempoh sah), dan semak pratonton kad kredit Risev langsung yang boleh dipusing.',
           },
           alt: {
-            en: 'Risev Product Stamp Card Editor showing multi-item checklist and overlap protection',
-            ms: 'Editor Kad Setem Produk Risev memaparkan senarai semak item dan perlindungan pertindihan',
+            en: 'Risev Product Stamp Card Editor showing Qualifying Products, Card Rules, and live flippable Risev credit card preview',
+            ms: 'Editor Kad Setem Produk Risev memaparkan Produk Layak, Peraturan Kad, dan pratonton kad kredit Risev langsung yang boleh dipusing',
           },
         },
       ],
@@ -345,7 +345,7 @@ export const loyaltyCardsAndRewards: Playbook = {
         ],
         ms: [
           'Sudah sesuaikan warna kad dan semak pratonton depan & belakang.',
-          'Sudah aktifkan Automasi Pas Hari Jadi untuk pelanggan tetap.',
+          'Sudah aktifkan Automasi Baucar Hari Jadi untuk pelanggan tetap.',
         ],
       },
     },
