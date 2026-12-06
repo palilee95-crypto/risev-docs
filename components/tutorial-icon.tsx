@@ -20,6 +20,7 @@ import {
   Users,
   QrCode,
   Sparkles,
+  TrendingUp,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -43,6 +44,7 @@ const ICONS: Record<string, LucideIcon> = {
   users: Users,
   'qr-code': QrCode,
   sparkles: Sparkles,
+  'trending-up': TrendingUp,
 };
 
 export function TutorialIcon({

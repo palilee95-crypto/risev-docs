@@ -165,14 +165,14 @@ export const catalogueMenuAndStock: Playbook = {
       instructions: {
         en: [
           'Tap the yellow + Add Item button to open Add to Catalogue (Figure 03A). Risev highlights Recommended for you types based on your business category (e.g. Product, Service, and Add-on) and lists Other item types below (Court & Facility, Dining Table, Auto & Workshop, Event & Catering, Class & Session, or Room & Stay).',
-          'On the New Product / New Service sheet (Figure 03B), tap Add photo to upload a real image, enter the item name and Selling price (RM), and tap Category to pick or create a category.',
-          'Use the Product settings / Service settings rows below to configure Options & Sizes (e.g. Regular / Large), Add-ons & Extras, Track Stock, Online Booking & Rules (or Online Booking & Staff for services), and Description & Visibility.',
+          'On the New Product / New Service sheet (Figure 03B), tap Add photo to upload a real image, enter the item name, Selling price (RM), and optional Cost price (RM) to unlock live profit margins, COGS tracking, and stock valuation — then tap Category to pick or create a category.',
+          'Use the Product settings / Service settings rows below to configure Options & Sizes (with optional per-option cost overrides), Add-ons & Extras, Track Stock, Online Booking & Rules (or Online Booking & Staff for services), and Description & Visibility.',
           'Tap Save & Add More to enter several items quickly in a row, or tap Save Product / Save Service when done.',
         ],
         ms: [
           'Ketik butang kuning + Tambah Item untuk membuka Tambah ke Katalog (Rajah 03A). Risev menonjolkan pilihan Disyorkan untuk anda mengikut kategori perniagaan anda (cth. Produk, Servis, dan Tambahan) serta menyenaraikan Jenis item lain di bawah (Gelanggang & Fasiliti, Meja Makan, Auto & Bengkel, Acara & Katering, Kelas & Sesi, atau Bilik & Penginapan).',
-          'Pada skrin Produk Baharu / Servis Baharu (Rajah 03B), ketik Tambah foto untuk muat naik foto sebenar, masukkan nama item dan Harga jualan (RM), kemudian ketik Kategori untuk memilih atau mencipta kategori.',
-          'Gunakan baris Tetapan produk / Tetapan servis di bawah untuk menetapkan Pilihan & Saiz (cth. Biasa / Besar), Tambahan & Ekstra, Jejak Stok, Tempahan Dalam Talian & Peraturan (atau Tempahan Dalam Talian & Staf untuk servis), dan Penerangan & Keterlihatan.',
+          'Pada skrin Produk Baharu / Servis Baharu (Rajah 03B), ketik Tambah foto untuk muat naik foto sebenar, masukkan nama item, Harga jualan (RM), dan Harga kos (RM) pilihan untuk mengaktifkan margin untung langsung, pemantauan COGS, dan penilaian stok — kemudian ketik Kategori untuk memilih atau mencipta kategori.',
+          'Gunakan baris Tetapan produk / Tetapan servis di bawah untuk menetapkan Pilihan & Saiz (termasuk kos pilihan bagi setiap varian), Tambahan & Ekstra, Jejak Stok, Tempahan Dalam Talian & Peraturan (atau Tempahan Dalam Talian & Staf untuk servis), dan Penerangan & Keterlihatan.',
           'Ketik Simpan & Tambah Lagi untuk memasukkan beberapa item secara pantas berturut-turut, atau ketik Simpan Produk / Simpan Servis apabila selesai.',
         ],
       },
@@ -248,12 +248,12 @@ export const catalogueMenuAndStock: Playbook = {
         en: [
           'Open Manage POS → Catalogue tab → Inventory to open the dedicated Stocks screen (Figure 04).',
           'Turn on stock tracking right from any physical product via Track Stock in the item editor, or tap Enable Stock on any untracked physical product listed at the bottom of Stocks.',
-          'Filter by All, In Stock, Low, or Out to spot items needing restock, record stock-in / stock-out adjustments, and review every movement in your stock ledger. Paid POS checkouts deduct tracked stock automatically.',
+          'Filter by All, In Stock, Low, or Out to spot items needing restock, check your live Stock Value (at cost) when Cost prices are set, record stock-in / stock-out adjustments, and review every movement in your stock ledger. Paid POS checkouts deduct tracked stock automatically.',
         ],
         ms: [
           'Buka Urus POS → tab Katalog → Inventori untuk membuka skrin khusus Stok (Rajah 04).',
           'Hidupkan pemantauan stok terus pada mana-mana produk fizikal melalui suis Jejak Stok di borang item, atau ketik Aktifkan Stok pada produk fizikal belum dipantau di bahagian bawah skrin Stok.',
-          'Tapis mengikut Semua, Ada Stok, Rendah, atau Habis untuk mengenal pasti item yang perlu ditambah stok, rekod pelarasan stok masuk/keluar, dan semak setiap pergerakan dalam rekod stok anda. Bayaran POS menolak stok yang dipantau secara automatik.',
+          'Tapis mengikut Semua, Ada Stok, Rendah, atau Habis untuk mengenal pasti item yang perlu ditambah stok, semak Nilai Stok (mengikut kos) secara langsung apabila Harga kos ditetapkan, rekod pelarasan stok masuk/keluar, dan semak setiap pergerakan dalam rekod stok anda. Bayaran POS menolak stok yang dipantau secara automatik.',
         ],
       },
       figures: [
