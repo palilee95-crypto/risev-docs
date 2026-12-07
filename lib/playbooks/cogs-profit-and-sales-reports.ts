@@ -64,6 +64,11 @@ export const cogsProfitAndSalesReports: Playbook = {
     'tiada kos',
     'option cost',
     'kos pilihan',
+    'add-on cost',
+    'addon cost',
+    'extra cost',
+    'kos tambahan',
+    'hot iced',
   ],
   overview: [
     {
@@ -112,14 +117,16 @@ export const cogsProfitAndSalesReports: Playbook = {
         en: [
           'Open Profile → POS Management → Catalogue (or Sidebar → POS Management → Catalogue on desktop), then tap any item to open Edit Product / Edit Service.',
           'Under Selling price, fill in Cost price (RM) (Figure 01A). For example, Matte Clay Pomade sells at RM 45 with a RM 18 cost — Risev immediately shows the green live margin badge: Profit RM 27.00 · 60.0% margin.',
-          'If an item has sizes or tiers with different supplier costs (such as 100g Travel vs 250g Pro Tub), tap Options & Sizes and fill in Option cost (optional, overrides item cost) on any option (Figure 01B). Leave it blank to inherit the base item cost.',
-          'Tap Save Changes (or Save Product / Save Service when creating a new item). Repeat for your top-selling items first — you can fill the rest anytime.',
+          'If an item has variants or sizes with different costs (such as Hot vs Ice vs Large Latte, or 100g Travel vs 250g Pro Tub), tap Options & Sizes (Figure 01B). For Required groups, enter Option cost (optional, overrides item cost) with the full cost of that variant. For Optional groups (like toppings or milk swaps), enter Extra cost (optional, added to item cost) and Risev adds it on top.',
+          'To set costs on standalone Add-ons (such as Oat Milk, Extra Espresso Shot, or Beard Oil), switch to the Add-ons tab in Catalogue, tap the add-on, and fill in its Cost price (RM). Whenever a customer attaches that add-on at checkout, Risev automatically adds (add-on cost × quantity) to the line’s COGS.',
+          'Tap Save Changes (or Save Product / Save Service when creating a new item). Repeat for your top-selling items and add-ons first — you can fill the rest anytime.',
         ],
         ms: [
           'Buka Profil → Pengurusan POS → Katalog (atau Menu Sisi → Pengurusan POS → Katalog di desktop), kemudian ketik mana-mana item untuk membuka Sunting Produk / Sunting Servis.',
           'Di bawah Harga jualan, isikan Harga kos (RM) (Rajah 01A). Contohnya, Matte Clay Pomade dijual pada RM 45 dengan kos RM 18 — Risev terus memaparkan lencana margin hijau secara langsung: Untung RM 27.00 · margin 60.0%.',
-          'Jika item mempunyai saiz atau pilihan dengan kos pembekal berbeza (contohnya 100g Travel vs 250g Pro Tub), ketik Pilihan & Saiz dan isi Kos pilihan (pilihan, ganti kos item) pada pilihan berkaitan (Rajah 01B). Biarkan kosong untuk mengikut kos asas item.',
-          'Ketik Simpan Perubahan (atau Simpan Produk / Simpan Servis semasa mencipta item baharu). Ulangi untuk item paling laris terlebih dahulu — selebihnya boleh diisi bila-bila masa.',
+          'Jika item mempunyai varian atau saiz dengan kos berbeza (contohnya Latte Panas vs Ais vs Besar, atau 100g Travel vs 250g Pro Tub), ketik Pilihan & Saiz (Rajah 01B). Untuk kumpulan Wajib (Required), isi Kos pilihan (pilihan, ganti kos item) dengan kos penuh varian itu. Untuk kumpulan Pilihan (Optional), isi Kos tambahan (pilihan, ditambah pada kos item) dan Risev akan menambahkannya di atas kos asas.',
+          'Untuk menetapkan kos bagi item Tambahan berasingan (seperti Susu Oat, Extra Shot, atau Minyak Janggut), tukar ke tab Tambahan dalam Katalog, ketik item tambahan tersebut, dan isi Harga kos (RM). Setiap kali pelanggan menambahnya semasa bayaran, Risev akan menambah (kos tambahan × kuantiti) secara automatik ke dalam COGS baris tersebut.',
+          'Ketik Simpan Perubahan (atau Simpan Produk / Simpan Servis semasa mencipta item baharu). Ulangi untuk item dan tambahan paling laris terlebih dahulu — selebihnya boleh diisi bila-bila masa.',
         ],
       },
       figures: [
@@ -154,6 +161,69 @@ export const cogsProfitAndSalesReports: Playbook = {
           },
         },
       ],
+      table: {
+        title: {
+          en: 'How Item, Option & Add-on Costs Combine at Checkout',
+          ms: 'Bagaimana Kos Item, Pilihan & Tambahan Digabungkan Semasa Bayaran',
+        },
+        subtitle: {
+          en: 'Works identically for cafés, salons, barbershops, and retail shops.',
+          ms: 'Berfungsi sama untuk kafe, salun, kedai gunting rambut dan kedai runcit.',
+        },
+        textColumns: true,
+        headers: {
+          en: ['Where You Set Cost', 'Rule Applied at Checkout', 'Example (Latte)'],
+          ms: ['Tempat Tetapkan Kos', 'Peraturan Semasa Bayaran', 'Contoh (Latte)'],
+        },
+        rows: {
+          en: [
+            {
+              cells: [
+                'Required Option Group (Options & Sizes)',
+                'Overrides base item cost — enter the full variant cost in Option cost (blank inherits base item cost).',
+                'Hot RM 3.00 · Ice RM 3.50 · Large RM 4.50',
+              ],
+            },
+            {
+              cells: [
+                'Optional Option Group (Options & Sizes)',
+                'Adds on top of base/variant cost — enter the incremental cost in Extra cost.',
+                'Syrup pump +RM 0.60',
+              ],
+            },
+            {
+              cells: [
+                'Standalone Add-ons (Catalogue → Add-ons)',
+                'Adds (add-on Cost price × parent item qty) automatically on top of the line’s COGS.',
+                'Oat Milk +RM 1.50 (× 2 cups = +RM 3.00)',
+              ],
+            },
+          ],
+          ms: [
+            {
+              cells: [
+                'Kumpulan Pilihan Wajib (Pilihan & Saiz)',
+                'Menggantikan kos asas item — masukkan kos penuh varian dalam Kos pilihan (kosong ikut kos asas item).',
+                'Panas RM 3.00 · Ais RM 3.50 · Besar RM 4.50',
+              ],
+            },
+            {
+              cells: [
+                'Kumpulan Pilihan Tambahan / Optional',
+                'Ditambah di atas kos asas/varian — masukkan kos tambahan dalam Kos tambahan.',
+                'Sirap +RM 0.60',
+              ],
+            },
+            {
+              cells: [
+                'Item Tambahan Berasingan (Katalog → Tambahan)',
+                'Menambah (Harga kos tambahan × kuantiti item utama) secara automatik ke dalam COGS baris.',
+                'Susu Oat +RM 1.50 (× 2 cawan = +RM 3.00)',
+              ],
+            },
+          ],
+        },
+      },
       callout: {
         kind: 'tip',
         title: {
@@ -479,6 +549,16 @@ export const cogsProfitAndSalesReports: Playbook = {
       answer: {
         en: 'Quick Bill records only a total RM amount without selecting specific Catalogue items, so Risev cannot know which item’s cost to deduct. Keeping Quick Bills in Uncosted Net Sales ensures your Gross Margin % stays accurate based on itemised Full POS sales.',
         ms: 'Bil Pantas hanya merekod jumlah RM keseluruhan tanpa memilih item Katalog tertentu, jadi Risev tidak dapat mengetahui kos item mana yang perlu ditolak. Mengasingkan Bil Pantas dalam Jualan Tanpa Kos memastikan peratusan Margin Kasar anda kekal tepat berdasarkan jualan POS Penuh beritem.',
+      },
+    },
+    {
+      question: {
+        en: 'How do different costs work for Hot vs Iced drinks, sizes, and Add-ons?',
+        ms: 'Bagaimana kos berbeza berfungsi untuk minuman Panas vs Ais, saiz, dan Tambahan (Add-ons)?',
+      },
+      answer: {
+        en: 'Put Hot / Iced / Large inside a Required Options & Sizes group and enter each variant’s full cost under Option cost (optional, overrides item cost). Put extras like Oat Milk or Extra Shot either in an Optional group (Extra cost, added to item cost) or in Catalogue → Add-ons (Cost price). For example, if 2 × Iced Latte (RM 3.50 each) are ordered with Oat Milk add-on (RM 1.50 each), Risev freezes total COGS as (RM 3.50 + RM 1.50) × 2 = RM 10.00.',
+        ms: 'Masukkan Panas / Ais / Besar dalam kumpulan Pilihan & Saiz yang Wajib (Required) dan isi kos penuh setiap varian di bawah Kos pilihan (pilihan, ganti kos item). Letakkan tambahan seperti Susu Oat atau Extra Shot sama ada dalam kumpulan Optional (Kos tambahan, ditambah pada kos item) atau di Katalog → Tambahan (Harga kos). Contohnya, jika 2 × Iced Latte (RM 3.50 setiap satu) dipesan bersama tambahan Susu Oat (RM 1.50 setiap satu), Risev akan membekukan jumlah COGS sebagai (RM 3.50 + RM 1.50) × 2 = RM 10.00.',
       },
     },
   ],
