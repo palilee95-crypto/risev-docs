@@ -101,7 +101,7 @@ function renderPlaybookHtml(pb, locale) {
             ${step.table.subtitle ? `<div class="tbl-sub">${esc(step.table.subtitle[locale])}</div>` : ''}
             <table>
               <thead><tr>${step.table.headers[locale]
-                .map((h, i) => `<th style="text-align:${i === 0 ? 'left' : 'right'}">${esc(h)}</th>`)
+                .map((h, i) => `<th style="text-align:${step.table.textColumns || i === 0 ? 'left' : 'right'}">${esc(h)}</th>`)
                 .join('')}</tr></thead>
               <tbody>${step.table.rows[locale]
                 .map(
@@ -112,9 +112,14 @@ function renderPlaybookHtml(pb, locale) {
                         r.highlightLast && isLast
                           ? `<span class="hl-pill">${esc(cell)}</span>`
                           : esc(cell);
-                      return `<td style="text-align:${ci === 0 ? 'left' : 'right'};font-weight:${
-                        r.boldRow || isLast ? '700' : '400'
-                      }">${inner}</td>`;
+                      const weight = step.table.textColumns
+                        ? r.boldRow || ci === 0
+                          ? '700'
+                          : '400'
+                        : r.boldRow || isLast
+                          ? '700'
+                          : '400';
+                      return `<td style="text-align:${step.table.textColumns || ci === 0 ? 'left' : 'right'};vertical-align:top;font-weight:${weight}">${inner}</td>`;
                     })
                     .join('')}</tr>`
                 )

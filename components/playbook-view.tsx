@@ -482,7 +482,7 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
                                   <th
                                     key={i}
                                     style={{
-                                      textAlign: i === 0 ? 'left' : 'right',
+                                      textAlign: step.table?.textColumns || i === 0 ? 'left' : 'right',
                                       padding: '9px 12px',
                                       fontSize: 11,
                                       fontWeight: 800,
@@ -511,9 +511,16 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
                                       <td
                                         key={cIdx}
                                         style={{
-                                          textAlign: cIdx === 0 ? 'left' : 'right',
+                                          textAlign: step.table?.textColumns || cIdx === 0 ? 'left' : 'right',
+                                          verticalAlign: 'top',
                                           padding: '9px 12px',
-                                          fontWeight: row.boldRow || isLast ? 800 : 500,
+                                          fontWeight: step.table?.textColumns
+                                            ? row.boldRow || cIdx === 0
+                                              ? 700
+                                              : 500
+                                            : row.boldRow || isLast
+                                              ? 800
+                                              : 500,
                                           color: c.ink,
                                         }}
                                       >

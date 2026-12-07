@@ -19,6 +19,8 @@ export interface PlaybookFigure {
 export interface PlaybookTable {
   title?: Record<Locale, string>;
   subtitle?: Record<Locale, string>;
+  /** Set true for non-numeric prose reference tables (left-aligns all columns, bolds column 0 instead of last column). */
+  textColumns?: boolean;
   headers: Record<Locale, string[]>;
   rows: Record<Locale, { cells: string[]; highlightLast?: boolean; boldRow?: boolean }[]>;
 }

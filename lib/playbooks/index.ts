@@ -12,6 +12,7 @@ import { staffCommissionBarbershop } from './staff-commission-barbershop';
 import { bookingPaymentQrAndDeposits } from './booking-payment-qr-and-deposits';
 import { freeVsProBenefits } from './free-vs-pro-benefits';
 import { cogsProfitAndSalesReports } from './cogs-profit-and-sales-reports';
+import { customersAndReports } from './customers-and-reports';
 
 export * from './types';
 
@@ -29,6 +30,7 @@ export const JOURNEY_PLAYBOOKS: Playbook[] = [
 
 /** Industry-specific specialty editions. */
 export const BONUS_PLAYBOOKS: Playbook[] = [
+  customersAndReports,
   cogsProfitAndSalesReports,
   freeVsProBenefits,
   bookingPaymentQrAndDeposits,
