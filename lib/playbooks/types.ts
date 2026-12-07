@@ -12,6 +12,8 @@ export interface PlaybookFigure {
   /** Image path relative to `/public`, e.g. `/guides/staff-commission-barbershop/en/01_role_editor.png`. */
   src: Record<Locale, string>;
   figureNo: string;
+  /** Set true for wide landscape screenshots (e.g. Excel dashboards) so they span full width without the 270px mobile cap. */
+  wide?: boolean;
   caption: Record<Locale, string>;
   alt: Record<Locale, string>;
 }

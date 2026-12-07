@@ -1214,7 +1214,7 @@ function FigureCard({
 }) {
   const t = (en: string, ms: string) => (locale === 'ms' ? ms : en);
   return (
-    <figure style={{ margin: 0 }}>
+    <figure style={{ margin: 0, gridColumn: fig.wide ? '1 / -1' : undefined }}>
       <button
         type="button"
         onClick={onZoom}
@@ -1237,7 +1237,7 @@ function FigureCard({
           loading="lazy"
           style={{
             width: '100%',
-            maxWidth: 270,
+            maxWidth: fig.wide ? '100%' : 270,
             height: 'auto',
             borderRadius: 10,
             border: `1px solid ${c.border}`,

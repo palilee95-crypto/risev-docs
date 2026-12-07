@@ -166,7 +166,7 @@ function renderPlaybookHtml(pb, locale) {
 
       const renderFig = (fig) => {
         const uri = imgDataUri(fig.src[locale]);
-        return `<div class="fig-box">
+        return `<div class="fig-box${fig.wide ? ' fig-box-wide' : ''}">
           ${uri ? `<div class="fig-frame"><img src="${uri}" alt="${esc(fig.alt[locale])}" /></div>` : ''}
           <div class="fig-cap"><strong>${t('FIGURE', 'RAJAH')} ${esc(fig.figureNo)}</strong> ${esc(fig.caption[locale])}</div>
         </div>`;
@@ -279,6 +279,8 @@ function renderPlaybookHtml(pb, locale) {
   .fig-box { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 7px; }
   .fig-frame { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 6px; overflow: hidden; text-align: center; }
   .fig-frame img { width: 100%; max-height: 290px; object-fit: contain; display: block; margin: 0 auto; }
+  .fig-box-wide { grid-column: 1 / -1; }
+  .fig-box-wide .fig-frame img { max-height: 440px; }
   .fig-cap { margin-top: 5px; font-size: 8px; color: #475569; line-height: 1.38; }
   .dual-figs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
 

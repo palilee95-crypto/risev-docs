@@ -295,24 +295,25 @@ export const cogsProfitAndSalesReports: Playbook = {
         },
         {
           src: {
-            en: '/guides/cogs-profit-and-sales-reports/en/05b_sales_report_xlsx_summary.png',
-            ms: '/guides/cogs-profit-and-sales-reports/ms/05b_sales_report_xlsx_summary.png',
+            en: '/guides/cogs-profit-and-sales-reports/en/05b_sales_report_xlsx_summary.jpg',
+            ms: '/guides/cogs-profit-and-sales-reports/ms/05b_sales_report_xlsx_summary.jpg',
           },
           figureNo: '04B',
+          wide: true,
           caption: {
-            en: 'Real Sales Report (.xlsx) Summary sheet: 2-column Executive Dashboard with KPI tiles, Sales Waterfall, Profit & COGS, Payment Methods, Top Items, and detail tabs.',
-            ms: 'Lembaran Summary sebenar Laporan Jualan (.xlsx): Papan Pemuka Eksekutif 2-lajur dengan kad KPI, Aliran Jualan, Untung & COGS, Kaedah Bayaran, Item Terlaris, dan tab terperinci.',
+            en: 'Real Sales Report (.xlsx) Summary sheet: 2-column Executive Dashboard with KPI tiles, Sales Waterfall, Profit & COGS, Payment Methods, Customers, and Top Items.',
+            ms: 'Lembaran Summary sebenar Laporan Jualan (.xlsx): Papan Pemuka Eksekutif 2-lajur dengan kad KPI, Aliran Jualan, Untung & COGS, Kaedah Bayaran, Pelanggan, dan Item Terlaris.',
           },
           alt: {
-            en: 'Rendered preview of the Risev Sales Report Excel Summary sheet showing Net Sales RM 3,597.00, Gross Profit RM 1,525.10, Gross Margin 63.0%, Sales Waterfall, and Profit & COGS tables',
-            ms: 'Pratonton sebenar lembaran Summary Laporan Jualan Excel Risev memaparkan Jualan Bersih RM 3,597.00, Untung Kasar RM 1,525.10, Margin Kasar 63.0%, Aliran Jualan, dan jadual Untung & COGS',
+            en: 'Real Risev Sales Report Excel Summary sheet showing Net Sales RM 3,051.50, 61 paid bills, Sales Waterfall, Payment Methods, Customers, Top Items by Revenue, and Profit & COGS section',
+            ms: 'Lembaran Summary sebenar Laporan Jualan Excel Risev memaparkan Jualan Bersih RM 3,051.50, 61 bil dibayar, Aliran Jualan, Kaedah Bayaran, Pelanggan, Item Terlaris, dan bahagian Untung & COGS',
           },
         },
       ],
       table: {
         title: {
-          en: 'Real Worked Example (From Figure 04B — Gaya Barbershop Sales Report)',
-          ms: 'Contoh Kiraan Sebenar (Daripada Rajah 04B — Laporan Jualan Gaya Barbershop)',
+          en: 'Worked Example: How Profit & COGS Reconciles Once Item Costs Are Set',
+          ms: 'Contoh Kiraan: Bagaimana Untung & COGS Dipadankan Selepas Harga Kos Diisi',
         },
         subtitle: {
           en: 'How Risev reconciles Net Sales, Cost-Covered Sales, COGS, and Gross Profit without distorting margins',
