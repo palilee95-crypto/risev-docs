@@ -236,8 +236,8 @@ export const catalogueMenuAndStock: Playbook = {
     {
       number: '04',
       title: {
-        en: 'Track Stock Quantities & Low-Stock Alerts in Inventory',
-        ms: 'Pantau Baki Stok & Amaran Stok Rendah di Inventori',
+        en: 'Track Stock Quantities & Movement Ledger in Manage Stock',
+        ms: 'Pantau Baki Stok & Rekod Pergerakan di Urus Stok',
       },
       duration: { en: '~1 min', ms: '~1 minit' },
       path: {
@@ -246,14 +246,16 @@ export const catalogueMenuAndStock: Playbook = {
       },
       instructions: {
         en: [
-          'Open Manage POS → Catalogue tab → Inventory to open the dedicated Stocks screen (Figure 04).',
-          'Turn on stock tracking right from any physical product via Track Stock in the item editor, or tap Enable Stock on any untracked physical product listed at the bottom of Stocks.',
-          'Filter by All, In Stock, Low, or Out to spot items needing restock, check your live Stock Value (at cost) when Cost prices are set, record stock-in / stock-out adjustments, and review every movement in your stock ledger. Paid POS checkouts deduct tracked stock automatically.',
+          'Open Manage POS → Catalogue tab → Inventory to open the Manage Stock screen (Figure 04A). The top summary card shows total products, tracked count, tappable status dots (In stock, Low, Out), and your owner-only Stock Value pill when Cost prices are set.',
+          'Switch branches inline next to Your Products, search or tap the filter icon (All, Tracked, In stock, Low, Out, or Not tracked), or tap any product row to adjust its stock count and low-stock threshold directly.',
+          'Use the bottom Adjust Stock button to quickly pick any tracked product for restocking or stock counts, or tap + Enable Stock to turn on stock tracking for one or more physical products at once.',
+          'Switch to the Movement tab (Figure 04B) to review your full store-wide stock-in and stock-out ledger — filter by All, Stock In, or Stock Out, or search by product or reason. Paid POS checkouts deduct tracked stock automatically.',
         ],
         ms: [
-          'Buka Urus POS → tab Katalog → Inventori untuk membuka skrin khusus Stok (Rajah 04).',
-          'Hidupkan pemantauan stok terus pada mana-mana produk fizikal melalui suis Jejak Stok di borang item, atau ketik Aktifkan Stok pada produk fizikal belum dipantau di bahagian bawah skrin Stok.',
-          'Tapis mengikut Semua, Ada Stok, Rendah, atau Habis untuk mengenal pasti item yang perlu ditambah stok, semak Nilai Stok (mengikut kos) secara langsung apabila Harga kos ditetapkan, rekod pelarasan stok masuk/keluar, dan semak setiap pergerakan dalam rekod stok anda. Bayaran POS menolak stok yang dipantau secara automatik.',
+          'Buka Urus POS → tab Katalog → Inventori untuk membuka skrin Urus Stok (Rajah 04A). Kad ringkasan di bahagian atas memaparkan jumlah produk, bilangan dipantau, titik status boleh diketik (Ada stok, Rendah, Habis), serta pil Nilai Stok khusus pemilik apabila Harga kos ditetapkan.',
+          'Tukar cawangan secara terus di sebelah Produk Anda, cari atau ketik ikon penapis (Semua, Dipantau, Ada stok, Rendah, Habis, atau Belum dipantau), atau ketik mana-mana baris produk untuk melaras kuantiti serta had amaran stok rendah.',
+          'Gunakan butang bawah Laras Stok untuk memilih mana-mana produk dipantau bagi tambah stok atau kiraan stok dengan pantas, atau ketik + Aktifkan Stok untuk mengaktifkan penjejakan stok bagi satu atau beberapa produk fizikal serentak.',
+          'Tukar ke tab Pergerakan (Rajah 04B) untuk menyemak rekod penuh stok masuk dan keluar kedai anda — tapis mengikut Semua, Masuk, atau Keluar, atau cari mengikut produk atau sebab. Bayaran POS menolak stok yang dipantau secara automatik.',
         ],
       },
       figures: [
@@ -262,14 +264,29 @@ export const catalogueMenuAndStock: Playbook = {
             en: '/guides/catalogue-menu-and-stock/en/05_stocks_management.png',
             ms: '/guides/catalogue-menu-and-stock/ms/05_stocks_management.png',
           },
-          figureNo: '04',
+          figureNo: '04A',
           caption: {
-            en: 'Stocks screen: monitor Tracked, Low Stock, and Out of Stock counts, filter by stock status, or tap Enable Stock on any physical product.',
-            ms: 'Skrin Stok: pantau bilangan Dipantau, Stok Rendah, dan Habis Stok, tapis mengikut status stok, atau ketik Aktifkan Stok pada mana-mana produk fizikal.',
+            en: 'Manage Stock (Stock tab): compact summary card with status dots & owner-only Stock Value pill, inline outlet selector, search & filter, and pinned Adjust Stock / + Enable Stock actions.',
+            ms: 'Urus Stok (tab Stok): kad ringkasan padat dengan titik status & pil Nilai Stok khusus pemilik, pemilih cawangan terus, carian & penapis, serta butang bawah Laras Stok / + Aktifkan Stok.',
           },
           alt: {
-            en: 'Risev Stocks management screen showing tracked KPI summary, status filter pills, and Enable Stock option',
-            ms: 'Skrin pengurusan Stok Risev memaparkan ringkasan KPI stok, pil tapisan status, dan pilihan Aktifkan Stok',
+            en: 'Risev Manage Stock screen (Stock tab) showing summary pill, Stock and Movement tabs, product list, and Adjust Stock / Enable Stock buttons',
+            ms: 'Skrin Urus Stok Risev (tab Stok) memaparkan kad ringkasan, tab Stok dan Pergerakan, senarai produk, serta butang Laras Stok dan Aktifkan Stok',
+          },
+        },
+        {
+          src: {
+            en: '/guides/catalogue-menu-and-stock/en/05b_stocks_movement.png',
+            ms: '/guides/catalogue-menu-and-stock/ms/05b_stocks_movement.png',
+          },
+          figureNo: '04B',
+          caption: {
+            en: 'Manage Stock (Movement tab): store-wide stock movement ledger with search and All / Stock In / Stock Out filter pills.',
+            ms: 'Urus Stok (tab Pergerakan): rekod pergerakan stok seluruh kedai dengan carian dan pil penapis Semua / Masuk / Keluar.',
+          },
+          alt: {
+            en: 'Risev Manage Stock screen (Movement tab) showing stock-in and stock-out ledger entries with running balances',
+            ms: 'Skrin Urus Stok Risev (tab Pergerakan) memaparkan rekod stok masuk dan keluar berserta baki semasa',
           },
         },
       ],

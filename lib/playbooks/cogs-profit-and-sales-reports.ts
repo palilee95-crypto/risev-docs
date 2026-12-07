@@ -239,8 +239,8 @@ export const cogsProfitAndSalesReports: Playbook = {
     {
       number: '02',
       title: {
-        en: 'See Your Live Stock Value (at Cost) in Stocks',
-        ms: 'Lihat Nilai Stok (Mengikut Kos) Secara Langsung di Stok',
+        en: 'See Your Live Stock Value (at Cost) in Manage Stock',
+        ms: 'Lihat Nilai Stok (Mengikut Kos) Secara Langsung di Urus Stok',
       },
       duration: { en: '~30 sec', ms: '~30 saat' },
       path: {
@@ -249,14 +249,14 @@ export const cogsProfitAndSalesReports: Playbook = {
       },
       instructions: {
         en: [
-          'Open Profile → POS Management → Inventory (under the Catalogue tab) to view your Stocks screen (Figure 02).',
+          'Open Profile → POS Management → Inventory (under the Catalogue tab) to open Manage Stock (Figure 02).',
           'For every tracked physical product that has a Cost price set, Risev calculates Stock Value = current stock quantity × Cost price (for example, 12 units of Matte Clay Pomade × RM 18.00 = RM 216.00).',
-          'The summary card at the top totals your Stock Value (at cost) across all tracked items so you always know how much capital is sitting on your shelves, and each row shows its individual item value.',
+          'The green Value pill inside the top summary card totals your Stock Value (at cost) across all tracked items so you always know how much capital is sitting on your shelves, and each tracked product row shows its individual value next to its stock count. Staff without View Cost & Profit permission never see these values.',
         ],
         ms: [
-          'Buka Profil → Pengurusan POS → Inventori (di bawah tab Katalog) untuk membuka skrin Stok (Rajah 02).',
+          'Buka Profil → Pengurusan POS → Inventori (di bawah tab Katalog) untuk membuka Urus Stok (Rajah 02).',
           'Bagi setiap produk fizikal yang dipantau stok dan mempunyai Harga kos, Risev mengira Nilai Stok = baki stok semasa × Harga kos (contohnya, 12 unit Matte Clay Pomade × RM 18.00 = RM 216.00).',
-          'Kad ringkasan di bahagian atas menjumlahkan Nilai Stok (mengikut kos) merangkumi semua item dijejak supaya anda sentiasa tahu berapa modal yang berada di rak, dan setiap baris memaparkan nilai item masing-masing.',
+          'Pil hijau Nilai di dalam kad ringkasan atas menjumlahkan Nilai Stok (mengikut kos) merangkumi semua item dipantau supaya anda sentiasa tahu berapa modal yang berada di rak, dan setiap baris produk dipantau memaparkan nilai masing-masing di sebelah baki stok. Staf tanpa kebenaran Lihat Kos & Untung tidak akan nampak nilai ini.',
         ],
       },
       figures: [
@@ -267,12 +267,12 @@ export const cogsProfitAndSalesReports: Playbook = {
           },
           figureNo: '02',
           caption: {
-            en: 'Stocks screen: live Stock Value (at cost) summary card (RM 216.00) plus per-item value next to the current stock count.',
-            ms: 'Skrin Stok: kad ringkasan Nilai Stok (mengikut kos) (RM 216.00) serta nilai setiap item di sebelah baki stok semasa.',
+            en: 'Manage Stock screen: live Value RM 216.00 pill inside the top summary card plus per-item stock value on each tracked product row.',
+            ms: 'Skrin Urus Stok: pil langsung Nilai RM 216.00 di dalam kad ringkasan atas berserta nilai stok bagi setiap baris produk dipantau.',
           },
           alt: {
-            en: 'Risev Stocks screen showing Stock Value (at cost) RM 216.00 and Matte Clay Pomade with 12 units valued at RM 216.00',
-            ms: 'Skrin Stok Risev memaparkan Nilai Stok (mengikut kos) RM 216.00 dan Matte Clay Pomade dengan 12 unit bernilai RM 216.00',
+            en: 'Risev Manage Stock screen showing Value RM 216.00 pill in the summary card and Matte Clay Pomade with 12 in stock valued at RM 216.00',
+            ms: 'Skrin Urus Stok Risev memaparkan pil Nilai RM 216.00 pada kad ringkasan dan Matte Clay Pomade dengan 12 ada stok bernilai RM 216.00',
           },
         },
       ],
