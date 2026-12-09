@@ -456,10 +456,22 @@ function renderPlaybookHtml(pb, locale) {
 </html>`;
 }
 
-const browser = await chromium.launch({ headless: true });
+const slugArgIdx = process.argv.indexOf('--slug');
+const onlySlug = slugArgIdx >= 0 ? String(process.argv[slugArgIdx + 1] || '').trim() : '';
+const targetPlaybooks = onlySlug ? PLAYBOOKS.filter((p) => p.slug === onlySlug) : PLAYBOOKS;
+if (onlySlug && targetPlaybooks.length === 0) {
+  throw new Error(`No playbook matched --slug ${onlySlug}`);
+}
+
+let browser;
+try {
+  browser = await chromium.launch({ headless: true });
+} catch {
+  browser = await chromium.launch({ headless: true, channel: 'chrome' });
+}
 try {
   const page = await browser.newPage();
-  for (const pb of PLAYBOOKS) {
+  for (const pb of targetPlaybooks) {
     for (const locale of ['en', 'ms']) {
       const html = renderPlaybookHtml(pb, locale);
       await page.setContent(html, { waitUntil: 'networkidle' });
