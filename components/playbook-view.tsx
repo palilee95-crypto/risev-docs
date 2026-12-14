@@ -88,24 +88,65 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
               gap: 10,
             }}
           >
-            <span
-              style={{
-                display: 'inline-block',
-                background: c.amber,
-                color: c.ink,
-                fontSize: 10.5,
-                fontWeight: 800,
-                letterSpacing: '0.07em',
-                padding: '4px 10px',
-                borderRadius: 4,
-              }}
-            >
-              {playbook.badge[locale]}
-            </span>
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
+              <span
+                style={{
+                  display: 'inline-block',
+                  background: c.amber,
+                  color: c.ink,
+                  fontSize: 10.5,
+                  fontWeight: 800,
+                  letterSpacing: '0.07em',
+                  padding: '4px 10px',
+                  borderRadius: 4,
+                }}
+              >
+                {playbook.badge[locale]}
+              </span>
+              {playbook.nextUpdateBanner ? (
+                <span
+                  style={{
+                    display: 'inline-block',
+                    background: '#EEF2FF',
+                    color: '#4338CA',
+                    border: '1px solid #C7D2FE',
+                    fontSize: 10.5,
+                    fontWeight: 800,
+                    letterSpacing: '0.07em',
+                    padding: '4px 10px',
+                    borderRadius: 4,
+                    textTransform: 'uppercase',
+                  }}
+                >
+                  {playbook.nextUpdateBanner[locale].badge}
+                </span>
+              ) : null}
+            </div>
             <span style={{ fontSize: 12, fontWeight: 700, color: c.muted }}>
               {playbook.kicker[locale]} · {playbook.readTime[locale]}
             </span>
           </div>
+
+          {playbook.nextUpdateBanner ? (
+            <div
+              role="note"
+              style={{
+                marginTop: 14,
+                background: '#EEF2FF',
+                border: '1px solid #C7D2FE',
+                borderLeft: '4px solid #4338CA',
+                borderRadius: 10,
+                padding: '12px 14px',
+              }}
+            >
+              <div style={{ fontSize: 13, fontWeight: 800, color: '#312E81' }}>
+                {playbook.nextUpdateBanner[locale].title}
+              </div>
+              <div style={{ fontSize: 12.5, color: '#3730A3', marginTop: 3, lineHeight: 1.5 }}>
+                {playbook.nextUpdateBanner[locale].body}
+              </div>
+            </div>
+          ) : null}
 
           <h1
             style={{
@@ -242,7 +283,8 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
         <div style={{ display: 'flex', flexDirection: 'column', gap: 18, marginTop: 20 }}>
           {playbook.steps.map((step) => {
             const hasDualFigures = (step.figures?.length || 0) >= 2;
-            const hasSingleFigure = (step.figures?.length || 0) === 1;
+            const hasSinglePortrait = (step.figures?.length || 0) === 1 && !step.figures?.[0]?.wide;
+            const hasSingleWide = (step.figures?.length || 0) === 1 && Boolean(step.figures?.[0]?.wide);
             return (
               <section
                 id={`step-${step.number}`}
@@ -394,11 +436,11 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
                   </div>
                 ) : null}
 
-                {/* Step Content Grid: Instructions + Single Figure side-by-side on desktop */}
+                {/* Step Content Grid: Instructions + Single Portrait Figure side-by-side on desktop */}
                 <div
                   style={{
                     display: 'grid',
-                    gridTemplateColumns: hasSingleFigure
+                    gridTemplateColumns: hasSinglePortrait
                       ? 'repeat(auto-fit, minmax(290px, 1fr))'
                       : '1fr',
                     gap: 20,
@@ -675,8 +717,8 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
                     ) : null}
                   </div>
 
-                  {/* Single Figure Column */}
-                  {hasSingleFigure && step.figures ? (
+                  {/* Single Portrait Figure Column */}
+                  {hasSinglePortrait && step.figures ? (
                     <FigureCard
                       fig={step.figures[0]}
                       locale={locale}
@@ -684,6 +726,17 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
                     />
                   ) : null}
                 </div>
+
+                {/* Single Wide Figure (full-width below instructions) */}
+                {hasSingleWide && step.figures ? (
+                  <div style={{ marginTop: 18 }}>
+                    <FigureCard
+                      fig={step.figures[0]}
+                      locale={locale}
+                      onZoom={() => setZoomFig(step.figures![0])}
+                    />
+                  </div>
+                ) : null}
 
                 {/* Dual Figures Side-by-Side (when step has 2 screenshots) */}
                 {hasDualFigures && step.figures ? (

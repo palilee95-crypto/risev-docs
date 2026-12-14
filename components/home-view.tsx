@@ -556,8 +556,8 @@ function PlaybookCard({
         gap: 12,
       }}
     >
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flex: 1, minWidth: 0 }}>
           <div
             style={{
               width: 42,
@@ -573,35 +573,54 @@ function PlaybookCard({
           >
             <TutorialIcon name={pb.icon} size={20} color={c.ink} />
           </div>
-          {orderCode ? (
-            <span
-              style={{
-                background: c.ink,
-                color: c.amber,
-                fontSize: 10.5,
-                fontWeight: 800,
-                letterSpacing: '0.07em',
-                padding: '3px 8px',
-                borderRadius: 5,
-              }}
-            >
-              {t(`GUIDE ${orderCode}`, `PANDUAN ${orderCode}`)}
-            </span>
-          ) : pb.edition ? (
-            <span
-              style={{
-                background: c.ink,
-                color: c.amber,
-                fontSize: 10.5,
-                fontWeight: 800,
-                letterSpacing: '0.05em',
-                padding: '3px 9px',
-                borderRadius: 5,
-              }}
-            >
-              ★ {pb.edition[locale]}
-            </span>
-          ) : null}
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6, minWidth: 0 }}>
+            {orderCode ? (
+              <span
+                style={{
+                  background: c.ink,
+                  color: c.amber,
+                  fontSize: 10.5,
+                  fontWeight: 800,
+                  letterSpacing: '0.07em',
+                  padding: '3px 8px',
+                  borderRadius: 5,
+                }}
+              >
+                {t(`GUIDE ${orderCode}`, `PANDUAN ${orderCode}`)}
+              </span>
+            ) : pb.edition ? (
+              <span
+                style={{
+                  background: c.ink,
+                  color: c.amber,
+                  fontSize: 10.5,
+                  fontWeight: 800,
+                  letterSpacing: '0.05em',
+                  padding: '3px 9px',
+                  borderRadius: 5,
+                }}
+              >
+                ★ {pb.edition[locale]}
+              </span>
+            ) : null}
+            {pb.nextUpdateBanner ? (
+              <span
+                style={{
+                  background: '#EEF2FF',
+                  color: '#4338CA',
+                  border: '1px solid #C7D2FE',
+                  fontSize: 10,
+                  fontWeight: 800,
+                  letterSpacing: '0.06em',
+                  padding: '3px 8px',
+                  borderRadius: 5,
+                  textTransform: 'uppercase',
+                }}
+              >
+                {pb.nextUpdateBanner[locale].badge}
+              </span>
+            ) : null}
+          </div>
         </div>
 
         <span

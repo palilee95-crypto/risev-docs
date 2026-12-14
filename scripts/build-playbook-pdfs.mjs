@@ -58,7 +58,8 @@ function renderPlaybookHtml(pb, locale) {
   const stepsHtml = pb.steps
     .map((step) => {
       const figs = step.figures || [];
-      const hasSingle = figs.length === 1;
+      const hasSinglePortrait = figs.length === 1 && !figs[0].wide;
+      const hasSingleWide = figs.length === 1 && Boolean(figs[0].wide);
       const hasDual = figs.length >= 2;
 
       const instructionsHtml = step.instructions[locale]
@@ -186,7 +187,7 @@ function renderPlaybookHtml(pb, locale) {
         }
         ${step.intro ? `<p class="step-intro">${esc(step.intro[locale])}</p>` : ''}
         ${optionsHtml}
-        <div class="${hasSingle ? 'two-col' : 'one-col'}">
+        <div class="${hasSinglePortrait ? 'two-col' : 'one-col'}">
           <div class="col-copy">
             ${instructionsHtml}
             ${notesHtml}
@@ -194,8 +195,9 @@ function renderPlaybookHtml(pb, locale) {
             ${settlementHtml}
             ${calloutHtml}
           </div>
-          ${hasSingle ? `<div class="col-fig">${renderFig(figs[0])}</div>` : ''}
+          ${hasSinglePortrait ? `<div class="col-fig">${renderFig(figs[0])}</div>` : ''}
         </div>
+        ${hasSingleWide ? `<div style="margin-top:10px;">${renderFig(figs[0])}</div>` : ''}
         ${hasDual ? `<div class="dual-figs">${figs.map(renderFig).join('')}</div>` : ''}
       </section>`;
     })
@@ -230,6 +232,17 @@ function renderPlaybookHtml(pb, locale) {
     font-size: 8.5px; font-weight: 800; letter-spacing: 0.07em;
     padding: 3px 9px; border-radius: 3px;
   }
+  .next-badge {
+    display: inline-block; background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE;
+    font-size: 8px; font-weight: 800; letter-spacing: 0.07em;
+    padding: 2.5px 8px; border-radius: 3px; margin-left: 6px; text-transform: uppercase;
+  }
+  .next-banner {
+    background: #EEF2FF; border: 1px solid #C7D2FE; border-left: 3.5px solid #4338CA;
+    border-radius: 6px; padding: 7px 10px; margin: 8px 0 10px;
+  }
+  .next-banner-title { font-size: 9px; font-weight: 800; color: #312E81; }
+  .next-banner-body { font-size: 8.2px; color: #3730A3; margin-top: 2px; line-height: 1.4; }
   h1 { margin: 8px 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.15; }
   .lead { margin: 0 0 12px; font-size: 10.5px; color: #334155; line-height: 1.5; }
   .overview {
@@ -362,8 +375,16 @@ function renderPlaybookHtml(pb, locale) {
     <span class="kicker">${esc(pb.kicker[locale])}</span>
   </div>
 
-  <span class="badge">${esc(pb.badge[locale])}</span>
+  <span class="badge">${esc(pb.badge[locale])}</span>${pb.nextUpdateBanner ? `<span class="next-badge">${esc(pb.nextUpdateBanner[locale].badge)}</span>` : ''}
   <h1>${esc(pb.title[locale])}</h1>
+  ${
+    pb.nextUpdateBanner
+      ? `<div class="next-banner">
+          <div class="next-banner-title">${esc(pb.nextUpdateBanner[locale].title)}</div>
+          <div class="next-banner-body">${esc(pb.nextUpdateBanner[locale].body)}</div>
+        </div>`
+      : ''
+  }
   <p class="lead">${esc(pb.summary[locale])}</p>
 
   <div class="overview">
@@ -456,7 +477,20 @@ function renderPlaybookHtml(pb, locale) {
 </html>`;
 }
 
-const browser = await chromium.launch({ headless: true });
+async function launchBrowser() {
+  try {
+    return await chromium.launch({ headless: true });
+  } catch (err) {
+    for (const channel of ['chrome', 'msedge']) {
+      try {
+        return await chromium.launch({ headless: true, channel });
+      } catch (_) {}
+    }
+    throw err;
+  }
+}
+
+const browser = await launchBrowser();
 try {
   const page = await browser.newPage();
   for (const pb of PLAYBOOKS) {

@@ -94,6 +94,8 @@ export interface Playbook {
   topic: PlaybookTopic;
   /** Optional industry tag such as "Barbershop Edition" or "Hotel & Court Edition". */
   edition?: Record<Locale, string>;
+  /** Optional "Next Update" preview banner shown on the hub card, guide hero, and PDF. */
+  nextUpdateBanner?: Record<Locale, { badge: string; title: string; body: string }>;
   kicker: Record<Locale, string>;
   badge: Record<Locale, string>;
   title: Record<Locale, string>;
