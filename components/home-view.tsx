@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { SiteHeader } from '@/components/site-header';
+import { SiteFooter } from '@/components/site-footer';
 import { TutorialIcon } from '@/components/tutorial-icon';
 import { c, MAX_W } from '@/lib/design';
 import { TUTORIALS, type Locale } from '@/lib/tutorials';
@@ -523,7 +524,73 @@ export function HomeView({ locale }: { locale: Locale }) {
             <ArrowRight size={15} color="#FFFFFF" />
           </a>
         </section>
+
+        {/* Public Company & Product Overview Card (Accessible without login) */}
+        <section
+          style={{
+            marginTop: 20,
+            background: c.surface,
+            border: `1px solid ${c.border}`,
+            borderRadius: 18,
+            padding: '20px 22px',
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: 16,
+          }}
+        >
+          <div style={{ maxWidth: 680 }}>
+            <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.07em', color: c.amberInk, textTransform: 'uppercase' }}>
+              {t('ABOUT RISEV · OPERATED BY NIXTY DIGITAL', 'TENTANG RISEV · DIKENDALIKAN OLEH NIXTY DIGITAL')}
+            </div>
+            <div style={{ fontSize: 16.5, fontWeight: 800, color: c.ink, marginTop: 4, letterSpacing: '-0.02em' }}>
+              {t(
+                'NFC & QR Loyalty, Cloud POS, and Online Booking for Malaysian Businesses',
+                'Kesetiaan NFC & QR, POS Awan, dan Tempahan Dalam Talian untuk Perniagaan Malaysia'
+              )}
+            </div>
+            <p style={{ margin: '6px 0 0', fontSize: 13.5, color: c.body, lineHeight: 1.55 }}>
+              {t(
+                'Risev helps local F&B outlets, barbershops, spas, and retail shops turn walk-in visitors into repeat customers using physical NFC counter stands, digital stamp cards, cloud POS receipts, and online bookings. Operated by NIXTY DIGITAL (SSM Reg. No. 202603217757 / 003880191-P), Malaysia.',
+                'Risev membantu premis F&B, kedai gunting rambut, spa, dan kedai runcit tempatan menukar pengunjung harian kepada pelanggan setia menggunakan stand kaunter NFC fizikal, kad setem digital, resit POS awan, serta tempahan dalam talian. Dikendalikan oleh NIXTY DIGITAL (No. Pendaftaran SSM 202603217757 / 003880191-P), Malaysia.'
+              )}
+            </p>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            <Link
+              href={`${prefix}/about`}
+              style={{
+                background: c.tile,
+                color: c.ink,
+                borderRadius: 999,
+                padding: '9px 15px',
+                fontSize: 12.5,
+                fontWeight: 700,
+                textDecoration: 'none',
+              }}
+            >
+              {t('Company Info', 'Maklumat Syarikat')}
+            </Link>
+            <Link
+              href={`${prefix}/privacy`}
+              style={{
+                background: c.tile,
+                color: c.ink,
+                borderRadius: 999,
+                padding: '9px 15px',
+                fontSize: 12.5,
+                fontWeight: 700,
+                textDecoration: 'none',
+              }}
+            >
+              {t('Privacy Policy', 'Dasar Privasi')}
+            </Link>
+          </div>
+        </section>
       </main>
+
+      <SiteFooter locale={locale} />
     </div>
   );
 }

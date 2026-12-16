@@ -11,8 +11,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: 'Risev Help Centre',
-  description: 'Step-by-step illustrated merchant handbook and downloadable PDF guides for Risev.',
+  title: 'Risev by NIXTY DIGITAL — NFC Loyalty, Cloud POS & Booking | Help Centre',
+  description:
+    'Official product overview, merchant handbook, and company documentation for Risev (operated by NIXTY DIGITAL, SSM 202603217757 / 003880191-P, Malaysia).',
 };
 
 export default function Layout({ children }: LayoutProps<'/'>) {
