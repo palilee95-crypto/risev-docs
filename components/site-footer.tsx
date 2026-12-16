@@ -115,10 +115,10 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 {t('Contact', 'Hubungi Kami')}
               </div>
               <a
-                href="mailto:risevapp@gmail.com"
+                href="mailto:contact@risev.app"
                 style={{ color: c.body, textDecoration: 'none', fontWeight: 600 }}
               >
-                risevapp@gmail.com
+                contact@risev.app
               </a>
               <a
                 href="https://wa.me/60104648598"

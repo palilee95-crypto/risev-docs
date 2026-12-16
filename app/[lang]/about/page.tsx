@@ -183,8 +183,8 @@ export default async function AboutPage({
                 {t('Official Contact Email', 'E-mel Rasmi')}
               </div>
               <div style={{ fontWeight: 700, color: c.ink, marginTop: 3 }}>
-                <a href="mailto:risevapp@gmail.com" style={{ color: c.ink, textDecoration: 'none' }}>
-                  risevapp@gmail.com
+                <a href="mailto:contact@risev.app" style={{ color: c.ink, textDecoration: 'none' }}>
+                  contact@risev.app
                 </a>
               </div>
             </div>

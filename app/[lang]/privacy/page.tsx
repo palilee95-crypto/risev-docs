@@ -121,8 +121,8 @@ export default async function PrivacyPage({
           </h2>
           <p>
             {t(
-              'Merchants and customers may request access to, correction of, or deletion of their personal data at any time by emailing risevapp@gmail.com or messaging our official support WhatsApp at +60 10-464 8598. Financial and tax records are retained for 7 years as required under the Malaysian Income Tax Act 1967 (LHDN).',
-              'Peniaga dan pelanggan boleh memohon akses, pembetulan, atau pemadaman data peribadi mereka pada bila-bila masa melalui e-mel risevapp@gmail.com atau WhatsApp sokongan rasmi di +60 10-464 8598. Rekod kewangan dan cukai disimpan selama 7 tahun seperti yang diwajibkan di bawah Akta Cukai Pendapatan 1967 (LHDN).'
+              'Merchants and customers may request access to, correction of, or deletion of their personal data at any time by emailing contact@risev.app or messaging our official support WhatsApp at +60 10-464 8598. Financial and tax records are retained for 7 years as required under the Malaysian Income Tax Act 1967 (LHDN).',
+              'Peniaga dan pelanggan boleh memohon akses, pembetulan, atau pemadaman data peribadi mereka pada bila-bila masa melalui e-mel contact@risev.app atau WhatsApp sokongan rasmi di +60 10-464 8598. Rekod kewangan dan cukai disimpan selama 7 tahun seperti yang diwajibkan di bawah Akta Cukai Pendapatan 1967 (LHDN).'
             )}
           </p>
 
@@ -132,7 +132,7 @@ export default async function PrivacyPage({
           <p style={{ marginBottom: 0 }}>
             <strong>NIXTY DIGITAL</strong> · SSM Reg. No. 202603217757 (003880191-P) · Malaysia
             <br />
-            Email: <a href="mailto:risevapp@gmail.com" style={{ color: c.ink, fontWeight: 700 }}>risevapp@gmail.com</a> · WhatsApp: +60 10-464 8598
+            Email: <a href="mailto:contact@risev.app" style={{ color: c.ink, fontWeight: 700 }}>contact@risev.app</a> · WhatsApp: +60 10-464 8598
           </p>
 
           <div style={{ marginTop: 20, paddingTop: 14, borderTop: `1px solid ${c.borderSoft}` }}>
