@@ -41,17 +41,16 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           }}
         >
           <div style={{ maxWidth: 520 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <span
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+              <img
+                src="/risev-wordmark.png"
+                alt="Risev"
                 style={{
-                  fontSize: 17,
-                  fontWeight: 800,
-                  letterSpacing: '-0.03em',
-                  color: c.ink,
+                  height: 18,
+                  width: 'auto',
+                  display: 'block',
                 }}
-              >
-                risev
-              </span>
+              />
               <span
                 style={{
                   fontSize: 11,

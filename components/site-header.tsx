@@ -88,22 +88,20 @@ export function SiteHeader({
           style={{
             display: 'flex',
             alignItems: 'center',
-            gap: 9,
+            gap: 10,
             flexShrink: 0,
             textDecoration: 'none',
           }}
         >
-          <span
+          <img
+            src="/risev-wordmark.png"
+            alt="Risev"
             style={{
-              fontSize: 19,
-              fontWeight: 800,
-              letterSpacing: '-0.03em',
-              color: c.ink,
-              lineHeight: 1,
+              height: 20,
+              width: 'auto',
+              display: 'block',
             }}
-          >
-            risev
-          </span>
+          />
           <span style={{ width: 1, height: 18, background: c.border, flexShrink: 0 }} />
           <span
             style={{
