@@ -104,12 +104,12 @@ export const plansAndPricing: Playbook = {
         en: [
           'Free (RM 0/month): Built for launching loyalty and member checkout immediately — includes Digital Stamp Card, Points, Birthday Vouchers, Member POS Checkout, Digital Receipts, Cash Register Shifts, Public Booking Link (up to 30 bookings/month), 5 active rewards, 1 product stamp card, 1 staff account, and your Stand lifetime customer quota.',
           'Risev Plus (RM 49/month or RM 470/year — Save 20%): Unlocks fast retail & F&B counter tools — Walk-in Guest POS (Skip Customer), Barcode Scanner, 58mm/80mm Thermal Printer, Open Tickets, Split Payments, POS Tax/SST & Service Charge, Stock Tracking, Marketing Campaigns, Booking QR Deposits, Sales Excel Exports, plus Unlimited Monthly Bookings, Active Rewards & Product Stamp Cards.',
-          'Risev PRO (RM 97/month or RM 931/year — Save 20%): Unlocks everything in Plus plus Unlimited Customers, Unlimited Staff, Multi-Branch Management, COGS & Net Profit Reports, HR Payroll & Slip Gaji PDFs, Table & QR Self-Ordering, Kitchen Display System (KDS), and Peak & Holiday Pricing.',
+          'Risev PRO (RM 97/month or RM 931/year — Save 20%): Includes 1 HQ outlet and unlocks everything in Plus plus Unlimited Customers, Unlimited Staff, Multi-Branch scaling (+RM 30/month or +RM 288/year per additional branch), COGS & Net Profit Reports, HR Payroll & Slip Gaji PDFs, Table & QR Self-Ordering, Kitchen Display System (KDS), and Peak & Holiday Pricing.',
         ],
         ms: [
           'Percuma (RM 0/bulan): Direka untuk mula mengumpul kesetiaan dan bayaran ahli serta-merta — termasuk Kad Setem Digital, Mata, Baucar Hari Jadi, POS Ahli, Resit Digital, Syif Daftar Tunai, Pautan Tempahan Awam (sehingga 30 tempahan/bulan), 5 ganjaran aktif, 1 kad setem produk, 1 akaun staf, dan kuota pelanggan seumur hidup Stand anda.',
           'Risev Plus (RM 49/bulan atau RM 470/tahun — Jimat 20%): Membuka alat kaunter runcit & F&B pantas — POS Tetamu Walk-in (Langkau Pelanggan), Pengimbas Kod Bar, Pencetak Terma 58mm/80mm, Tiket Terbuka, Bayaran Pecah, Cukai/SST & Caj Servis POS, Penjejakan Stok, Kempen Pemasaran, Deposit QR Tempahan, Eksport Excel Jualan, serta Tempahan Bulanan, Ganjaran Aktif & Kad Setem Produk Tanpa Had.',
-          'Risev PRO (RM 97/bulan atau RM 931/tahun — Jimat 20%): Membuka semua ciri Plus ditambah Pelanggan Tanpa Had, Staf Tanpa Had, Pengurusan Pelbagai Cawangan, Laporan COGS & Untung Bersih, Gaji HR & PDF Slip Gaji, Pesanan QR Meja, Paparan Dapur (KDS), serta Harga Waktu Puncak & Cuti.',
+          'Risev PRO (RM 97/bulan atau RM 931/tahun — Jimat 20%): Termasuk 1 cawangan HQ dan membuka semua ciri Plus ditambah Pelanggan Tanpa Had, Staf Tanpa Had, penambahan Pelbagai Cawangan (+RM 30/bulan atau +RM 288/tahun bagi setiap cawangan tambahan), Laporan COGS & Untung Bersih, Gaji HR & PDF Slip Gaji, Pesanan QR Meja, Paparan Dapur (KDS), serta Harga Waktu Puncak & Cuti.',
         ],
       },
       figures: [
@@ -165,7 +165,7 @@ export const plansAndPricing: Playbook = {
             { cells: ['Thermal Printer (58mm / 80mm)', 'Locked', 'Included', 'Included'] },
             { cells: ['Open Tickets, Split Payments & Tax/SST', 'Locked', 'Included', 'Included'] },
             { cells: ['Marketing Campaigns, Deposits & Excel Export', 'Locked', 'Included', 'Included'] },
-            { cells: ['Multi-Branch & Multi-Outlet', '1 branch (HQ)', '1 branch (HQ)', 'Unlimited'], highlightLast: true },
+            { cells: ['Multi-Branch & Multi-Outlet', '1 branch (HQ)', '1 branch (HQ)', '1 HQ included · +RM 30/mo (RM 288/yr) per extra'], highlightLast: true },
             { cells: ['COGS & Net Profit Reports', 'Locked', 'Locked', 'Included'], highlightLast: true },
             { cells: ['HR Payroll, Commissions & Slip Gaji PDF', 'Locked', 'Locked', 'Included'], highlightLast: true },
             { cells: ['Table & QR Self-Ordering', 'Locked', 'Locked', 'Unlimited tables'], highlightLast: true },
@@ -184,7 +184,7 @@ export const plansAndPricing: Playbook = {
             { cells: ['Pencetak Terma (58mm / 80mm)', 'Terkunci', 'Termasuk', 'Termasuk'] },
             { cells: ['Tiket Terbuka, Bayaran Pecah & Cukai/SST', 'Terkunci', 'Termasuk', 'Termasuk'] },
             { cells: ['Kempen Pemasaran, Deposit & Eksport Excel', 'Terkunci', 'Termasuk', 'Termasuk'] },
-            { cells: ['Pelbagai Cawangan & Outlet', '1 cawangan (HQ)', '1 cawangan (HQ)', 'Tanpa Had'], highlightLast: true },
+            { cells: ['Pelbagai Cawangan & Outlet', '1 cawangan (HQ)', '1 cawangan (HQ)', '1 HQ termasuk · +RM 30/bln (RM 288/thn) setiap tambahan'], highlightLast: true },
             { cells: ['Laporan COGS & Untung Bersih', 'Terkunci', 'Terkunci', 'Termasuk'], highlightLast: true },
             { cells: ['Gaji HR, Komisen & PDF Slip Gaji', 'Terkunci', 'Terkunci', 'Termasuk'], highlightLast: true },
             { cells: ['Pesanan QR Meja Kendiri', 'Terkunci', 'Terkunci', 'Meja tanpa had'], highlightLast: true },
@@ -400,6 +400,16 @@ export const plansAndPricing: Playbook = {
       answer: {
         en: 'Yes. On Free or Risev Plus, you can purchase the one-time +1,500 lifetime customer quota pack for RM 199 directly from Profile → Subscription whenever you need more customer slots.',
         ms: 'Ya. Pada pelan Percuma atau Risev Plus, anda boleh membeli pek kuota pelanggan seumur hidup +1,500 sekali bayar pada RM 199 terus dari Profil → Langganan bila-bila anda perlukan lebih banyak slot pelanggan.',
+      },
+    },
+    {
+      question: {
+        en: 'How does Multi-Branch pricing work on Risev PRO?',
+        ms: 'Bagaimanakah harga Pelbagai Cawangan berfungsi pada Risev PRO?',
+      },
+      answer: {
+        en: 'Risev PRO (RM 97/month or RM 931/year) includes your HQ outlet plus unlimited customers and staff. Each additional branch slot is RM 30/month (or RM 288/year — 20% off) billed together via Chip-In, or added mid-cycle from Profile → Manage Branches → Add Slot. Physical NFC stands are sold separately and can be paired to any branch anytime.',
+        ms: 'Risev PRO (RM 97/bulan atau RM 931/tahun) merangkumi cawangan HQ anda bersama pelanggan dan staf tanpa had. Setiap slot cawangan tambahan adalah RM 30/bulan (atau RM 288/tahun — jimat 20%) dibilkan bersama melalui Chip-In, atau ditambah pertengahan kitaran di Profil → Pengurusan Cawangan → Tambah Slot. Stand NFC fizikal dijual berasingan dan boleh dipadankan ke mana-mana cawangan bila-bila masa.',
       },
     },
     {
