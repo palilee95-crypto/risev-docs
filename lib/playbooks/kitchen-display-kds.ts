@@ -7,25 +7,13 @@ export const kitchenDisplayKds: Playbook = {
     en: 'F&B & Cafe Edition',
     ms: 'Edisi F&B & Kafe',
   },
-  nextUpdateBanner: {
-    en: {
-      badge: 'Next Update',
-      title: 'Coming in the Next Risev Update',
-      body: 'Kitchen Display System (KDS), Online Booking -> KDS Auto-Fire, and the Live Customer Kitchen Tracker are launching in our upcoming release. Use this preview guide to plan your stations, tablets, and menu routing ahead of launch.',
-    },
-    ms: {
-      badge: 'Kemas Kini Seterusnya',
-      title: 'Akan Datang dalam Kemas Kini Risev Seterusnya',
-      body: 'Sistem Paparan Dapur (KDS), Hantaran Automatik Tempahan -> KDS, dan Penjejak Dapur Pelanggan secara langsung akan dilancarkan dalam kemas kini akan datang. Gunakan panduan awal ini untuk merancang stesen, tablet, dan laluan menu kedai anda.',
-    },
-  },
   kicker: {
-    en: 'SPECIALTY GUIDE · F&B KITCHEN DISPLAY (KDS) · NEXT UPDATE',
-    ms: 'PANDUAN KHAS · PAPARAN DAPUR F&B (KDS) · KEMAS KINI SETERUSNYA',
+    en: 'SPECIALTY GUIDE · F&B KITCHEN DISPLAY (KDS) · RISEV PRO',
+    ms: 'PANDUAN KHAS · PAPARAN DAPUR F&B (KDS) · RISEV PRO',
   },
   badge: {
-    en: 'KITCHEN DISPLAY (KDS)',
-    ms: 'PAPARAN DAPUR (KDS)',
+    en: 'RISEV PRO (RM97/MO) · UNLIMITED KITCHEN SCREENS',
+    ms: 'RISEV PRO (RM97/BLN) · SKRIN DAPUR TANPA HAD',
   },
   title: {
     en: 'Kitchen Display System (KDS): Live Tickets, Multi-Station Routing, Booking Auto-Fire & Customer Order Tracker',
@@ -45,7 +33,7 @@ export const kitchenDisplayKds: Playbook = {
     'main kitchen', 'beverage station', 'dessert station', 'ipad', 'tablet', 'pairing code',
     'kod gandingan', 'kanban', 'grid', 'sla', 'timer', 'pemasa', 'order ready', 'pesanan sedia',
     'preparing', 'sedang disediakan', 'booking kds', 'tempahan dapur', 'auto-fire',
-    'customer tracker', 'penjejak pesanan', 'next update', 'kemas kini seterusnya',
+    'customer tracker', 'penjejak pesanan', 'risev pro', 'pro',
   ],
   overview: [
     {
@@ -165,18 +153,18 @@ export const kitchenDisplayKds: Playbook = {
         ms: 'KDS -> Tetapan -> Stesen Dapur & Haluan Pesanan',
       },
       intro: {
-        en: 'Every store starts with three ready-to-use stations: Main Kitchen, Beverage Station, and Dessert Station. Free stores include up to 3 stations (rename the defaults as needed); Risev PRO unlocks unlimited custom stations like Grill or Pastry.',
-        ms: 'Setiap kedai bermula dengan tiga stesen sedia guna: Dapur Utama, Stesen Minuman, dan Stesen Pencuci Mulut. Pelan Percuma menyertakan sehingga 3 stesen (tukar nama stesen lalai mengikut keperluan); Risev PRO membuka stesen tambahan tanpa had seperti Panggang atau Pastri.',
+        en: 'Every Risev PRO store starts with three ready-to-use stations: Main Kitchen, Beverage Station, and Dessert Station — plus unlimited custom stations like Grill, Wok, or Pastry across all outlets.',
+        ms: 'Setiap kedai Risev PRO bermula dengan tiga stesen sedia guna: Dapur Utama, Stesen Minuman, dan Stesen Pencuci Mulut — ditambah stesen tersuai tanpa had seperti Panggang, Kuali, atau Pastri untuk semua cawangan.',
       },
       instructions: {
         en: [
-          'Open KDS Settings -> Kitchen Stations (Figure 03) to review, rename, or add stations (up to 3 on Free, unlimited on PRO), choose each station icon, and mark one station as your Default fallback.',
+          'Open KDS Settings -> Kitchen Stations (Figure 03) to review, rename, or add unlimited custom stations, choose each station icon, and mark one station as your Default fallback.',
           'Switch to the Order Routing tab -> By Category and map each Catalogue category (e.g. Mains & Grill -> Main Kitchen, Beverages -> Beverage Station, Desserts -> Dessert Station).',
           'Need an exception for one dish? Switch to Per-Item Override to route a single menu item to a specific station regardless of its category.',
           'Routing precedence is always: Per-Item Override -> Category Rule -> Default Station, so no dish is ever lost.',
         ],
         ms: [
-          'Buka Tetapan KDS -> Stesen Dapur (Rajah 03) untuk menyemak, menukar nama, atau menambah stesen (sehingga 3 untuk Percuma, tanpa had untuk PRO), memilih ikon stesen, dan menandakan satu stesen sebagai stesen lalai.',
+          'Buka Tetapan KDS -> Stesen Dapur (Rajah 03) untuk menyemak, menukar nama, atau menambah stesen tersuai tanpa had, memilih ikon stesen, dan menandakan satu stesen sebagai stesen lalai.',
           'Tukar ke tab Haluan Pesanan -> Mengikut Kategori dan padankan setiap kategori Katalog (cth. Hidangan Utama & Panggang -> Dapur Utama, Minuman -> Stesen Minuman, Pencuci Mulut -> Stesen Pencuci Mulut).',
           'Perlukan pengecualian untuk satu menu? Tukar ke Pilihan Mengikut Item untuk menghantar satu hidangan khusus ke stesen tertentu tanpa mengira kategorinya.',
           'Keutamaan haluan sentiasa: Pilihan Mengikut Item -> Peraturan Kategori -> Stesen Lalai, jadi tiada pesanan yang tercicir.',
@@ -190,8 +178,8 @@ export const kitchenDisplayKds: Playbook = {
           },
           figureNo: '03',
           caption: {
-            en: 'Kitchen settings -> Kitchen stations: Main Kitchen (Default), Beverage Station, and Dessert Station ready out of the box, with + Add station for extra stations on PRO.',
-            ms: 'Tetapan dapur -> Stesen dapur: Dapur Utama (Lalai), Stesen Minuman, dan Stesen Pencuci Mulut tersedia terus, bersama + Tambah stesen untuk stesen tambahan di PRO.',
+            en: 'Kitchen settings -> Kitchen stations: Main Kitchen (Default), Beverage Station, and Dessert Station ready out of the box, with + Add station for unlimited custom stations.',
+            ms: 'Tetapan dapur -> Stesen dapur: Dapur Utama (Lalai), Stesen Minuman, dan Stesen Pencuci Mulut tersedia terus, bersama + Tambah stesen untuk stesen tersuai tanpa had.',
           },
           alt: {
             en: 'Risev Kitchen stations list showing Main Kitchen marked Default, Beverage Station, and Dessert Station with edit and delete controls',
@@ -257,27 +245,28 @@ export const kitchenDisplayKds: Playbook = {
             ms: '/guides/kitchen-display-kds/ms/04_kds_paired_screens.png',
           },
           figureNo: '04',
+          wide: true,
           caption: {
-            en: 'Kitchen settings -> Devices: copy the /kds pairing link, generate a 6-digit code for a named station screen, or revoke any connected iPad remotely.',
-            ms: 'Tetapan dapur -> Peranti: salin pautan /kds, jana kod 6 digit untuk skrin stesen tertentu, atau putuskan sambungan mana-mana iPad dapur dari jauh.',
+            en: 'Manage POS -> Devices -> Kitchen Display (KDS): enable KDS, open the live kitchen board, generate a 6-digit iPad pairing code, or copy the /kds link.',
+            ms: 'Urus POS -> Peranti -> Paparan Dapur (KDS): aktifkan KDS, buka papan dapur langsung, jana kod pautan iPad 6 digit, atau salin pautan /kds.',
           },
           alt: {
-            en: 'Risev KDS Paired devices tab showing 1 of 1 paired device used on Free plan, Copy /kds link button, Generate 6-digit code form, and connected Kitchen iPad 01 with Revoke button',
-            ms: 'Tab Peranti dipautkan KDS Risev memaparkan kuota 1 daripada 1 peranti Pelan Percuma, butang Salin pautan /kds, borang Jana kod 6 digit, dan Kitchen iPad 01 berstatus Disambungkan dengan butang Putuskan',
+            en: 'Risev Kitchen Display (KDS) modal inside Manage POS showing Enable KDS toggle, Open Kitchen Display button, generated 6-digit iPad pairing code, and Copy /kds link button',
+            ms: 'Tetingkap Paparan Dapur (KDS) dalam Urus POS memaparkan suis Aktifkan KDS, butang Buka Paparan Dapur, kod pautan iPad 6 digit, dan butang Salin pautan /kds',
           },
         },
       ],
       notes: {
         en: [
           {
-            lead: 'Plan allowance:',
-            text: 'Free stores include up to 3 kitchen stations and 1 paired KDS device (plus unlimited in-app KDS access from the merchant dashboard). Risev PRO unlocks unlimited stations and paired kitchen screens across all outlets.',
+            lead: 'Risev PRO included:',
+            text: 'Kitchen Display System (KDS) unlocks on Risev PRO (RM 97/mo or RM 931/yr) with unlimited kitchen stations and unlimited paired kitchen screens across all branches.',
           },
         ],
         ms: [
           {
-            lead: 'Had pelan:',
-            text: 'Pelan Percuma menyertakan sehingga 3 stesen dapur dan 1 peranti KDS terganding (serta akses KDS tanpa had melalui papan pemuka peniaga). Risev PRO membuka stesen dan skrin dapur terganding tanpa had untuk semua cawangan.',
+            lead: 'Disertakan dalam Risev PRO:',
+            text: 'Sistem Paparan Dapur (KDS) dibuka pada Risev PRO (RM 97/bln atau RM 931/thn) dengan stesen dapur dan skrin dapur terganding tanpa had untuk semua cawangan.',
           },
         ],
       },
@@ -472,8 +461,8 @@ export const kitchenDisplayKds: Playbook = {
   ],
   cheatSheet: {
     title: {
-      en: 'Kitchen Staff Quick Cheat Sheet (Next Update)',
-      ms: 'Panduan Ringkas Staf Dapur (Kemas Kini Seterusnya)',
+      en: 'Kitchen Staff Quick Cheat Sheet',
+      ms: 'Panduan Ringkas Staf Dapur',
     },
     subtitle: {
       en: 'Pin this beside your kitchen screen so every chef and barista follows the same flow.',
@@ -537,12 +526,12 @@ export const kitchenDisplayKds: Playbook = {
   faqs: [
     {
       question: {
-        en: 'When will KDS and the Customer Kitchen Tracker be live on my account?',
-        ms: 'Bilakah KDS dan Penjejak Dapur Pelanggan akan tersedia di akaun saya?',
+        en: 'Which Risev plan includes Kitchen Display System (KDS)?',
+        ms: 'Pelan Risev manakah yang merangkumi Sistem Paparan Dapur (KDS)?',
       },
       answer: {
-        en: 'KDS, Booking -> KDS Auto-Fire, and the Live Customer Kitchen Tracker are scheduled for our next Risev release. Watch for the release announcement banner in your merchant dashboard.',
-        ms: 'KDS, Hantaran Automatik Tempahan -> KDS, dan Penjejak Dapur Pelanggan dijadualkan untuk kemas kini Risev seterusnya. Nantikan pengumuman pelancaran di papan pemuka peniaga anda.',
+        en: 'Kitchen Display System (KDS), Multi-Station Routing, Online Booking -> KDS Auto-Fire, and the Live Customer Kitchen Tracker are included in Risev PRO (RM 97/month or RM 931/year) with unlimited kitchen screens and stations.',
+        ms: 'Sistem Paparan Dapur (KDS), Laluan Pelbagai Stesen, Hantaran Automatik Tempahan -> KDS, dan Penjejak Dapur Pelanggan disertakan dalam Risev PRO (RM 97/bulan atau RM 931/tahun) dengan skrin dan stesen dapur tanpa had.',
       },
     },
     {

@@ -12,8 +12,8 @@ export const staffCommissionBarbershop: Playbook = {
     ms: 'PANDUAN PENIAGA · EDISI BARBERSHOP · PANDUAN BERGAMBAR',
   },
   badge: {
-    en: 'FULL COMMISSION · NO FIXED SALARY',
-    ms: 'TETAPAN KOMISEN PENUH · TIADA GAJI TETAP',
+    en: 'RISEV PRO (RM97/MO) · FULL COMMISSION · NO FIXED SALARY',
+    ms: 'RISEV PRO (RM97/BLN) · KOMISEN PENUH · TIADA GAJI TETAP',
   },
   title: {
     en: 'How to Add Barbers & Set Up Commission',
@@ -494,6 +494,16 @@ export const staffCommissionBarbershop: Playbook = {
     },
   ],
   faqs: [
+    {
+      question: {
+        en: 'Which Risev plan includes Staff Commission Rules, Payout Logs & Slip Gaji?',
+        ms: 'Pelan Risev manakah yang merangkumi Peraturan Komisen Staf, Rekod Bayaran & Slip Gaji?',
+      },
+      answer: {
+        en: 'HR Payroll, Commission Rules (Everyone / By Staff / By Item), Payout Logs, and monthly PDF Slip Gaji unlock on Risev PRO (RM 97/mo or RM 931/yr) together with unlimited barber accounts and multi-branch management.',
+        ms: 'Gaji HR, Peraturan Komisen (Semua / Ikut Staf / Ikut Item), Rekod Bayaran, dan PDF Slip Gaji bulanan dibuka pada Risev PRO (RM 97/bln atau RM 931/thn) berserta akaun barber tanpa had dan pengurusan pelbagai cawangan.',
+      },
+    },
     {
       question: {
         en: 'My barber cut 10 customers today — why is their commission still RM 0?',

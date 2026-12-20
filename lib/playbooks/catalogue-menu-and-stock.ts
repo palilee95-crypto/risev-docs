@@ -9,8 +9,8 @@ export const catalogueMenuAndStock: Playbook = {
     ms: 'PANDUAN 03 · KATALOG & STOK · PANDUAN ASAS',
   },
   badge: {
-    en: 'MANAGE POS · CATALOGUE · CATEGORIES · STOCKS',
-    ms: 'URUS POS · KATALOG · KATEGORI · STOK',
+    en: 'CATALOGUE (FREE) · STOCK TRACKING (PLUS & PRO)',
+    ms: 'KATALOG (PERCUMA) · PENJEJAKAN STOK (PLUS & PRO)',
   },
   title: {
     en: 'Set Up Your Catalogue, Categories, Add-Ons & Stock',
@@ -84,6 +84,7 @@ export const catalogueMenuAndStock: Playbook = {
             ms: '/guides/catalogue-menu-and-stock/ms/00_pos_management_hub.png',
           },
           figureNo: '01A',
+          wide: true,
           caption: {
             en: 'Manage POS hub (Catalogue tab): jump straight into Catalogue to edit products & services, or Inventory to track stock quantities.',
             ms: 'Hab Urus POS (tab Katalog): terus ke Katalog untuk urus produk & perkhidmatan, atau Inventori untuk pantau kuantiti stok.',
@@ -99,6 +100,7 @@ export const catalogueMenuAndStock: Playbook = {
             ms: '/guides/catalogue-menu-and-stock/ms/01_catalogue_items.png',
           },
           figureNo: '01B',
+          wide: true,
           caption: {
             en: 'Catalogue screen: live item summary bar, Items / Add-ons tabs, search, category pills, grouped list, and Categories + Add Item actions.',
             ms: 'Skrin Katalog: bar ringkasan item langsung, tab Item / Tambahan, carian, pil kategori, senarai berkumpulan, serta butang Kategori dan Tambah Item.',
@@ -246,13 +248,13 @@ export const catalogueMenuAndStock: Playbook = {
       },
       instructions: {
         en: [
-          'Open Manage POS → Catalogue tab → Inventory to open the Manage Stock screen (Figure 04A). The top summary card shows total products, tracked count, tappable status dots (In stock, Low, Out), and your owner-only Stock Value pill when Cost prices are set.',
+          'Open Manage POS → Catalogue tab → Inventory to open the Manage Stock screen (Figure 04A). Stock tracking and automatic POS deduction unlock on Risev Plus (RM 49/mo) & Risev PRO (RM 97/mo), while owner-only Stock Valuation at Cost unlocks on Risev PRO.',
           'Switch branches inline next to Your Products, search or tap the filter icon (All, Tracked, In stock, Low, Out, or Not tracked), or tap any product row to adjust its stock count and low-stock threshold directly.',
           'Use the bottom Adjust Stock button to quickly pick any tracked product for restocking or stock counts, or tap + Enable Stock to turn on stock tracking for one or more physical products at once.',
           'Switch to the Movement tab (Figure 04B) to review your full store-wide stock-in and stock-out ledger — filter by All, Stock In, or Stock Out, or search by product or reason. Paid POS checkouts deduct tracked stock automatically.',
         ],
         ms: [
-          'Buka Urus POS → tab Katalog → Inventori untuk membuka skrin Urus Stok (Rajah 04A). Kad ringkasan di bahagian atas memaparkan jumlah produk, bilangan dipantau, titik status boleh diketik (Ada stok, Rendah, Habis), serta pil Nilai Stok khusus pemilik apabila Harga kos ditetapkan.',
+          'Buka Urus POS → tab Katalog → Inventori untuk membuka skrin Urus Stok (Rajah 04A). Penjejakan stok dan tolakan stok POS automatik dibuka pada Risev Plus (RM 49/bln) & Risev PRO (RM 97/bln), manakala Nilai Stok mengikut kos khusus pemilik dibuka pada Risev PRO.',
           'Tukar cawangan secara terus di sebelah Produk Anda, cari atau ketik ikon penapis (Semua, Dipantau, Ada stok, Rendah, Habis, atau Belum dipantau), atau ketik mana-mana baris produk untuk melaras kuantiti serta had amaran stok rendah.',
           'Gunakan butang bawah Laras Stok untuk memilih mana-mana produk dipantau bagi tambah stok atau kiraan stok dengan pantas, atau ketik + Aktifkan Stok untuk mengaktifkan penjejakan stok bagi satu atau beberapa produk fizikal serentak.',
           'Tukar ke tab Pergerakan (Rajah 04B) untuk menyemak rekod penuh stok masuk dan keluar kedai anda — tapis mengikut Semua, Masuk, atau Keluar, atau cari mengikut produk atau sebab. Bayaran POS menolak stok yang dipantau secara automatik.',

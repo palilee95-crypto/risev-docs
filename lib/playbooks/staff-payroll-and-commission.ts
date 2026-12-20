@@ -9,8 +9,8 @@ export const staffPayrollAndCommission: Playbook = {
     ms: 'BUKU PANDUAN PENIAGA · PANDUAN 05',
   },
   badge: {
-    en: 'GUIDE 05 · STAFF, SHIFTS, ATTENDANCE & SLIP GAJI',
-    ms: 'PANDUAN 05 · STAF, SYIF, KEHADIRAN & SLIP GAJI',
+    en: 'STAFF (FREE 1 · PLUS 5 · PRO UNLIMITED) · PAYROLL & SLIP GAJI (PRO)',
+    ms: 'STAF (PERCUMA 1 · PLUS 5 · PRO TANPA HAD) · GAJI & SLIP GAJI (PRO)',
   },
   title: {
     en: 'Add Staff, Set Shifts, Track Attendance, Commission & Slip Gaji',
@@ -580,8 +580,8 @@ export const staffPayrollAndCommission: Playbook = {
         ms: 'Berapa ramai staf yang boleh saya tambah?',
       },
       answer: {
-        en: 'You can start adding your core team right away, and upgrading to Risev PRO unlocks unlimited staff accounts and unlimited branch management across all your outlets.',
-        ms: 'Anda boleh mula tambah pasukan utama anda serta-merta, dan naik taraf ke Risev PRO membuka akaun staf tanpa had serta pengurusan cawangan tanpa had.',
+        en: 'Free accounts include 1 staff account, Risev Plus (RM 49/mo) unlocks up to 5 active staff, and Risev PRO (RM 97/mo or RM 931/yr) unlocks unlimited staff accounts, multi-branch management, and full HR Payroll, Commission Rules & Slip Gaji PDFs.',
+        ms: 'Akaun Percuma disertakan 1 akaun staf, Risev Plus (RM 49/bln) membuka sehingga 5 staf aktif, dan Risev PRO (RM 97/bln atau RM 931/thn) membuka akaun staf tanpa had, pengurusan pelbagai cawangan, serta Gaji HR penuh, Peraturan Komisen & PDF Slip Gaji.',
       },
     },
   ],

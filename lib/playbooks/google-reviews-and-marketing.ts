@@ -9,8 +9,8 @@ export const googleReviewsAndMarketing: Playbook = {
     ms: 'BUKU PANDUAN PENIAGA · PANDUAN 07',
   },
   badge: {
-    en: 'GUIDE 07 · REVIEWS & MARKETING',
-    ms: 'PANDUAN 07 · ULASAN GOOGLE & PEMASARAN',
+    en: 'GOOGLE REVIEWS (FREE) · CAMPAIGNS (RISEV PLUS & PRO)',
+    ms: 'ULASAN GOOGLE (PERCUMA) · KEMPEN (RISEV PLUS & PRO)',
   },
   title: {
     en: 'Get More 5-Star Google Reviews & Repeat Customers',
@@ -137,13 +137,13 @@ export const googleReviewsAndMarketing: Playbook = {
       },
       instructions: {
         en: [
-          'Open the Marketing tab at the bottom bar to view your Campaign overview, ready-made Campaign recipes, and active campaigns.',
+          'Open the Marketing tab (unlocked on Risev Plus RM 49/mo & Risev PRO RM 97/mo) to view your Campaign overview, ready-made Campaign recipes, and active campaigns.',
           'Tap + Create Campaign (or pick a ready-made recipe like “Bring customers back” for buyers who haven’t visited in 30 days).',
           'Set clear start and end dates so customers feel urgency to visit this week.',
           'Check Rewards redeemed and Sales with rewards at the top of the screen to see how much extra revenue each campaign brought in.',
         ],
         ms: [
-          'Buka tab Pemasaran di bar bawah untuk melihat Gambaran kempen, Resipi kempen sedia ada, dan kempen aktif anda.',
+          'Buka tab Pemasaran (dibuka pada Risev Plus RM 49/bln & Risev PRO RM 97/bln) untuk melihat Gambaran kempen, Resipi kempen sedia ada, dan kempen aktif anda.',
           'Tekan + Cipta Kempen (atau pilih cadangan sedia ada seperti "Bawa pelanggan kembali" bagi pembeli yang tiada lawatan dalam 30 hari lalu).',
           'Tetapkan tarikh mula dan tamat yang jelas supaya pelanggan berasa teruja untuk datang minggu ini.',
           'Semak Ganjaran ditebus dan Jualan dengan ganjaran di bahagian atas skrin untuk melihat hasil jualan tambahan daripada setiap kempen.',
@@ -156,6 +156,7 @@ export const googleReviewsAndMarketing: Playbook = {
             ms: '/guides/google-reviews-and-marketing/ms/02_marketing_campaigns.png',
           },
           figureNo: '02',
+          wide: true,
           caption: {
             en: 'The Marketing hub puts your campaign overview, ready-made promotion recipes, and active offers in one clean place.',
             ms: 'Pusat Pemasaran menghimpunkan gambaran kempen, resipi promosi sedia guna, dan tawaran aktif anda di satu tempat kemas.',
@@ -201,6 +202,7 @@ export const googleReviewsAndMarketing: Playbook = {
             ms: '/guides/google-reviews-and-marketing/ms/03_customers_analytics.png',
           },
           figureNo: '03',
+          wide: true,
           caption: {
             en: 'Track your growing customer database, repeat visits, and top VIP regulars at a glance.',
             ms: 'Pantau pangkalan data pelanggan anda yang semakin membesar, kunjungan berulang, dan pelanggan VIP utama.',

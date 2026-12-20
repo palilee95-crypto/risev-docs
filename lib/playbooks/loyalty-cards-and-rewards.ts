@@ -95,6 +95,7 @@ export const loyaltyCardsAndRewards: Playbook = {
             ms: '/guides/loyalty-cards-and-rewards/ms/01_loyalty_rules.png',
           },
           figureNo: '01',
+          wide: true,
           caption: {
             en: 'Loyalty Settings: manage Stamps, Points, and Product Cards in the Loyalty Engines panel, then set your stamp goal, completion reward, card expiry, and minimum spend.',
             ms: 'Tetapan Kesetiaan: urus Setem, Mata, dan Kad Produk di panel Enjin Kesetiaan, kemudian tetapkan bilangan setem, ganjaran tamat setem, tamat tempoh kad, dan belanja minimum.',
@@ -272,12 +273,12 @@ export const loyaltyCardsAndRewards: Playbook = {
       callout: {
         kind: 'tip',
         title: {
-          en: 'Coexist or go 100% Per-Item · Free = 2 Active, PRO = Unlimited',
-          ms: 'Guna Bersama atau 100% Ikut Produk · Percuma = 2 Aktif, PRO = Tanpa Had',
+          en: 'Coexist or go 100% Per-Item · Free = 1 Active · Plus & PRO = Unlimited',
+          ms: 'Guna Bersama atau 100% Ikut Produk · Percuma = 1 Aktif · Plus & PRO = Tanpa Had',
         },
         body: {
-          en: 'Want per-item stamp cards only? Simply toggle the General Stamp Card OFF at the top — your Product Stamp Cards stay live and automatically promote to the top of your customer\'s wallet card. Every Free stand includes up to 2 active Product Stamp Cards; upgrade to Risev PRO for unlimited Product Stamp Cards.',
-          ms: 'Mahu guna kad setem ikut produk sahaja? Matikan sahaja Kad Setem Umum di bahagian atas — Kad Setem Produk anda kekal aktif dan automatik dipaparkan di bahagian teratas kad pelanggan. Setiap stand Percuma merangkumi sehingga 2 Kad Setem Produk aktif; naik taraf ke Risev PRO untuk jumlah tanpa had.',
+          en: 'Want per-item stamp cards only? Simply toggle the General Stamp Card OFF at the top — your Product Stamp Cards stay live and automatically promote to the top of your customer\'s wallet card. Free accounts include up to 5 active rewards and 1 active Product Stamp Card; upgrade to Risev Plus (RM 49/mo) or Risev PRO (RM 97/mo) for unlimited rewards and unlimited Product Stamp Cards.',
+          ms: 'Mahu guna kad setem ikut produk sahaja? Matikan sahaja Kad Setem Umum di bahagian atas — Kad Setem Produk anda kekal aktif dan automatik dipaparkan di bahagian teratas kad pelanggan. Akaun Percuma merangkumi sehingga 5 ganjaran aktif dan 1 Kad Setem Produk aktif; naik taraf ke Risev Plus (RM 49/bln) atau Risev PRO (RM 97/bln) untuk ganjaran dan Kad Setem Produk tanpa had.',
         },
       },
       figures: [
@@ -367,8 +368,8 @@ export const loyaltyCardsAndRewards: Playbook = {
         ms: 'Bilakah saya patut guna Kad Setem Produk berbanding Kad Setem Umum?',
       },
       answer: {
-        en: 'Use Product Stamp Cards when you sell items at different price tiers and want separate rewards per item (e.g. 10× Baju Melayu = Free Kurta, 10× Kurta = Free Butang, 10× Butang = Free 1 Butang). Buying 3× Kurta in one receipt automatically awards +3 stamps on the Kurta card, while redeemed RM 0 free items never self-stamp. Free stands include up to 2 active Product Stamp Cards; Risev PRO unlocks unlimited cards.',
-        ms: 'Gunakan Kad Setem Produk apabila anda menjual item pada tahap harga berbeza dan mahu ganjaran berasingan bagi setiap produk (cth. 10× Baju Melayu = Percuma Kurta, 10× Kurta = Percuma Butang, 10× Butang = Percuma 1 Butang). Pembelian 3× Kurta dalam satu resit akan memberi +3 setem secara automatik pada kad Kurta, manakala item percuma RM 0 yang ditebus tidak memberi setem pada dirinya sendiri. Stand Percuma merangkumi sehingga 2 Kad Setem Produk aktif; Risev PRO membuka jumlah tanpa had.',
+        en: 'Use Product Stamp Cards when you sell items at different price tiers and want separate rewards per item (e.g. 10× Baju Melayu = Free Kurta, 10× Kurta = Free Butang, 10× Butang = Free 1 Butang). Buying 3× Kurta in one receipt automatically awards +3 stamps on the Kurta card, while redeemed RM 0 free items never self-stamp. Free accounts include 1 active Product Stamp Card; Risev Plus (RM 49/mo) and Risev PRO (RM 97/mo) unlock unlimited cards.',
+        ms: 'Gunakan Kad Setem Produk apabila anda menjual item pada tahap harga berbeza dan mahu ganjaran berasingan bagi setiap produk (cth. 10× Baju Melayu = Percuma Kurta, 10× Kurta = Percuma Butang, 10× Butang = Percuma 1 Butang). Pembelian 3× Kurta dalam satu resit akan memberi +3 setem secara automatik pada kad Kurta, manakala item percuma RM 0 yang ditebus tidak memberi setem pada dirinya sendiri. Akaun Percuma merangkumi 1 Kad Setem Produk aktif; Risev Plus (RM 49/bln) dan Risev PRO (RM 97/bln) membuka jumlah tanpa had.',
       },
     },
     {
