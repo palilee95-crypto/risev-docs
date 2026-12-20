@@ -91,12 +91,12 @@ export const dailyCounterAndPos: Playbook = {
       },
       instructions: {
         en: [
-          'Step 1 — Build the Cart (Figure 01): Open Full POS from Quick Actions (or tap an incoming NFC Request), tap Catalogue items (or scan barcodes on Risev Plus) and check Served by so staff commission is recorded accurately.',
+          'Step 1 — Build the Cart (Figure 01): Open Full POS from Quick Actions (or tap an incoming NFC Request), tap Catalogue items (or scan barcodes on Risev Plus) and check Served by so staff commission is recorded accurately. Have a large catalogue? Tap the pinned Categories button on the left of the category bar to search and jump straight to any category with item counts — and tapping any Variable-price item pops up a quick price prompt right at the counter.',
           'Step 2 — Connect Customer or Walk-in Guest: Link the customer via NFC tap, QR scan, or phone search so stamps and vouchers apply automatically. On Risev Plus & PRO, cashiers can also tap Skip · Walk-in guest for fast no-phone counter checkout.',
           'Step 3 — Complete Payment & Digital Receipt: Choose Cash, DuitNow QR, Card, Bank Transfer (or Split Payments on Plus/PRO), then tap Checkout — the customer immediately receives their stamp, points, and digital receipt.',
         ],
         ms: [
-          'Langkah 1 — Bina Troli (Rajah 01): Buka Sistem POS dari Tindakan Pantas (atau ketik Permintaan NFC masuk), pilih item Katalog (atau imbas kod bar pada Risev Plus) dan semak Dilayan oleh supaya komisen staf direkod dengan tepat.',
+          'Langkah 1 — Bina Troli (Rajah 01): Buka Sistem POS dari Tindakan Pantas (atau ketik Permintaan NFC masuk), pilih item Katalog (atau imbas kod bar pada Risev Plus) dan semak Dilayan oleh supaya komisen staf direkod dengan tepat. Mempunyai katalog besar? Ketik butang Kategori yang dipin di sebelah kiri bar kategori untuk mencari dan terus lompat ke mana-mana kategori berserta jumlah item — dan mengetik item Harga terbuka akan memaparkan tetingkap harga pantas terus di kaunter.',
           'Langkah 2 — Sambung Pelanggan atau Tetamu Walk-in: Pautkan pelanggan melalui tap NFC, imbasan QR, atau carian telefon supaya setem dan baucar digunakan secara automatik. Pada Risev Plus & PRO, juruwang juga boleh ketik Langkau · Tetamu walk-in untuk bayaran pantas tanpa nombor telefon.',
           'Langkah 3 — Selesaikan Bayaran & Resit Digital: Pilih Tunai, DuitNow QR, Kad, Pindahan Bank (atau Pecah Bayaran pada Plus/PRO), kemudian ketik Bayar — pelanggan terus menerima setem, mata, dan resit digital serta-merta.',
         ],

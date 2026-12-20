@@ -129,13 +129,13 @@ export const onlineBookingsGuide: Playbook = {
       instructions: {
         en: [
           'Open Bookings from your Home screen and switch to the Booking Page tab.',
-          'Make sure online booking is switched On and copy your shop link (for example: risev.app/b/yourshop).',
+          'Make sure online booking is switched On and copy your shop link (for example: risev.app/b/yourshop). Need to publish existing POS items online? Tap Manage bookable items and switch between Online Booking and All items to turn any product or service on in seconds.',
           'Paste this link into your Instagram bio, TikTok profile, Facebook page, Google Maps listing, and WhatsApp auto-reply.',
           'Tip: Tap your own link once to preview exactly what customers see on their phone.',
         ],
         ms: [
           'Buka Tempahan dari skrin Utama dan tukar ke tab Halaman Tempahan.',
-          'Pastikan tempahan dalam talian diaktifkan dan salin pautan kedai anda (contoh: risev.app/b/kedaiku).',
+          'Pastikan tempahan dalam talian diaktifkan dan salin pautan kedai anda (contoh: risev.app/b/kedaiku). Perlu siarkan item POS sedia ada secara dalam talian? Ketik Urus item boleh tempah dan tukar antara Tempahan Online dan Semua item untuk mengaktifkan mana-mana produk atau servis dalam beberapa saat.',
           'Tampal pautan ini di bio Instagram, profil TikTok, halaman Facebook, Google Maps, dan balasan automatik WhatsApp anda.',
           'Tip: Tekan pautan anda sendiri sekali untuk melihat paparan sebenar di telefon pelanggan.',
         ],
@@ -307,8 +307,8 @@ export const onlineBookingsGuide: Playbook = {
     {
       number: '05',
       title: {
-        en: 'Set Up Door-to-Door & Mobile Services with Area Transport Fees',
-        ms: 'Tetapkan Servis Bergerak & Ke Rumah dengan Caj Pengangkutan Kawasan',
+        en: 'Set Up Door-to-Door Services & Retail Delivery / Postage Zones',
+        ms: 'Tetapkan Servis Ke Rumah & Zon Penghantaran / Pos Runcit',
       },
       duration: { en: '3 minutes', ms: '3 minit' },
       path: {
@@ -316,21 +316,21 @@ export const onlineBookingsGuide: Playbook = {
         ms: 'Tempahan → Halaman Tempahan → Kawasan Servis & Pengangkutan',
       },
       intro: {
-        en: 'Run a mobile car wash, detailing crew, aircond service, home cleaning, home barber, makeup artist, or confinement care? Set your coverage areas and flat transport fees once, then let customers choose At Store or At Your Location right at checkout.',
-        ms: 'Menjalankan servis cuci kereta bergerak, aircond, pembersihan rumah, gunting rambut ke rumah, jurusolek, atau penjagaan berpantang? Tetapkan kawasan liputan dan caj pengangkutan tetap sekali sahaja, kemudian biarkan pelanggan pilih Di Kedai atau Di Lokasi Anda semasa menempah.',
+        en: 'Run a mobile car wash, aircond service, home barber, makeup artist — or sell retail products like perfumes, cakes, or pet supplies with delivery or postage? Set your coverage zones and flat fees once, then let customers choose At Store / Self-Pickup or Delivery right at checkout.',
+        ms: 'Menjalankan servis cuci kereta bergerak, aircond, gunting rambut ke rumah, jurusolek — atau menjual produk runcit seperti minyak wangi, kek, atau barangan haiwan peliharaan dengan penghantaran atau pos? Tetapkan zon liputan dan kadar caj tetap sekali sahaja, kemudian biarkan pelanggan pilih Di Kedai / Ambil Sendiri atau Penghantaran semasa pengesahan pesanan.',
       },
       instructions: {
         en: [
           'Open Bookings → Booking Page and expand Service Areas & Transport.',
-          'Switch on Charge transport fee by area and add your coverage areas or distance tiers (for example: Shah Alam / Subang — RM15, PJ / Damansara — RM25, KL / Ampang — RM35). You can also tap Use sample tiers to fill 3 distance tiers in one tap, then press Save Service Areas.',
-          'Next, open Catalogue, edit any mobile service, expand Online Booking & Staff (make sure Bookable online is switched on), and pick Location: choose At Customer Location (door-to-door only) or Store or Customer Location (lets customers choose walk-in or home service at checkout).',
-          'At checkout, customers booking at their location must pick their Service Area and enter their full Service Address. Risev adds the transport fee once per booking (even if they book multiple services) and verifies the fee on the server.',
+          'Switch on Charge transport fee by area and add your coverage areas, postage zones, or distance tiers (for example: Shah Alam / Subang — RM15, Semenanjung Postage — RM8, Sabah & Sarawak — RM15). You can also tap Use sample tiers to fill 3 distance tiers in one tap, then press Save Service Areas.',
+          'Next, open Catalogue, edit any service or retail product, expand Online Booking & Staff (or Online Booking & Rules for products), make sure Bookable online is switched on, and pick Location: choose At Customer Location (delivery / door-to-door only) or Store or Customer Location (lets customers choose Self-Pickup / At Store or Delivery / At Your Location at checkout).',
+          'At checkout, customers choosing delivery or home service must pick their area/zone and enter their full address. Risev adds the fee once per order (even if they order multiple items) and verifies the fee on the server.',
         ],
         ms: [
           'Buka Tempahan → Halaman Tempahan dan kembangkan bahagian Kawasan Servis & Pengangkutan.',
-          'Aktifkan Caj pengangkutan ikut kawasan dan masukkan kawasan liputan atau tahap jarak (contoh: Shah Alam / Subang — RM15, PJ / Damansara — RM25, KL / Ampang — RM35). Anda juga boleh tekan Guna contoh jarak untuk isi 3 tahap jarak terus, kemudian tekan Simpan Kawasan Servis.',
-          'Seterusnya, buka Katalog, sunting mana-mana servis bergerak, kembangkan Tempahan Dalam Talian & Staf (pastikan Boleh ditempah dalam talian diaktifkan), dan pilih Lokasi: pilih At Customer Location (ke rumah sahaja) atau Store or Customer Location (pelanggan boleh pilih di kedai atau di lokasi mereka semasa tempahan).',
-          'Semasa pengesahan tempahan, pelanggan yang memilih ke rumah wajib memilih Kawasan Servis dan mengisi Alamat Servis penuh. Risev menambah caj pengangkutan sekali sahaja bagi setiap tempahan (walaupun lebih daripada satu servis dipilih) dan mengesahkan jumlah di pelayan.',
+          'Aktifkan Caj pengangkutan ikut kawasan dan masukkan kawasan liputan, zon pos, atau tahap jarak (contoh: Shah Alam / Subang — RM15, Pos Semenanjung — RM8, Sabah & Sarawak — RM15). Anda juga boleh tekan Guna contoh jarak untuk isi 3 tahap jarak terus, kemudian tekan Simpan Kawasan Servis.',
+          'Seterusnya, buka Katalog, sunting mana-mana servis atau produk runcit, kembangkan Tempahan Dalam Talian & Staf (atau Tempahan Dalam Talian & Peraturan untuk produk), pastikan Boleh ditempah dalam talian diaktifkan, dan pilih Lokasi: pilih At Customer Location (penghantaran / ke rumah sahaja) atau Store or Customer Location (pelanggan boleh pilih Ambil Sendiri / Di Kedai atau Penghantaran / Di Lokasi Anda semasa pengesahan pesanan).',
+          'Semasa pengesahan pesanan, pelanggan yang memilih penghantaran atau ke rumah wajib memilih kawasan/zon dan mengisi alamat penuh. Risev menambah caj sekali sahaja bagi setiap pesanan (walaupun lebih daripada satu item dipilih) dan mengesahkan jumlah di pelayan.',
         ],
       },
       callout: {

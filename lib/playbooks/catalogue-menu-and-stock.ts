@@ -168,12 +168,14 @@ export const catalogueMenuAndStock: Playbook = {
         en: [
           'Tap the yellow + Add Item button to open Add to Catalogue (Figure 03A). Risev highlights Recommended for you types based on your business category (e.g. Product, Service, and Add-on) and lists Other item types below (Court & Facility, Dining Table, Auto & Workshop, Event & Catering, Class & Session, or Room & Stay).',
           'On the New Product / New Service sheet (Figure 03B), tap Add photo to upload a real image, enter the item name, Selling price (RM), and optional Cost price (RM) to unlock live profit margins, COGS tracking, and stock valuation — then tap Category to pick or create a category.',
+          'Need to key in the price at checkout (for example: live fish, fresh produce by weight, or custom repairs)? Switch on Variable price instead of entering a fixed selling price. Variable-price items stay POS-only so cashiers type the exact selling price when ringing up while Risev still tracks cost and stock automatically.',
           'Use the Product settings / Service settings rows below to configure Options & Sizes (with optional per-option cost overrides), Add-ons & Extras, Track Stock, Online Booking & Rules (or Online Booking & Staff for services), and Description & Visibility.',
           'Tap Save & Add More to enter several items quickly in a row, or tap Save Product / Save Service when done.',
         ],
         ms: [
           'Ketik butang kuning + Tambah Item untuk membuka Tambah ke Katalog (Rajah 03A). Risev menonjolkan pilihan Disyorkan untuk anda mengikut kategori perniagaan anda (cth. Produk, Servis, dan Tambahan) serta menyenaraikan Jenis item lain di bawah (Gelanggang & Fasiliti, Meja Makan, Auto & Bengkel, Acara & Katering, Kelas & Sesi, atau Bilik & Penginapan).',
           'Pada skrin Produk Baharu / Servis Baharu (Rajah 03B), ketik Tambah foto untuk muat naik foto sebenar, masukkan nama item, Harga jualan (RM), dan Harga kos (RM) pilihan untuk mengaktifkan margin untung langsung, pemantauan COGS, dan penilaian stok — kemudian ketik Kategori untuk memilih atau mencipta kategori.',
+          'Perlu masukkan harga secara manual semasa bayaran (contohnya: haiwan peliharaan/ikan hidup, barang timbang, atau kerja baiki khusus)? Aktifkan suis Harga terbuka tanpa menetapkan harga jualan tetap. Item harga terbuka hanya muncul di POS supaya juruwang boleh menaip harga jualan sebenar di kaunter sambil Risev kekal merekod kos dan menolak stok secara automatik.',
           'Gunakan baris Tetapan produk / Tetapan servis di bawah untuk menetapkan Pilihan & Saiz (termasuk kos pilihan bagi setiap varian), Tambahan & Ekstra, Jejak Stok, Tempahan Dalam Talian & Peraturan (atau Tempahan Dalam Talian & Staf untuk servis), dan Penerangan & Keterlihatan.',
           'Ketik Simpan & Tambah Lagi untuk memasukkan beberapa item secara pantas berturut-turut, atau ketik Simpan Produk / Simpan Servis apabila selesai.',
         ],
