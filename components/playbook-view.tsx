@@ -1203,7 +1203,7 @@ export function PlaybookView({ playbook, locale }: { playbook: Playbook; locale:
               background: c.surface,
               borderRadius: 18,
               padding: 14,
-              maxWidth: 420,
+              maxWidth: zoomFig.wide ? 1040 : 420,
               width: '100%',
               maxHeight: '92vh',
               display: 'flex',

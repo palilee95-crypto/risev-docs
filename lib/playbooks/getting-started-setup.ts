@@ -95,21 +95,21 @@ export const gettingStartedSetup: Playbook = {
       },
       duration: { en: '~1 min', ms: '~1 minit' },
       path: {
-        en: 'Bottom menu → Home',
-        ms: 'Menu bawah → Utama',
+        en: 'Dashboard (Home) · Desktop Bento Workspace or Mobile Home',
+        ms: 'Papan Pemuka (Utama) · Ruang Kerja Bento Desktop atau Mudah Alih',
       },
       instructions: {
         en: [
-          'Monthly Overview (Figure 01) tracks your store\'s sales for the current month and your progress toward your monthly sales goal.',
-          'Customer Quota shows how many lifetime customers you have registered and how many slots remain (your stand quota never expires).',
-          'Quick Actions give you 1-tap shortcuts to Bookings, Rewards, Customers, POS System, and NFC Requests.',
-          'Stamp Requests (Live) shows incoming customer taps in real time so your cashier can approve stamps with one tap.',
+          'Sales Overview & Sales Trend (Figure 01) track your monthly revenue, daily/monthly bar chart, and live progress toward your monthly sales goal.',
+          'Customer Quota shows how many lifetime customers you have registered, remaining slots, and a one-tap Upgrade Plan shortcut.',
+          'Quick Actions give you 1-tap shortcuts to Bookings, Rewards, Customers, POS System, NFC Requests, and Marketing, while Customer Health & Recent Customers track new vs repeat visitors.',
+          'Stamp Requests (Live) at the bottom shows incoming customer taps in real time so your cashier can approve stamps with one tap.',
         ],
         ms: [
-          'Ringkasan Bulanan (Rajah 01) menjejak jumlah jualan kedai bulan ini serta kemajuan ke arah sasaran jualan bulanan anda.',
-          'Kuota Pelanggan memaparkan bilangan pelanggan yang sudah berdaftar dan baki slot tersedia (kuota stand anda tidak pernah tamat tempoh).',
-          'Tindakan Pantas memberi pintasan 1-ketik ke Tempahan, Ganjaran, Pelanggan, Sistem POS, dan Permintaan NFC.',
-          'Permintaan Setem (Langsung) memaparkan tap pelanggan yang masuk secara masa nyata supaya juruwang boleh meluluskan setem dengan satu ketikan.',
+          'Ringkasan Jualan & Trend Jualan (Rajah 01) menjejak hasil bulanan, carta bar harian/bulanan, dan kemajuan langsung ke arah sasaran jualan bulanan anda.',
+          'Kuota Pelanggan memaparkan bilangan pelanggan seumur hidup yang berdaftar, baki slot tersedia, dan pintasan satu ketikan untuk Naik Taraf Pelan.',
+          'Tindakan Pantas memberi pintasan 1-ketik ke Tempahan, Ganjaran, Pelanggan, Sistem POS, Permintaan NFC, dan Pemasaran, manakala Kesihatan Pelanggan & Pelanggan Terkini memantau pelanggan baharu vs berulang.',
+          'Permintaan Setem (Langsung) di bahagian bawah memaparkan tap pelanggan yang masuk secara masa nyata supaya juruwang boleh meluluskan setem dengan satu ketikan.',
         ],
       },
       figures: [
@@ -119,13 +119,14 @@ export const gettingStartedSetup: Playbook = {
             ms: '/guides/getting-started-setup/ms/01_home_dashboard.png',
           },
           figureNo: '01',
+          wide: true,
           caption: {
-            en: 'Merchant Home screen: sales overview, lifetime customer quota, quick action shortcuts, and live Stamp Requests.',
-            ms: 'Skrin Utama Peniaga: ringkasan jualan, kuota pelanggan seumur hidup, pintasan pantas, dan Permintaan Setem langsung.',
+            en: 'Merchant Bento Dashboard: live sales overview, sales trend chart, quick actions, lifetime customer quota, recent customers, and live Stamp Requests.',
+            ms: 'Papan Pemuka Bento Peniaga: ringkasan jualan langsung, carta trend jualan, tindakan pantas, kuota pelanggan seumur hidup, pelanggan terkini, dan Permintaan Setem langsung.',
           },
           alt: {
-            en: 'Risev Merchant Home dashboard on mobile',
-            ms: 'Skrin Utama Peniaga Risev pada telefon mudah alih',
+            en: 'Risev Merchant Bento Dashboard',
+            ms: 'Papan Pemuka Bento Peniaga Risev',
           },
         },
       ],
@@ -162,9 +163,10 @@ export const gettingStartedSetup: Playbook = {
             ms: '/guides/getting-started-setup/ms/02_profile_hub.png',
           },
           figureNo: '02',
+          wide: true,
           caption: {
-            en: 'Store Settings (Profile): manage branches, staff, bookings, catalogue, rewards, tap alerts, and switch language.',
-            ms: 'Tetapan Kedai (Profil): urus cawangan, staf, tempahan, katalog, ganjaran, notifikasi tap, dan tukar bahasa.',
+            en: 'Store Settings (Profile): manage your subscription plan, branches, staff, bookings, catalogue, rewards, tap alerts, and switch language (EN / BM / 中文).',
+            ms: 'Tetapan Kedai (Profil): urus pelan langganan, cawangan, staf, tempahan, katalog, ganjaran, notifikasi tap, dan tukar bahasa (BM / EN / 中文).',
           },
           alt: {
             en: 'Risev Store Settings profile hub',

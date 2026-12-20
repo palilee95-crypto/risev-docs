@@ -91,16 +91,14 @@ export const dailyCounterAndPos: Playbook = {
       },
       instructions: {
         en: [
-          'Invite every customer at payment: "Tap your phone on the yellow stand to collect your free stamps!"',
-          'When their request pops up on your counter screen, use Quick Bill for a 3-second approval (just key in total RM and pick Served by), OR switch to Full POS (Figure 01) to tap specific Catalogue items and apply vouchers.',
-          'Always check three lines before pressing Checkout: total RM, Stamps (+1), and Served by (pick the staff who served them so commission is tracked).',
-          'Tap Checkout — the customer immediately receives their stamp, points, and digital receipt.',
+          'Step 1 — Build the Cart (Figure 01): Open Full POS from Quick Actions (or tap an incoming NFC Request), tap Catalogue items (or scan barcodes on Risev Plus) and check Served by so staff commission is recorded accurately.',
+          'Step 2 — Connect Customer or Walk-in Guest: Link the customer via NFC tap, QR scan, or phone search so stamps and vouchers apply automatically. On Risev Plus & PRO, cashiers can also tap Skip · Walk-in guest for fast no-phone counter checkout.',
+          'Step 3 — Complete Payment & Digital Receipt: Choose Cash, DuitNow QR, Card, Bank Transfer (or Split Payments on Plus/PRO), then tap Checkout — the customer immediately receives their stamp, points, and digital receipt.',
         ],
         ms: [
-          'Pelawa setiap pelanggan semasa membayar: "Boleh tap telefon di stand kuning ini untuk kumpul setem percuma!"',
-          'Apabila permintaan mereka muncul di skrin kaunter, guna Bayaran Pantas untuk kelulusan 3 saat (hanya masukkan jumlah RM dan pilih Dilayan oleh), ATAU buka Sistem POS (Rajah 01) untuk memilih item Katalog dan baucar.',
-          'Sentiasa semak tiga perkara sebelum menekan Bayar: jumlah RM, Setem (+1), dan Dilayan oleh (pilih nama staf yang melayan supaya komisen direkod).',
-          'Ketik Bayar — pelanggan terus menerima setem, mata, dan resit digital serta-merta.',
+          'Langkah 1 — Bina Troli (Rajah 01): Buka Sistem POS dari Tindakan Pantas (atau ketik Permintaan NFC masuk), pilih item Katalog (atau imbas kod bar pada Risev Plus) dan semak Dilayan oleh supaya komisen staf direkod dengan tepat.',
+          'Langkah 2 — Sambung Pelanggan atau Tetamu Walk-in: Pautkan pelanggan melalui tap NFC, imbasan QR, atau carian telefon supaya setem dan baucar digunakan secara automatik. Pada Risev Plus & PRO, juruwang juga boleh ketik Langkau · Tetamu walk-in untuk bayaran pantas tanpa nombor telefon.',
+          'Langkah 3 — Selesaikan Bayaran & Resit Digital: Pilih Tunai, DuitNow QR, Kad, Pindahan Bank (atau Pecah Bayaran pada Plus/PRO), kemudian ketik Bayar — pelanggan terus menerima setem, mata, dan resit digital serta-merta.',
         ],
       },
       figures: [
@@ -110,13 +108,14 @@ export const dailyCounterAndPos: Playbook = {
             ms: '/guides/pos-nfc-and-void-sales/ms/01_pos_checkout.png',
           },
           figureNo: '01',
+          wide: true,
           caption: {
-            en: 'Full POS screen: add catalogue items or an unlisted RM amount, check Stamps and Served by, then tap Checkout.',
-            ms: 'Skrin Sistem POS: pilih item katalog atau jumlah RM tersuai, semak Setem dan Dilayan oleh, kemudian ketik Bayar.',
+            en: 'Full POS workspace: browse categorized items, search or scan barcodes, track Served by staff, and tap Checkout to advance to the Customer & Payment steps.',
+            ms: 'Ruang kerja Sistem POS: layari item mengikut kategori, cari atau imbas kod bar, semak staf Dilayan oleh, dan ketik Bayar untuk ke langkah Pelanggan & Bayaran.',
           },
           alt: {
-            en: 'Risev Full POS screen showing voucher, stamps, served by, and checkout',
-            ms: 'Skrin Sistem POS Risev memaparkan baucar, setem, dilayan oleh, dan bayar',
+            en: 'Risev Full POS screen showing catalogue items, current order, served by, and checkout',
+            ms: 'Skrin Sistem POS Risev memaparkan item katalog, pesanan semasa, dilayan oleh, dan bayar',
           },
         },
       ],
@@ -295,28 +294,30 @@ export const dailyCounterAndPos: Playbook = {
             ms: '/guides/pos-nfc-and-void-sales/ms/08_pos_settings_hub.png',
           },
           figureNo: '05A',
+          wide: true,
           caption: {
-            en: 'Manage POS → Settings tab: configure store-wide Cash Register, Tax & Charges (SST / Service Charge), and Order Types (ticket presets) in one place.',
-            ms: 'Urus POS → tab Tetapan: urus Daftar Tunai, Cukai & Caj (SST / Caj Perkhidmatan), dan Jenis Pesanan (pratetap tiket) untuk seluruh kedai di satu tempat.',
+            en: 'Manage POS hub: configure Catalogue, Stock, Cash Register, Tax & Charges (Plus), Order Types, Thermal Printers (Plus), Table QR & KDS (PRO) from one clean workspace.',
+            ms: 'Hab Urus POS: urus Katalog, Stok, Daftar Tunai, Cukai & Caj (Plus), Jenis Pesanan, Pencetak Terma (Plus), QR Meja & KDS (PRO) dalam satu ruang kerja kemas.',
           },
           alt: {
-            en: 'Risev Manage POS Settings tab showing Cash Register, Tax and Charges, and Order Types rows',
-            ms: 'Tab Tetapan Urus POS Risev memaparkan baris Daftar Tunai, Cukai dan Caj, serta Jenis Pesanan',
+            en: 'Risev Manage POS hub showing Catalogue, Settings, and Devices tabs',
+            ms: 'Hab Urus POS Risev memaparkan tab Katalog, Tetapan, dan Peranti',
           },
         },
         {
           src: {
-            en: '/guides/pos-nfc-and-void-sales/en/05_cash_register_close.png',
-            ms: '/guides/pos-nfc-and-void-sales/ms/05_cash_register_close.png',
+            en: '/guides/pos-nfc-and-void-sales/en/05_register_shifts_bento.png',
+            ms: '/guides/pos-nfc-and-void-sales/ms/05_register_shifts_bento.png',
           },
           figureNo: '05B',
+          wide: true,
           caption: {
-            en: 'Closing Day modal: automatic Expected Cash summary, MYR Denomination Counter, live balanced status, and Save Z-Report.',
-            ms: 'Skrin Tutup Hari: ringkasan Tunai Dijangka automatik, Kira Wang MYR, status laci seimbang langsung, dan Simpan Laporan Z.',
+            en: 'Cash Register Report (Customers → Reports → Cash Register): live Bento KPI cards for Net Sales, Shifts, Petty Cash Out, and Net Variance with detailed shift audit rows.',
+            ms: 'Laporan Daftar Tunai (Pelanggan → Laporan → Daftar Tunai): kad KPI Bento langsung untuk Jualan Bersih, Syif, Duit Runcit Keluar, dan Jumlah Beza bersama senarai audit syif.',
           },
           alt: {
-            en: 'Risev Close Shift and Reconcile modal showing expected cash, petty cash out, MYR counter, and drawer balanced status',
-            ms: 'Skrin Tutup Syif dan Kira Tunai Risev memaparkan tunai dijangka, duit runcit keluar, kira wang MYR, dan status laci seimbang',
+            en: 'Risev Register Shifts Bento KPI report showing Net Sales, Shifts, Petty Cash Out, and Net Variance',
+            ms: 'Laporan KPI Bento Syif Daftar Tunai Risev memaparkan Jualan Bersih, Syif, Duit Runcit Keluar, dan Varians Bersih',
           },
         },
       ],
@@ -404,9 +405,11 @@ export const dailyCounterAndPos: Playbook = {
       ],
       notes: {
         en: [
+          { lead: 'Plan availability:', text: 'Cash Tendered & Change works on all plans. Split Payments is unlocked on Risev Plus (RM 49/mo) & Risev PRO (RM 97/mo).' },
           { lead: 'Shortfall protection:', text: 'Risev blocks checkout if split legs do not add up to the bill total or if Cash Tendered is less than the cash amount due.' },
         ],
         ms: [
+          { lead: 'Kelayakan pelan:', text: 'Tunai Diterima & Baki berfungsi pada semua pelan. Pecah Bayaran dibuka pada Risev Plus (RM 49/bln) & Risev PRO (RM 97/bln).' },
           { lead: 'Perlindungan ralat jumlah:', text: 'Risev menyekat bayaran jika jumlah pecahan tidak sepadan dengan jumlah bil atau jika Tunai Diterima kurang daripada jumlah tunai yang perlu dibayar.' },
         ],
       },
@@ -421,6 +424,10 @@ export const dailyCounterAndPos: Playbook = {
       path: {
         en: 'POS → Save / Tickets (N) · Profile → POS Management → Settings tab → Tax & Charges / Order Types',
         ms: 'POS → Simpan / Tiket (N) · Profil → Pengurusan POS → tab Tetapan → Cukai & Caj / Jenis Pesanan',
+      },
+      intro: {
+        en: 'Open Tickets and POS Tax/SST & Service Charge are unlocked on Risev Plus (RM 49/mo) and Risev PRO (RM 97/mo). Park dine-in tables or car wash bays across devices and optionally calculate SST & Service Charge automatically.',
+        ms: 'Tiket Terbuka dan Cukai/SST & Caj Perkhidmatan POS dibuka pada Risev Plus (RM 49/bln) dan Risev PRO (RM 97/bln). Simpan pesanan meja makan atau bay cuci kereta merentas peranti dan kira SST & Caj Perkhidmatan secara automatik jika perlu.',
       },
       instructions: {
         en: [
@@ -505,8 +512,8 @@ export const dailyCounterAndPos: Playbook = {
         ms: 'Profil → Pengurusan POS (atau Menu Sisi → Pengurusan POS) → tab Peranti → Pencetak & Laci Tunai · ATAU ketik cip Pencetak di dalam POS / Pratonton Resit',
       },
       intro: {
-        en: 'Printer settings save locally on each counter device (so your front counter 80mm USB printer and mobile 58mm Bluetooth printer each keep their own settings) and are accessible to both owners and counter cashiers.',
-        ms: 'Tetapan pencetak disimpan pada setiap peranti kaunter secara berasingan (supaya pencetak USB 80mm di kaunter depan dan pencetak Bluetooth 58mm mudah alih mengekalkan tetapan masing-masing) dan boleh diakses oleh pemilik serta juruwang.',
+        en: 'Thermal Receipt Printing & RJ11 Cash Drawer Kick are unlocked on Risev Plus (RM 49/mo) and Risev PRO (RM 97/mo). Printer settings save locally on each counter device (so your front counter 80mm USB printer and mobile 58mm Bluetooth printer each keep their own settings) and are accessible to both owners and counter cashiers.',
+        ms: 'Cetakan Resit Terma & Buka Laci Tunai RJ11 dibuka pada Risev Plus (RM 49/bln) dan Risev PRO (RM 97/bln). Tetapan pencetak disimpan pada setiap peranti kaunter secara berasingan (supaya pencetak USB 80mm di kaunter depan dan pencetak Bluetooth 58mm mudah alih mengekalkan tetapan masing-masing) dan boleh diakses oleh pemilik serta juruwang.',
       },
       instructions: {
         en: [

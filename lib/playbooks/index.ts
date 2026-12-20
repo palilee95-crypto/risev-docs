@@ -10,7 +10,7 @@ import { googleReviewsAndMarketing } from './google-reviews-and-marketing';
 import { branchesQuotaAndPro } from './branches-quota-and-pro';
 import { staffCommissionBarbershop } from './staff-commission-barbershop';
 import { bookingPaymentQrAndDeposits } from './booking-payment-qr-and-deposits';
-import { freeVsProBenefits } from './free-vs-pro-benefits';
+import { plansAndPricing } from './plans-and-pricing';
 import { cogsProfitAndSalesReports } from './cogs-profit-and-sales-reports';
 import { customersAndReports } from './customers-and-reports';
 import { kitchenDisplayKds } from './kitchen-display-kds';
@@ -34,7 +34,7 @@ export const BONUS_PLAYBOOKS: Playbook[] = [
   kitchenDisplayKds,
   customersAndReports,
   cogsProfitAndSalesReports,
-  freeVsProBenefits,
+  plansAndPricing,
   bookingPaymentQrAndDeposits,
   staffCommissionBarbershop,
 ];

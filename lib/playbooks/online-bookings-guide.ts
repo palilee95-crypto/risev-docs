@@ -123,8 +123,8 @@ export const onlineBookingsGuide: Playbook = {
         ms: 'Utama → Tempahan → Halaman Tempahan',
       },
       intro: {
-        en: 'Every Risev shop automatically gets its own clean mobile booking page showing your cover photo, opening hours, Google rating, vouchers, and bookable items — no app download required for customers.',
-        ms: 'Setiap kedai Risev mendapat halaman tempahan mudah alih sendiri yang memaparkan gambar kedai, waktu operasi, rating Google, baucar, dan senarai tempahan — pelanggan tidak perlu muat turun aplikasi.',
+        en: 'Every Risev shop automatically gets a clean, redesigned mobile booking storefront showing your cover photo, opening hours, Google rating, VIP loyalty card, and categorized menu/services — no app download required for customers (up to 30 bookings/month on Free; Unlimited on Risev Plus & PRO).',
+        ms: 'Setiap kedai Risev mendapat halaman tempahan mudah alih rekaan baharu yang memaparkan gambar kedai, waktu operasi, rating Google, kad kesetiaan VIP, dan menu/servis mengikut kategori — pelanggan tidak perlu muat turun aplikasi (sehingga 30 tempahan/bulan pada Percuma; Tanpa Had pada Risev Plus & PRO).',
       },
       instructions: {
         en: [
@@ -192,9 +192,10 @@ export const onlineBookingsGuide: Playbook = {
             ms: '/guides/online-bookings-stays-courts/ms/02_bookings_console.png',
           },
           figureNo: '02',
+          wide: true,
           caption: {
-            en: 'The Bookings console lists today’s arrivals, amounts, and status pills in one place.',
-            ms: 'Konsol Tempahan menyenaraikan ketibaan hari ini, jumlah bayaran, dan status tempahan di satu tempat.',
+            en: 'Desktop Bookings Split View: Today’s gold KPI hero, monthly calendar, day agenda, Recent Appointments, and docked New Booking panel side by side.',
+            ms: 'Paparan Belah Tempahan Desktop: kad KPI emas Hari Ini, kalendar bulanan, agenda harian, Tempahan Terkini, dan panel Tempahan Baharu sebelah-menyebelah.',
           },
           alt: {
             en: 'Risev Merchant Bookings Console',
@@ -559,8 +560,8 @@ export const onlineBookingsGuide: Playbook = {
         ms: 'Adakah had bagi bilangan tempahan yang boleh saya terima?',
       },
       answer: {
-        en: 'You can try online bookings right away on your shop account, and upgrading to Risev PRO unlocks unlimited online bookings every month.',
-        ms: 'Anda boleh cuba tempahan dalam talian terus pada akaun kedai anda, dan naik taraf ke Risev PRO membuka tempahan dalam talian tanpa had setiap bulan.',
+        en: 'Free accounts include up to 30 online bookings per month so you can start accepting bookings immediately. Upgrading to Risev Plus (RM 49/mo) or Risev PRO (RM 97/mo) unlocks unlimited online bookings every month.',
+        ms: 'Akaun Percuma disertakan sehingga 30 tempahan dalam talian setiap bulan supaya anda boleh mula menerima tempahan serta-merta. Naik taraf ke Risev Plus (RM 49/bln) atau Risev PRO (RM 97/bln) membuka tempahan dalam talian tanpa had setiap bulan.',
       },
     },
     {
