@@ -12,8 +12,8 @@ export const customersAndReports: Playbook = {
     ms: 'PELANGGAN & LAPORAN · DIREKTORI CRM · TINDAKAN PENGEKALAN · 6 LAPORAN · PUSAT EKSPORT',
   },
   badge: {
-    en: 'INCLUDED FREE ON ALL PLANS · REAL-TIME CUSTOMER INSIGHTS',
-    ms: 'PERCUMA UNTUK SEMUA PELAN · ANALITIK PELANGGAN MASA NYATA',
+    en: 'FREE (30-DAY) · PLUS & PRO (FULL HISTORY & EXCEL)',
+    ms: 'PERCUMA (30 HARI) · PLUS & PRO (REKOD PENUH & EXCEL)',
   },
   title: {
     en: 'Understand Your Customers, Follow Up & Read All 6 Reports',
@@ -152,13 +152,14 @@ export const customersAndReports: Playbook = {
             ms: '/guides/customers-and-reports/ms/01_customers_overview.png',
           },
           figureNo: '01',
+          wide: true,
           caption: {
-            en: 'Customers → Overview: branch and period filters, Your customers summary card with New vs Returning split, Manage customers → shortcut, and interactive Visit Trend chart.',
-            ms: 'Pelanggan → Ringkasan: penapis cawangan dan tempoh, kad ringkasan Pelanggan anda dengan pecahan Baharu vs Kembali, pintasan Urus pelanggan →, dan carta Trend Lawatan interaktif.',
+            en: 'Customers → Overview: branch and period filters, Your customers KPI bar (Customers Visited, New, Returning), interactive Visit Trend chart, Bring customers back card, Smart Booking, and Recent Transactions.',
+            ms: 'Pelanggan → Ringkasan: penapis cawangan dan tempoh, bar KPI Pelanggan anda (Pelanggan Hadir, Baharu, Kembali), carta Trend Lawatan interaktif, kad Bawa pelanggan kembali, Tempahan Pintar, dan Transaksi Terkini.',
           },
           alt: {
-            en: 'Risev Customers Overview screen showing branch and period filters, 6 customers visited with 100% returning split, Manage customers button, and Visit Trend line chart',
-            ms: 'Skrin Ringkasan Pelanggan Risev memaparkan penapis cawangan dan tempoh, 6 pelanggan melawat dengan 100% kembali, butang Urus pelanggan, dan carta Trend Lawatan',
+            en: 'Risev Customers Overview desktop Bento screen showing 10 customers visited (5 new, 5 returning), interactive Visit Trend chart, Bring customers back highlight card, Smart Booking, and Recent Transactions',
+            ms: 'Skrin Bento desktop Ringkasan Pelanggan Risev memaparkan 10 pelanggan hadir (5 baharu, 5 kembali), carta Trend Lawatan interaktif, kad Bawa pelanggan kembali, Tempahan Pintar, dan Transaksi Terkini',
           },
         },
       ],
@@ -210,13 +211,14 @@ export const customersAndReports: Playbook = {
             ms: '/guides/customers-and-reports/ms/02_customers_actions.png',
           },
           figureNo: '02',
+          wide: true,
           caption: {
             en: 'Customers → Actions: ready-made retention audiences (Bring customers back, Customers near reward, Not rebooked yet, Upcoming birthdays) plus quick tools and report links.',
             ms: 'Pelanggan → Tindakan: audiens pengekalan siap sedia (panggil balik, hampir ganjaran, belum tempah semula, hari lahir akan datang) serta pautan alatan dan laporan.',
           },
           alt: {
-            en: 'Risev Customers Actions screen listing Recommended for you cards including Customers near reward with 4 customers ready to message',
-            ms: 'Skrin Tindakan Pelanggan Risev memaparkan kad Disyorkan untuk anda termasuk 4 pelanggan yang hampir menerima ganjaran',
+            en: 'Risev Customers Actions desktop screen listing Recommended for you cards including Bring customers back (11 customers) and Customers near reward (1 customer)',
+            ms: 'Skrin desktop Tindakan Pelanggan Risev memaparkan kad Disyorkan untuk anda termasuk Bawa pelanggan kembali (11 pelanggan) dan Pelanggan hampir ganjaran (1 pelanggan)',
           },
         },
       ],
@@ -581,8 +583,8 @@ export const customersAndReports: Playbook = {
           ms: 'Mahu lajur COGS & Untung Kasar penuh dalam Laporan Jualan?',
         },
         body: {
-          en: 'Enter optional Cost prices on your Catalogue items first, then export Sales Report from Export Hub. Read our step-by-step COGS, Gross Profit & Sales Report guide at https://docs.risev.app/docs/guides/cogs-profit-and-sales-reports.',
-          ms: 'Masukkan Harga kos pilihan pada item Katalog anda terlebih dahulu, kemudian eksport Laporan Jualan daripada Pusat Eksport. Baca panduan langkah demi langkah kami di https://docs.risev.app/ms/docs/guides/cogs-profit-and-sales-reports.',
+          en: 'Free accounts include 30-day live analytics and your full Customer Directory. Risev Plus (RM 49/mo) unlocks full historical reports and Sales Report (.xlsx) exports; Risev PRO (RM 97/mo) adds COGS & Gross Profit columns plus Staff Payroll & Commission exports. Read our COGS & Profit guide at https://docs.risev.app/docs/guides/cogs-profit-and-sales-reports.',
+          ms: 'Akaun Percuma merangkumi analitik langsung 30 hari serta Direktori Pelanggan penuh. Risev Plus (RM 49/bln) membuka rekod laporan penuh serta eksport Laporan Jualan (.xlsx); Risev PRO (RM 97/bln) menambah lajur COGS & Untung Kasar serta eksport Gaji & Komisen Staf. Baca panduan COGS & Untung kami di https://docs.risev.app/ms/docs/guides/cogs-profit-and-sales-reports.',
         },
       },
     },

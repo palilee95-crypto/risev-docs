@@ -12,8 +12,8 @@ export const bookingPaymentQrAndDeposits: Playbook = {
     ms: 'PANDUAN PENIAGA · DEPOSIT TEMPAHAN · PANDUAN BERGAMBAR',
   },
   badge: {
-    en: 'DUITNOW QR · RECEIPT UPLOAD & VERIFY',
-    ms: 'DUITNOW QR · MUAT NAIK & SAHKAN RESIT',
+    en: 'RISEV PLUS & PRO · DUITNOW QR · RECEIPT VERIFY',
+    ms: 'RISEV PLUS & PRO · DUITNOW QR · SAHKAN RESIT',
   },
   title: {
     en: 'Collect Booking Deposits with DuitNow QR & Receipt Verification',
@@ -95,8 +95,8 @@ export const bookingPaymentQrAndDeposits: Playbook = {
         ms: 'Utama → Tempahan → Halaman Tempahan → Deposit Payment QR & Bank Details',
       },
       intro: {
-        en: 'Set up your store-wide payment instructions once under Booking Page. Multi-outlet businesses can optionally upload a separate QR and bank account per outlet under Branches, and individual services or bookable products can override the deposit rule in Catalogue.',
-        ms: 'Tetapkan arahan bayaran kedai anda sekali sahaja di bawah Halaman Tempahan. Perniagaan berbilang cawangan boleh memuat naik QR dan akaun bank berasingan bagi setiap cawangan di bahagian Cawangan, dan setiap servis atau produk boleh tempah juga boleh mempunyai kadar deposit tersendiri di Katalog.',
+        en: 'Booking Payment QR & Deposits is unlocked on Risev Plus (RM 49/mo) and Risev PRO (RM 97/mo). Set up your store-wide payment instructions once under Booking Page. Multi-outlet PRO businesses can optionally upload a separate QR and bank account per outlet under Branches, and individual services or bookable products can override the deposit rule in Catalogue.',
+        ms: 'QR Bayaran & Deposit Tempahan dibuka pada pelan Risev Plus (RM 49/bln) dan Risev PRO (RM 97/bln). Tetapkan arahan bayaran kedai anda sekali sahaja di bawah Halaman Tempahan. Perniagaan berbilang cawangan PRO boleh memuat naik QR dan akaun bank berasingan bagi setiap cawangan di bahagian Cawangan, dan setiap servis atau produk boleh tempah juga boleh mempunyai kadar deposit tersendiri di Katalog.',
       },
       instructions: {
         en: [

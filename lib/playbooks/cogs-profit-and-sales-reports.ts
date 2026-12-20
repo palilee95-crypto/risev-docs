@@ -12,8 +12,8 @@ export const cogsProfitAndSalesReports: Playbook = {
     ms: 'UNTUNG & PERAKAUNAN · COGS · NILAI STOK · LAPORAN JUALAN XLSX',
   },
   badge: {
-    en: 'INCLUDED FREE ON ALL PLANS · OWNER-ONLY BY DEFAULT',
-    ms: 'PERCUMA UNTUK SEMUA PELAN · KHAS PEMILIK SECARA LALAI',
+    en: 'RISEV PRO (RM97/MO) · OWNER-ONLY BY DEFAULT',
+    ms: 'RISEV PRO (RM97/BLN) · KHAS PEMILIK SECARA LALAI',
   },
   title: {
     en: 'Set Up COGS, Track Gross Profit & Export Sales Report (.xlsx)',
@@ -503,12 +503,12 @@ export const cogsProfitAndSalesReports: Playbook = {
   faqs: [
     {
       question: {
-        en: 'Is COGS, Stock Valuation, and Sales Report (.xlsx) included on the Free plan or PRO only?',
-        ms: 'Adakah COGS, Nilai Stok, dan Laporan Jualan (.xlsx) disertakan pada pelan Percuma atau PRO sahaja?',
+        en: 'Which Risev plan includes COGS, Stock Valuation, and Sales Report (.xlsx)?',
+        ms: 'Pelan Risev manakah yang merangkumi COGS, Nilai Stok, dan Laporan Jualan (.xlsx)?',
       },
       answer: {
-        en: 'Included on ALL plans (Free and Risev PRO). Risev never locks core business features behind PRO — Free merchants can enter costs on every item, view live Stock Value, track Profit & COGS, and export the full Sales Report (.xlsx) for their available analytics window.',
-        ms: 'Disertakan pada SEMUA pelan (Percuma dan Risev PRO). Risev tidak pernah menyekat ciri teras perniagaan di sebalik PRO — peniaga Percuma boleh memasukkan kos pada setiap item, melihat Nilai Stok langsung, memantau Untung & COGS, dan mengeksport Laporan Jualan (.xlsx) penuh bagi tempoh analitik tersedia.',
+        en: 'COGS, live Stock Valuation (at cost), and Gross Profit & Margin analytics unlock on Risev PRO (RM 97/mo or RM 931/yr). Sales Report (.xlsx) exports unlock starting on Risev Plus (RM 49/mo) and include full COGS & Gross Profit columns on Risev PRO.',
+        ms: 'COGS, Nilai Stok langsung (mengikut kos), serta analitik Untung Kasar & Margin dibuka pada Risev PRO (RM 97/bln atau RM 931/thn). Eksport Laporan Jualan (.xlsx) bermula pada Risev Plus (RM 49/bln) dan menyertakan lajur COGS & Untung Kasar penuh pada Risev PRO.',
       },
     },
     {
